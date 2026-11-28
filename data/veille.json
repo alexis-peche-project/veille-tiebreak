@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:53:18Z",
+ "updated": "2026-11-28T23:40:42Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 7,
-  "feed_errors_last_run": 1,
-  "rejected_last_run": 434
+  "added_last_run": 3,
+  "feed_errors_last_run": 4,
+  "rejected_last_run": 417
  },
  "items": [
   {
@@ -35,6 +35,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "8f0900586614",
+   "title": "Six Kings Slam: Learner Tien takes Jannik Sinner's spot",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzNWRFcxRzRKZ3RiU1diRHEyaGJGcVhsckFONkcxRWxPcEcwUFN2WjNPdEFxeWZXT1M4aVFMOVpJZGNqUmdXT29lRmNfazBNNFBCYzdob1R0YmtMRHdPVlh1d3hjVHpaX051Tk9HLWszdDVNVk5Sc0MtbTloYTRqZHlWallPWVVrNGY3MWpuUQ?oc=5",
+   "source": "TennisTemple",
+   "domain": "en.tennistemple.com",
+   "date": "2026-11-28T16:02:46Z",
+   "first_seen": "2026-11-28T23:40:42Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Sinner absent du Six Kings Slam, remplacé par Tien : effet limité sur les ventes, mais à suivre pour la visibilité de Nike dans les tournois.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "724bbb5d86b8",
@@ -1123,6 +1145,31 @@
    }
   },
   {
+   "id": "373832becdaa",
+   "title": "New US tariff move puts Asia's export hubs at a crossroads?",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdmNsSHZNRzRWRUt4TzNHRjBQRV9IVmpENmR5LUJFM3lvVUtnUXFkdTQ1akV1N3hWbnhBVmJEMzZ5ZlBLcEFUeDZpZVN2RHpzX3FYS21MTWZ3LXlxSERyQ2xqSm5lQ2o4UHE3bTVRYnFNWGVQT0duME9COEZBVTJLV2NGNHo2UmFtU1NlaHljdXRLcDJYcEp3SkRzOHhXYmJqNTB6bXh1d1FDYXlDdTdZWmNkNk9zemVWd19RSVNtSThiMkxtbHRxMV9jX3ZTbksyR2lLQW03WQ?oc=5",
+   "source": "Fibre2Fashion",
+   "domain": "fibre2fashion.com",
+   "date": "2026-11-25T08:00:00Z",
+   "first_seen": "2026-11-28T23:40:42Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Un nouveau droit de douane américain pourrait réorienter les flux des hubs asiatiques, dont ceux fabriquant les produits Nike ; effet indirect sur coûts et délais.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "c57fe3c0abb4",
    "title": "US' Nike extends Michigan State University partnership through 2035",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRVZ6SFZjM3VoR1hBWXE2dFB1eW1NN2JlM1FjQXBicTdKSnVNUHhrZnNLYXoxNE10RXoySDNKdE9yV2tFQnhORV9rOE1Wemdxc2lWWnFaSnQxT0tHWlBLaGdxdEVRb09MWEdHQlZwMnZfckxpZThxWTVrbE9Ibjk2Z3I5T1FHeXROaEJDX1RvUHZFUFU2ZldDQzlsa3J1N1lESUZtN0d6SDlReWtBcnhLMVVudVdRRUhLRVB2eWlvTkppNExpX3VzZ3pYcVlXQUxMZ2ZZ?oc=5",
@@ -1535,6 +1582,28 @@
    "ai": {
     "r": 3,
     "impact": "Jannik Sinner, joueur Nike, est opéré : absence possible en début de saison, moindre visibilité de la marque et calendrier de ventes à surveiller.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "15bd75eaa3f7",
+   "title": "Tennis : «J’ai subi une petite opération» au genou droit, confirme Jannik Sinner",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUUlmdk1NblhhT3pmM3lnNkZIdFNBUHNqSlZHLTBCNFJMWVVvdzAyMGZ1YWhqTzFtSzh2dzVUOVlYX1FaZ0diWDBVWlpQTkRyWlB6WHgyd1FSWC1YcHBlM203cGd1Q2RpakFQTG5kQlMybXNDdUlFdnNNRkstY19fYkljOGF5QXZzcUM3b3JnVmp2VUU0LTZqTnpCRUg0b2ExaV8zdFEwLTU0Z0hjbWt0TlVNdzNtYUU2aDhSN1RJcw?oc=5",
+   "source": "Le Figaro",
+   "domain": "lefigaro.fr",
+   "date": "2026-11-24T17:19:38Z",
+   "first_seen": "2026-11-28T23:40:42Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Sinner, joueur phare de Nike, confirme une opération au genou : moins de visibilité pour la marque pendant sa convalescence.",
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
@@ -24953,5 +25022,5 @@
    }
   }
  ],
- "ai_updated": "2026-11-28T16:57:38Z"
+ "ai_updated": "2026-11-28T23:45:50Z"
 }
