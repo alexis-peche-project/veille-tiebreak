@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:40:42Z",
+ "updated": "2026-11-29T07:27:39Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,34 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 3,
-  "feed_errors_last_run": 4,
-  "rejected_last_run": 417
+  "added_last_run": 6,
+  "feed_errors_last_run": 1,
+  "rejected_last_run": 473
  },
  "items": [
+  {
+   "id": "f316bef3efcf",
+   "title": "Pétrole : l’Arabie saoudite, la Russie et les 19 membres de l’Opep + face au casse-tête des quotas de production pour 2027",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbHhVenNiNWZaeUVZVGlISHJGb01kTk9EUy13ZHp1RjF6akdCZ3ZhazhOcHRlWG1fVDA4S1ZjanZPUXkwWEg1dVVGOFMwdUFLUE5JQWZnRTlEX0tBY1ljMVJHX1hib3prQVVjYTBwdk5OSExzU1NSWG0zOU9LOWNDRFJ4SmhWa3RXNElhYkMtT0F5MDN2b29aMFJxRFZQSWI4UW9tV1J6UG1LVzVBYnNBdjRuR0FYSkphMXBjYzdacnJ1RHVrX0NnM3Z5MlZUaTh6UWRpdlgyR3ZGRDNYWW54M1dYNXB2Rks5cjF2dUxnTFlWRFgxcG41eUgyS1l3SExyejFkVWwxc1N0YmhicGc?oc=5",
+   "source": "Sud Ouest",
+   "domain": "sudouest.fr",
+   "date": "2026-11-29T07:02:16Z",
+   "first_seen": "2026-11-29T07:27:39Z",
+   "axis": "E2",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Article sur les quotas pétroliers de l'OPEP+, sans lien direct avec Nike ou Tie Break ; effet indirect possible via le coût du fret maritime.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
   {
    "id": "2c7eb2c66d4c",
    "title": "Six Kings Slam : Learner Tien récupère finalement la place de Jannik Sinner",
@@ -54,6 +77,28 @@
    "ai": {
     "r": 2,
     "impact": "Sinner absent du Six Kings Slam, remplacé par Tien : effet limité sur les ventes, mais à suivre pour la visibilité de Nike dans les tournois.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "0cb0f00b1f3b",
+   "title": "A quelle heure et sur quelle chaîne voir les qualifications du Grand Prix du Qatar en Formule 1 ?",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNanJPOTZEWDRPNnhtNXpiT09zQ3FyLUJGSFRDaUVHcXhINmlpTTZJQ2pKWGNEVzVjeUxmMXhwV3ZLVnB4YVdJaVFFZEFkUFc0d0YzN3RBX01mc2NFN3BNZXZVOHZkS1N0ejgwdEhTb0xVaG1heVJZRWEteFJqdXIzMEFRWTgtZ2hua252MUw5eFVNanpVbmtQZlVYNE5qQm5CT3BQM3pBTGU3WjdTQXJQdlBZTmNaLW1Hckd5U1Z0bDBKbTI5a2NPcmtLcVAydnlvTC1YM1E5MjAybDBEUjVCeg?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-11-28T07:35:00Z",
+   "first_seen": "2026-11-29T07:27:39Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -854,6 +899,28 @@
    }
   },
   {
+   "id": "2d9f6fe7bd46",
+   "title": "Haïti (u17) - Arabie saoudite (u17), Coupe du monde (-17), match en direct le 25/11/2026",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVEY3SmV3bi16T2xZTG1KTmFVUEtkRWtlbjlybGFqcWxBVEJqRnY1STZPWXh3eVdtNEpVcGcwWkdBSmhsRDVzOXFWTkZ0T25zLTdOdXdFU0JFT0p3TW9jV0JDQkdWN29NYmdmWmFKVHQxLTBxcGlTdWlER2FoUmxZQjBNV1B5UjdiNnFZczc1Y1dHSEpUVk4ybFZxOXE1eF9zb0tjUG9oLVN2bWE2amc?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-11-25T13:30:00Z",
+   "first_seen": "2026-11-29T07:27:39Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "8fd83fedc77b",
    "title": "Trump targets China, EU in new round of tariffs",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5maU9qZ1VMR3l0TDI5UlgyQzBBLUF5a2UwYUUyQjFtZDY4QXdyTXg0cjNSajdVSThyS2xuSEIzMkZ4WEdRaHNTcjFnMjFYNXlmWEtvYjFYdWRjcWlUZUN2bXIweHlyaU0?oc=5",
@@ -949,6 +1016,29 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "87b63823bc24",
+   "title": "Des paires de Nike à moins de 60 euros ? Il faut être fou pour ne pas en profiter",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUlJ3TmxJbUV0RVlaTUpfLUExMnYyczNUNmtwNFA3aHpndFp0NW5zWW55dm04WDZUTWFUNFEwSGhrbmpkeUkwSThRM3RuaEZlelUxWmlEdmV5WUlwekF4YmRXeGlyVy1zVS1XZGFKaXV2ZnFiT1FHTzdaRG9PYUU2djhzUHcxaFJBQlh5X3JIMld0Qy1UY1Nra3BzazBsTVRDaG10WTJwSFU4WVNOVW9QUFRKRm91WW4xMEhXME5MLVdIbG9CMkRnN1E0bGJ0dThMU3o1ajlkTmdBblJtblE?oc=5",
+   "source": "RMC Sport",
+   "domain": "rmcsport.bfmtv.com",
+   "date": "2026-11-25T11:15:00Z",
+   "first_seen": "2026-11-29T07:27:39Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Des paires Nike annoncées à moins de 60 euros suggèrent une pression promotionnelle sur les chaussures, susceptible de peser sur les prix et marges de Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
   },
   {
    "id": "ef73d5a6acea",
@@ -1469,6 +1559,28 @@
     "r": 2,
     "impact": "Nouvelle alliance maritime Nord-Sud pourrait modifier capacités et délais du fret, sujet sensible pour les livraisons Nike à Tie Break.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "ddc43796e518",
+   "title": "Tennis : opéré du genou après quatre mois de soins, Sinner va devoir encore patienter",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMm9Ba1lvN2c3ZGZLY3ViNHU3Q0FQNlg5QVlFRTA0SjV5ZGR1aktkTUhZNTdZcjdBc1VVNTdQb1NLX0NzZDV1c0JuMXdKVUpKS3k2ckt4cFpPWjFRdTN5Mzg5Wkp2em1QMEFfcFpkc044bXAwVnpKRGhQc1Q4RXRPVTJYc1NyWVltLWNZZ1lmaC1VTjJUcWVkUWVkUTVPSEo4X3J1QkdLUkJpTjFJZ2FxaFBJMDl6aTE4OWNhaldnUzQtTFRrb0REa1ZkMUhZWnl3REx4Mmg2ZWVWbUNuWjM4Yk9NRDU?oc=5",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-11-24T18:39:29Z",
+   "first_seen": "2026-11-29T07:27:39Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Opération du genou de Sinner, joueur Nike, avec retour incertain : absence prolongée pouvant réduire la visibilité de la marque et l'intérêt client en magasin.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -10248,6 +10360,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "89a5a05de3ed",
+   "title": "Ryanair séduit la Bourse grâce à son programme de rachat d'actions mais cela ne doit pas occulter le problème majeur, celui des prix du carburant",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPQVF0M1lEV0paNFJxNTFoWDMzNHd5ZHpyX19Ccnk4V3oxTW5pSTcwRUdOMWdBbC01Zm5TeGRvNXdSdEV1MHNIbW5nTzZrU3ptMWRTYk56NlItT1VmY1BYcHlIS05hZFVwcC1HaUU3Q2FyN0dnNElnclhHejB4cnZVTzRHQ0NSLWFqeUNidGRVVmlYSFdUQjZqU240ZE40cHVTZDdlX0NabUlySFkzMHl2NHZuX0pPWUdaRmRtMndDYTNIR3Zvak9XRFc5VlRZbjdXaUFFcS1ETm0wRkE3dWFsQTFMbzNVY2pZU0Z5S0IxSkVmX3FxcEJPcE1oRUVoZjMxYlkwQnJjQk44MUI1VHh6dFpCQ1dBUFVSUWh4LWp2VnlhODh3NEpBOXNUZmR1NG9odEpDRG5ublpMZVp6?oc=5",
+   "source": "Investir Les Echos",
+   "domain": "investir.lesechos.fr",
+   "date": "2026-11-02T08:00:00Z",
+   "first_seen": "2026-11-29T07:27:39Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "fcaeabc9197e",
@@ -25022,5 +25156,5 @@
    }
   }
  ],
- "ai_updated": "2026-11-28T23:45:50Z"
+ "ai_updated": "2026-11-29T07:32:30Z"
 }
