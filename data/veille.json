@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:27:39Z",
+ "updated": "2026-11-29T16:56:35Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,197 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 6,
-  "feed_errors_last_run": 1,
-  "rejected_last_run": 473
+  "added_last_run": 11,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 428
  },
  "items": [
+  {
+   "id": "04932c989a13",
+   "title": "Daniil Medvedev disputera le Six Kings Slam en remplacement de Jannik Sinner",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUTZpMHVFSTJ1NWJIc0NTbnVHbWptY0xuVEdRMkxCeWVOMHRXV3drczQ5Z3lRMzg5V0tyYTJLRkcxaFlXc08xX0lNSjVvYUJXTm14anctNk4zdXY5RVE4WHpnVEVhYzFBZWxZaWFCUFY2RmdWZUYwXzhab3FGdTQ3RnZwT3QtckIxSUNrbVZkZkxMVk82ZTJYRk9CWHVxM0FDZVEwbjFIeVBOUUE3endqWlFleVk2WnlZVEs1NjFjWkMtcEE?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-11-29T16:42:39Z",
+   "first_seen": "2026-11-29T16:56:35Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Sinner remplacé par Medvedev au Six Kings Slam, événement saoudien : l'absence d'une vedette Nike réduit la visibilité de la marque sur ce tournoi.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "52904a776505",
+   "title": "Six Kings Slam 2026 : dates, joueurs, tableau, prize money et diffusion TV",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeWtiX21BUUhBa0d0c0lVamN4a3laODl3QWg5RVEwcjZnMXdjTmcwczl2UWk3anF6VVpaaVpRWjdyZWdsakk0YUM2QVYweHRiSHdLRUZLOEFIYmY3NC16MFVLQVJTNXJDcW5KQW1XOF9HT3M2c2g4enNTWDlpMVRrZ3ZKS3VvSkN3cnVTTEhMajlNeEUzRFBIejdYV2NYSXNOT0RhZE1OLTJZYkNpMWJmZXNBR3lZaUQ1bVB4ckk0Zw?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-11-29T16:18:45Z",
+   "first_seen": "2026-11-29T16:56:35Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Présentation générale du Six Kings Slam (dates, joueurs, dotation, diffusion) : contexte utile sur le calendrier d'exhibition financé par l'Arabie saoudite.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "04f1d900fff6",
+   "title": "Medvedev sera le remplaçant de Sinner au Six Kings Slam",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckR2SXlvRGRBbUlzOEhzNHhHMzhyUndvRXFUNVU0SG1hdElJUlBicW5Ta05YQzFvcFF2dlU0WTdnbXlFaldhUFdxRFhZNl9FWVFHOExGN0ozYnVNUDFmVURaTkVqYnQxZnVnSjhScVlVWk5nQTdwYTMyWjhycDYtaW5OdDg1czJ6X0Z4YTczX210aUhZZktPNGxYMA?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-11-29T15:23:03Z",
+   "first_seen": "2026-11-29T16:56:35Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Sinner remplacé par Medvedev au Six Kings Slam, événement saoudien : l'absence d'une vedette Nike réduit la visibilité de la marque sur ce tournoi.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "38c90d09bd34",
+   "title": "Medvedev will replace Sinner at the Six Kings Slam",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVVF3cWROc3F0STNyOXE1SjZYQmppcGZZbGpTNlpUOTVJOE1XMWFyVWdXZFhUTGhPYzVtQW0wUUtFNGZHeW5LYmJ3NmFUaVZfaU9YdWNqUDgwbmw0dkJmdXdZYkdVZzZfMmxKOTlDWmlJTjlvNGx4emlZeFhMcnNMdXQyMUtrZTBkU09YRDNDUWNxV0k0X2NRZA?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-11-29T15:23:03Z",
+   "first_seen": "2026-11-29T16:56:35Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Sinner remplacé par Medvedev au Six Kings Slam, événement saoudien : l'absence d'une vedette Nike réduit la visibilité de la marque sur ce tournoi.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "5ef1ef57f27e",
+   "title": "« Il est à 100 % innocent » : Lucas Pouille vole au secours d’Arthur Rinderknech, menacé d’une lourde suspension pour dopage",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSVhONlhDbXpVMzZQbW1jLVV6RzJ3eS1KYXI2UnFaNVliVk9kQXFZUEdNeG9rUW1GTjduUlZsTXRadVhTN2RYZk45a2RYdmF0RDVETEZhN1NWVVJ0NF84Y3IzWEc1eUI1bE1pQjBSUHdOYkYyTk5sTVlndDYwTHl5R2d5aVowSmdlQUVUVVk1b09jcWUxWC0wdTNZTVhST3FxOGd2a0MtQjFaT1Nzd1VHdlU2ZE9FaUkza1l3ODQ0UThiSjd2OWE2elFOOXRCVlJlbmJKLW1sYUJWeE11SXAzb1prdlZOU2dGWlc3Q21UMUFDSFk1ZWVhWUx0V0I3ZTBCeU5hYlFvZE1SZlpPSXFmc0dBVHgtNzZkS0d0ZDR6eDk5ZEV6dlF4VkllV2ZEeGQ2N0JJWXpOVFpMWW8tODEwcQ?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-11-29T14:33:50Z",
+   "first_seen": "2026-11-29T16:56:35Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 6,
+   "signals": [
+    "suspension",
+    "dopage"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Menace de suspension pour dopage visant un joueur français, sans lien établi avec Nike ; peut peser sur l'image du circuit auprès des clients de club.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "217ee95b1418",
+   "title": "Tennis: \"Il est à 100% innocent\", Lucas Pouille prend la défense d'Arthur Rinderknech, sous la menace d'une suspension pour dopage",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSktObU1OLV84MXhEcGpmRHNncm5XSWRSMWV0NGtfQkVTVHlzRjNIOFQtVHV4cTRNeHNzMm9JLThVcmxmTVZuR2JuMnBLN3h0TkVnM21TQ2M4STRfSDJfVGZiRTdZYkxzTW9iVngwLTAtODNVclJtb2FMdkNfUktYZGpuNEZveWtDMl9jVUVmbFpZZjhWVEFRMGthU0I4a25BcmgxeEN0ejBYZWhiZk9TRTdpc2xVNFp6M3JmdXR3di16NGFhamVyd2t4N1hsLTJtcVl4NVNKVlVvRlA5WXlOYl92RGxpeGdXLTVURnl4clFaODdLbjdJMWtKel82dmZfUzhlWjJYVHVicUk?oc=5",
+   "source": "RMC Sport",
+   "domain": "rmcsport.bfmtv.com",
+   "date": "2026-11-29T13:08:26Z",
+   "first_seen": "2026-11-29T16:56:35Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 6,
+   "signals": [
+    "suspension",
+    "dopage"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Menace de suspension pour dopage visant un joueur français, sans lien établi avec Nike ; peut peser sur l'image du circuit auprès des clients de club.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "70b62a16cb69",
+   "title": "Italian court orders Richemont to reinstate workers, in landmark ruling",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTzFDN1ltak1NczFiU241QVBYN1pCRC1Ma1VTaVVCcnhsbnpJMXJqUHNGd085VGZUcnY4LXB0MmI2eXNwU2xqMUF4QlVnQ29rUmhWQnQ3a2l3MjJuZDl6N0haeER1dldSSHI0N01QN2I1ZjFoZFdxMm4teHdPN2NoWTJDdzlHVDN5dzhKLVdabkFCeHBrZjlvek55SkFwbm1LZ2pnM290WmhlUmJHY1FHZjdCXzVUVGNDRWc?oc=5",
+   "source": "FashionNetwork - The World's Fashion Business News",
+   "domain": "ww.fashionnetwork.com",
+   "date": "2026-11-29T09:32:23Z",
+   "first_seen": "2026-11-29T16:56:35Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Nike supply chain workers wages",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Décision judiciaire italienne sur le droit du travail dans un groupe de luxe : contexte sur les normes sociales européennes, sans lien direct avec Nike.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "cb3019f590ac",
+   "title": "ATP > Greg Rusedski sur la blessure de Jannik Sinner : \"Novak Djokovic, c’est Superman\"",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSnNOQzVYbnE3cXhGd21tWkp4WWI0V0lRbDZ1aS1IQ3dyMGs1WlduaUpHRENzY2JrWmh3VVRKUHMxSTNaNEluTW1obFhZalN5V3E0a2xUU0ZCYTBycHhJUGlheWNSZk9jVEd5QmhGWUo2MHdkQ3VkZFJSbDZPblBZcHM0V1lKOW5nWkhnaGtyaGFIQjRMdnEzQkpyNW91YjhqZERJR1lrYWJ6QW8?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-11-29T08:25:00Z",
+   "first_seen": "2026-11-29T16:56:35Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Blessure de Sinner commentée : une absence prolongée affaiblirait la visibilité de Nike et l'attrait des modèles associés en magasin.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "f316bef3efcf",
    "title": "Pétrole : l’Arabie saoudite, la Russie et les 19 membres de l’Opep + face au casse-tête des quotas de production pour 2027",
@@ -35,6 +221,50 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "9e6858c5665e",
+   "title": "Medvedev replaces Sinner at Six Kings Slam in new twist",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZmZ6OFJ6VFRwQlRmYmhzREc2R1FxTVBmcWZTYTNLUGtnTmdHdm11ODhDZ1dHYlhtQ0w1ZXhxbmpEbUNoQUF0YWE3SDdELWtJVmx2NjdBa25CZ3NrTzFVRi12TVY4WmUybTZBc2JWYXVCb2pVNk5HT1lOZVJLTGxoLWFxejdyb3hfU0tNM3NrOEI?oc=5",
+   "source": "TennisTemple",
+   "domain": "en.tennistemple.com",
+   "date": "2026-11-28T16:16:08Z",
+   "first_seen": "2026-11-29T16:56:35Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Sinner remplacé par Medvedev au Six Kings Slam, événement saoudien : l'absence d'une vedette Nike réduit la visibilité de la marque sur ce tournoi.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "09dae87da3f9",
+   "title": "Nouveau rebondissement au Six Kings Slam, Medvedev remplace Sinner !",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM0dSS1RPV3Q1cGpDbzZ4bVJab2NlYzVvbUI1V19PRUtRWWl2T0hiMW51d2o4Vk85R3N5ZTJYS3BNcVItZzNQeHhpOHFuVUtNSVdFSm1jMUFoRmVOSzhQLTUyNmR6QU0zaHNVWVhtaDRSZG5WTkxxdXM4SFZrZ3ZpSF92eUlxb25JYkt6NUd5cDg?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-11-28T16:15:35Z",
+   "first_seen": "2026-11-29T16:56:35Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Sinner remplacé par Medvedev au Six Kings Slam, événement saoudien : l'absence d'une vedette Nike réduit la visibilité de la marque sur ce tournoi.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "2c7eb2c66d4c",
@@ -8019,6 +8249,28 @@
     "r": 1,
     "impact": "Revendications salariales de producteurs de bananes en Amérique latine : contexte RSE des chaînes d'approvisionnement, sans lien direct avec Nike ni le tennis.",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "c8b1c8e53556",
+   "title": "Arabie saoudite : un gratte-ciel du géant pétrolier Aramco endommagé dans la capitale Riyad",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNDJMNjFpblFoRzJMZUhPaGwxSmgyWUY3OGRCaldOVXdiRExuMjJ2d09kNVg1WU90UDNyMUd4R1ZFV0EteXJ4UzlyNEpFWE1rV01UeHpnVGF0aEE1eXpOWFdwY0RKODZZY1hpVkFKTzNWNXJUdG1HS3dnNXlhSlV0UWp4b0Y1cmRaYWI0cmgwQ3lHZE01MXlBUUdya2tHakdHbzZETXZmR0FhVDRIMng1bHZKTXlMNjlWVHkzWF9NTmJvWDZiZEp6UkNvYzk5YWVhRm4yR2JWbDBxYjA?oc=5",
+   "source": "Sud Ouest",
+   "domain": "sudouest.fr",
+   "date": "2026-11-08T08:00:00Z",
+   "first_seen": "2026-11-29T16:56:35Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Dommage à un immeuble d'Aramco à Riyad : signe de tensions régionales autour de l'Arabie saoudite, sans lien direct avec le tennis ni Nike.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -25156,5 +25408,5 @@
    }
   }
  ],
- "ai_updated": "2026-11-29T07:32:30Z"
+ "ai_updated": "2026-11-29T17:01:40Z"
 }
