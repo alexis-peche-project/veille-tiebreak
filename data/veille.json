@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:16:47Z",
+ "updated": "2026-11-30T08:40:12Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,57 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 5,
-  "feed_errors_last_run": 1,
-  "rejected_last_run": 460
+  "added_last_run": 6,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 445
  },
  "items": [
+  {
+   "id": "9877c1110bfe",
+   "title": "Egypt still attractive to gas investors despite output slump, ex-oil minister says",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVTZZT2dQOEo0bjk2elRmM3JOM2s0WFhzZXFHZGc3UHJMd1o3Vk5KaGlvRklqQTdLd1BNaWZtLUJyT2R1MDIxaWc0ODIzcUVvZ0hWOFJHVDZ1Y1hoQ1l0Uy1fRk5yNnBtSG5HSzNKdHEyTGkxdHJSWVlqTDV5S3pTU0VNY0lJRFdOVFZDdUlqbU5LdERDOVdOeThQUWVLLXZiZGFiWEdfcVpNVjRqQXpOU3lOSlpPTnNWYkMwVE92Q3NIcXlfdXhjZlhR?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "date": "2026-11-30T07:45:00Z",
+   "first_seen": "2026-11-30T08:40:12Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "1e4c33060ab0",
+   "title": "Nike devant la justice belge pour fraude fiscale : le fisc réclame 1,5 milliard d’euros d’arriérés de droits de douane",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQemVPa0o4ZEdVZFA4VjNFQ2dXamFraklrc0ZRU0xET25Pb0hMT3hDRnNNOU1EZmg5eHhhY1NBT1dFVzlERDZYeFhmVVA2SExXVUNMREk1LVdjTWxXS2k3YVdPSVlIcHJWd284djRKeGxnUzdxclZRQXVTemp0NVBVOXhxd3RKMzdERm1oSDVrU3B5VkNxQVloNVpWVTRzaFRkbjZUaHAtX1NGMDY3aHNIMzNNSHhOTHNVa0w1amRFR0FDZ1JtbWFhekdpOTZ4NG9YS2xzeXZvdkItRzRjZHIxUVFpZ0stalVo?oc=5",
+   "source": "RTBF",
+   "domain": "rtbf.be",
+   "date": "2026-11-30T05:13:52Z",
+   "first_seen": "2026-11-30T08:40:12Z",
+   "axis": "E1",
+   "lang": "fr",
+   "query": "Nike droits de douane Europe",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "droits de douane"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Litige fiscal belge de 1,5 Md€ sur droits de douane visant Nike : risque d'image et de tension sur les approvisionnements européens, donc sur les livraisons à Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "50251a0924e8",
    "title": "Baskets Nike : cette paire est le coup de cœur de tous les Parisiens en décembre 2026",
@@ -35,6 +81,31 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E2"
+  },
+  {
+   "id": "46b0539a549f",
+   "title": "Jannik Sinner withdraws as Daniil Medvedev joins Six Kings Slam line-up",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWmt3UkREX2tzd1kta1EyVXpQalN0TXcwZDBqV0s3d194R0J5Vk5yT0dPa1k2V1h1VVdxYW8tOFNSUFNRZkhOMl80eDVnTmtWWDFWdi0tLWMxM3dPRGxiYU9TTXE1eUh3cXROamFuYnZfc1hUQjZrU3hyaDQ0NUxZX1pjVV9pNWhZOENVNzg5bjlWWlRfdWpHVGt2dmNsUFJva3otSHdUcTlDVFF5aDM1ajVHYmNwVWt3UkJoUGhJS1VWTTZKSjB0ZnlSMWZVRm9F?oc=5",
+   "source": "Tennis World USA",
+   "domain": "tennisworldusa.org",
+   "date": "2026-11-29T16:52:39Z",
+   "first_seen": "2026-11-30T08:40:12Z",
+   "axis": "T4",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "withdraw"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Retrait de Sinner, athlète Nike, d'une exhibition : effet commercial direct limité pour Tie Break, à suivre si la cause s'avère physique.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "04932c989a13",
@@ -126,6 +197,28 @@
    "axis_original": "E3"
   },
   {
+   "id": "616546613635",
+   "title": "Six Kings Slam: Le remplaçant de Jannik Sinner au Six Kings Slam enfin connu",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaU5nVXdHSllLUDVtSk9qcDMxRi01TXNBZ3NIaUgybmJOZVppd19uOWVHU01EekhWRlFFV0FhTDFmSmVCTWJxRVdVX2kwSUFKRWxwc2w1RjM4YUZ4NnVfYUFRMGNUTGota1NldE04ekZJWGJubG1Cd3B4aGliWFc5TXVaYXB1bWhHN0JERFFSdTJCYW1TWHhHcHNkLUdQSkI4eDFVRUh4ckt3RmNTQTU2aGllWE1MeHlTSmZj0gG7AUFVX3lxTE00M1U3M3NBU3lTZFlVQjdZdXpLb1pWTTk5a3RjT3laak9BYWp3RTNhcXUwMzREbGduaDAxMWtwR3JfMm10Y2d5aHBIYTkwSEo3Nm5neG9CNEpQM3lJUmozNDdiYVdFTHl3UWRQN2Ywc1BSWVcyTWNkWEhqVThFcjlaV1VVSm9zaUdoRFoxV3cxMmNvSUwzZHZHT1NOSkFCM0RvRzc3REhNVFhKcWFrRzJQRGd1OXg4Q3dST0U?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-11-29T16:08:00Z",
+   "first_seen": "2026-11-30T08:40:12Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Remplacement de Sinner dans l'exhibition Six Kings Slam : effet direct faible pour Tie Break, utile seulement pour suivre les événements du circuit E3.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "04f1d900fff6",
    "title": "Medvedev sera le remplaçant de Sinner au Six Kings Slam",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNckR2SXlvRGRBbUlzOEhzNHhHMzhyUndvRXFUNVU0SG1hdElJUlBicW5Ta05YQzFvcFF2dlU0WTdnbXlFaldhUFdxRFhZNl9FWVFHOExGN0ozYnVNUDFmVURaTkVqYnQxZnVnSjhScVlVWk5nQTdwYTMyWjhycDYtaW5OdDg1czJ6X0Z4YTczX210aUhZZktPNGxYMA?oc=5",
@@ -194,6 +287,31 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "7323aaa7c3e3",
+   "title": "« Il est à 100 % innocent », « je sais exactement ce qu’il s’est passé » : Lucas Pouille prend la défense d’Arthur Rinderknech, menacé d’une suspension pour dopage",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSFl1czkwNVJ4MG9iRmZHVUNoNXNUQkpjSzRkR3h4UF96SVh5dDVDdERNaW9oVFgyclcxUnBNNjRKNHVpZEF1b1hBTGV4elJEWmo2ZDRzc09qbmZmNG5DYmdGeFhsa0ttcEhjakhnYTN0WDIxZDF3OFdxQnhjYktLN2ZrTUpZTFMwN0RWdlA3OERGRmxRa0hMeExvZ3N3eFlnQS1zZnRZNXVVY1ZKM3pQSldQZ012YUJnMTI2STNXcUJ6N1djM3Bz?oc=5",
+   "source": "Le Soir",
+   "domain": "lesoir.be",
+   "date": "2026-11-29T13:30:50Z",
+   "first_seen": "2026-11-30T08:40:12Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 6,
+   "signals": [
+    "suspension",
+    "dopage"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Menace de suspension pour dopage visant un joueur français : premier signal d'une affaire pouvant affecter l'image du tennis français, à confirmer.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "217ee95b1418",
@@ -3509,6 +3627,28 @@
     "r": 2,
     "impact": "La blessure prolongée de Sinner, joueur Nike, peut réduire la visibilité médiatique de la marque et freiner la demande en produits associés au joueur.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "4c8fcdbc0044",
+   "title": "Tennis : la France dos au mur en Billie Jean King Cup après deux défaites contre l’Australie",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMkg0RlM3MEN5clpTMFFpdWljSVhpZklGNGtzc19raHZ4ZXhkb1p6WjEwZmVUWVRPOWotbGlyMUM4UVJDOW5WajFpUjkzWUFFT1NQOWxGN25wVnBBRlZIRVU1d1lueFEzdlozQUItNllob2ZRcmI2UmRCcjg1XzVvcTFsRXlGejRjZEJsOWJWRk1GRjZkMGJIanRhUlFzS1BlS2NUMDczVkV2b0c0M3M3T2cwRFdKaGFZajVaVkZoU0lFNkQ0U2kxdjRTOTN2QQ?oc=5",
+   "source": "Sud Ouest",
+   "domain": "sudouest.fr",
+   "date": "2026-11-21T08:00:00Z",
+   "first_seen": "2026-11-30T08:40:12Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Défaite française en Billie Jean King Cup : effet direct faible sur Tie Break, mais possible influence sur l'intérêt local pour le tennis.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -25522,5 +25662,5 @@
    }
   }
  ],
- "ai_updated": "2026-11-30T00:21:12Z"
+ "ai_updated": "2026-11-30T08:45:16Z"
 }
