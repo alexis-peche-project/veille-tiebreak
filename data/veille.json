@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:24:41Z",
+ "updated": "2026-12-01T16:05:15Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,34 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 21,
-  "feed_errors_last_run": 2,
-  "rejected_last_run": 428
+  "added_last_run": 8,
+  "feed_errors_last_run": 3,
+  "rejected_last_run": 473
  },
  "items": [
+  {
+   "id": "5534577d0b9d",
+   "title": "Next Gen ATP Finals: Programme, diffusion TV et règles spéciales du tournoi",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQWx4MEl5S1kxYkNBRDF6bWMwYlI4ZkZJVmdOemUyWHY5aXRDTVhZOHZYRUt2TEw2b3JoSkxWSU1vaUJqYVZjdUVCOGhoMkRnaGZfT3h4T18waWVyWlpUczlfZDNsOENFaDA3UlZ3ZldkNGlyZ0FfcmtFRmRxYy1uNXNISUFZRDVvRXNFQTBQWldyOWhseERSb2QtRFlDY0NTZF9ud2NzNVFiWnl5QVRRSm1rVFBmOG1t0gG4AUFVX3lxTE9BbHgwSXlLWTFiQ0FEMXptYzBiUjhmRklWZ056ZTJYdjlpdENNWFk4dlhFS3ZMTDZvcmhKTFZJTW9pQmphVmN1RUI4aGgyRGdoZl9PeHhPXzBpZXJaWlRzOV9kM2w4Q0VoMDdSVndmV2Q0aXJnQV9ya0VGZHFjLW41c0hJQVlENW9Fc0VBMFBaV3I5aGx4RFJvZC1EWUNjQ1NkX253Y3M1UWJaeXlBVFFKbWtUUGY4bW0?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-01T08:16:00Z",
+   "first_seen": "2026-12-01T16:05:15Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Programme et diffusion d'un tournoi juniors ATP, sans lien direct avec Nike ni avec les ventes de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
   {
    "id": "1112d5dab138",
    "title": "Shein May Have Sold Chinese Cotton as American, FTC Says",
@@ -58,6 +81,29 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "82602877f248",
+   "title": "Nike, Lululemon Among Black Friday Losers on Weaker Foot Traffic",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNFlFTWJiaGY0WlRwSnoxRkg3cmhnWnFBY2xqU0dSVU13Z0hQX21uSXRCY1k2dGx6alIwYTJsNnVCUE5veHdKRXZ4Rm9tVGFhSnVSWDZ0ZWFQLTlnaS05NU1scE5tYUZWYklHTmt2YkhsYXpoRFFidGx1Q2FiSXBYVGk5TXlRektQaV95dy1ka2tzZXFFejBrMmlmUnN0QkdIMzNXcHQ2dWFiRHJ4NW1Hc19HZ1Y?oc=5",
+   "source": "Bloomberg.com",
+   "domain": "bloomberg.com",
+   "date": "2026-11-30T17:46:25Z",
+   "first_seen": "2026-12-01T16:05:15Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike boycott",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Signale une fréquentation en baisse chez Nike pendant le Black Friday, donc une demande possiblement fragile. Impact direct sur Tie Break non établi.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
   },
   {
    "id": "16ef7952042d",
@@ -146,6 +192,28 @@
     "r": 2,
     "impact": "Un joueur manque une exhibition saoudienne à 1,5 M$ ; illustre le poids financier du Six Kings Slam, organisé dans l'écosystème saoudien du tennis.",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "548a9493a60d",
+   "title": "Who should share the cost of Bangladesh's garment wage rise?",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM3RiS0xWSHFpM290RnI3ZlFqTWEtR3d3SkVkQ1g1V05HckgwZDRFeks0UGNxdEZ5R3U4bE5jcjNfTTFpSVVYRWlaYTlSVURjYkdRcnpPZ0JQOG0yQkdrZF9wamp4WFJ3UGNnRDgxMW5fOWJpb2pHakFOaDdXT1ZDMXRlQnljd0ZHWS1GYks4dktvSnZ3LV9HN0RzWUctMnpzRDE3STBTaEduN3E3NmNHM0pfaElpRzZFa19sXzMzWHYxdTFWckZTVm95MmpiOGFwQU9MZE5IM1lZcGZSQ2wwOEpaUk9JR2Vy?oc=5",
+   "source": "Fibre2Fashion",
+   "domain": "fibre2fashion.com",
+   "date": "2026-11-30T12:05:36Z",
+   "first_seen": "2026-12-01T16:05:15Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Nike supply chain workers wages",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Débat sur le financement de hausses salariales dans le textile bangladais. Pourrait à terme renchérir les coûts d'approvisionnement textile, sans lien avec Nike dans le titre.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -357,6 +425,30 @@
    "ai": {
     "r": 2,
     "impact": "Sinner remplacé par Medvedev au Six Kings Slam, événement saoudien : l'absence d'une vedette Nike réduit la visibilité de la marque sur ce tournoi.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "ebcd8999978c",
+   "title": "Corruption: Un Colombien suspendu 18 mois après avoir volontairement lâché un jeu",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTjJKaXpXYzBtYmRXWmotZnF3aUZBb3h6azFkRjdWU3ZkSHFDZDlkQmpsOHlHYjVweWZNOWlobkxCY2pIV3N0a1Y1VXhiTFhmdldMTlZ0Rllva1lsbXRiREVURFU0T1B5WllSN0F4U0JaX0xRdVBId0pJU0U4X2VUX1RyeF9FNno2cGxWcHplV08zdmpGcXdvX0F3TDZqYmpRcjNvMzlPeWFTaHBrV2preUs2UXpEWG4taEVzMUJONThNd9IBwgFBVV95cUxNZVQ5T09aTjRLamk5dXdQQTF4YXphUkNtYmQ2M2dQVF9vc2NUSUtwbmNRVXdmdkRlWm1DZzhUa2E5Nm13bTA4NmlRU0pPY0d3S0wxeFpVd25PWVB3ekk5QVV5LXRUSDBEUVB6X1ktT2U0c0twQUZJSWdXb1R6eHgxQ2l4eFgyN0Vhd3lLVl91SFhabWtvQmxkRGduTUtHV0MtcXdsSnI0dFVxWUFxcEVsSXFJY0M4ck9aUGtiVy1qcEZpZw?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-11-29T16:33:00Z",
+   "first_seen": "2026-12-01T16:05:15Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "suspendu"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Sanction pour manipulation de match illustre les enjeux d'intégrité du tennis. Effet direct limité sur Tie Break, mais risque d'image pour la discipline.",
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
@@ -6299,6 +6391,28 @@
    "axis_original": "E2"
   },
   {
+   "id": "6ddcb9639969",
+   "title": "Nike unveils ‘Full Stride Ahead’ strategy, targets 5 billion dollars in extra revenue by 2031",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNmowMGkxaVgySmVyUmhIU3M5Z2I2My1WSnY5UER0ZVVVajYwSGxYbDFXNzJYMGhZdXQ0blRhRjJKMXp6X3ppc2M2THBxWTYxU1lTeU41SnFjSFY4UzhQUlRDUmtVRnljd1oxWGNjMjlHbzNvVXAzVGY4SFp6V0Y3emdPdmFaTTRSeUYxY1RXN2U5alBlaTczcHBoNkxrQU9LMDlBOFp5Sk5mZXBHMHE5VTlsT3Z0STdWN1JVUFJja3pHU3R1WGJ1OUdUT29qd2NaakJXLXdzbjRvZDBU?oc=5",
+   "source": "Fashion United",
+   "domain": "fashionunited.com",
+   "date": "2026-11-17T08:00:00Z",
+   "first_seen": "2026-12-01T16:05:15Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike earnings guidance",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Cible de 5 Md$ de revenus supplémentaires d'ici 2031, compatible avec une reprise après 2029. Tie Break doit suivre cette stratégie, encore à confirmer.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "5c7750a8a276",
    "title": "Avant même le Black Friday, ces Air Force 1 n’attendent pas pour passer à -30 % chez Nike",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSThZWmczakEzUWZRT1NhNFgyYWhNLUNuMWtoY24yRXVXdkNuVFdLOUhwNnNuRU1ISWxlV1FVNmZJazNjMjdEQzZGSTd5UzR2QlRhUmtpN0NvVkNTbmdtZURpOW5jSzJSVmFuMUppNFpMM0VUYVdCYWVhSEt4Z3RxMWVfOG1fSXh0eE1yaGFydndycXR5Uzh2SEtxa0EyY0lEaHA3UzliRjh4UDBCbGRMM0R4bEF1SGNOdUJHbWt3VnlJMGx1YlJRRUtSLWdSaDg?oc=5",
@@ -7440,6 +7554,28 @@
    "origin": "Google Actualités",
    "reliability": "C",
    "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "6b720bba99ce",
+   "title": "Arabie saoudite 3-2 Corée du Sud, Matches amicaux A : match terminé",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN1o3QUwyaDRiQm16SXVHeXlJVE5scXBrSmxjanVFNFp1Z0Z3eEFvN0tTSkdxcE00VF9QdDRHS1cxYUtianpfVlhLaHlSVGhRMUJLaWdCODRBaG1QSW8xVnA5MmJ5NVVEZV9RYksybVVXOHhwUXlwRlQxTnROQkRSRkh0UFplYmgwaDEzN1NWVXpxeUdPSWVUUW90elBYUUlyMlJmMU9tMjRFbG1iQ19YWElFZw?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-11-13T08:00:00Z",
+   "first_seen": "2026-12-01T16:05:15Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
    "signals": [],
    "ai": {
     "r": 0,
@@ -9483,6 +9619,29 @@
    "axis_original": "E3"
   },
   {
+   "id": "fff143a4f9da",
+   "title": "Courtside couture: WTA Finals stars flip the script on tennis fashion",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOGtZSnpLMGdFX0I1aGd0ZWZQTkRrRGx3UF9zdzA0Sy1nOXlJRXY3ZHFZVk9JNWJ3SDBhNDZ4VEJ0WFRXM1Q1bi1QNjZwOHZCTm05SzBJaUhKQkoweVl4aDljUnpqOEpmNktRel9BZ3dLVkFVQ3RzelJXbHhmYjJ2SzFucU1NREpBT1NSOGRpaTNKNUI3aXhaZlJySWtjTXpmQ2FfOXVrMkMtOU83cVozZQ?oc=5",
+   "source": "WTA Tennis",
+   "domain": "wtatennis.com",
+   "date": "2026-11-06T08:00:00Z",
+   "first_seen": "2026-12-01T16:05:15Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Sabalenka Nike",
+   "origin": "Google Actualités",
+   "reliability": "A",
+   "score": 3,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Tendances de mode tennis observées aux WTA Finals, sans mention de Nike dans le titre. Peut influencer la demande en textile de tennis.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "T4"
+  },
+  {
    "id": "fc828c02f18d",
    "title": "Conteneurs: le retour à la normale s'amorce",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMHhFTHhFWW11bkxTVERzLUo3YkVfYUxtaFhZM2FaYjEwNElvWTNQUzBzOEZLeEw2Z3ZYWEM4dmlBM2NhRXRMREt2WVc5UE5YRl9XQmJqNFBqTTZFMFIzQjF2VkJnU2phcFd1NmFMVHBTajN5dEt3R2VOTXB6WFkxaEhVbVNJZmJXT3QwMFk3SzVQVkl4RDVUMDZYRmdrOHNDWFYtMUlsY1lCUWlaSUIxZFB3?oc=5",
@@ -10022,6 +10181,28 @@
     "r": 0,
     "impact": "",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "a86a491516f6",
+   "title": "LIV Golf was a league that mistook money for a soul. It met its rightful end - The Athletic",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcEh6dFlCay0yUzBnWDludEJ2bUQ5TE1pMjRVV1BWRHNOc2ZLX1VQdlZHZGZvRW1HNzMzQ0xkLVVxZVN5S0xJT1JjX19lNk5nNURMVGN5QmRjN2dzVDN5MDJmSzZ3R0o1OW9vUHd0YWNBOXFNc093LXR5WVFJYi15OUEyNnBUanRrZ0Z6QkFR?oc=5",
+   "source": "The New York Times",
+   "domain": "nytimes.com",
+   "date": "2026-11-05T08:00:00Z",
+   "first_seen": "2026-12-01T16:05:15Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Fin annoncée de LIV Golf, ligue financée par l'Arabie saoudite. Pourrait signaler un recul du sport power saoudien, effet direct limité sur Tie Break.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -26146,5 +26327,5 @@
    }
   }
  ],
- "ai_updated": "2026-11-30T23:29:47Z"
+ "ai_updated": "2026-12-01T16:10:49Z"
 }
