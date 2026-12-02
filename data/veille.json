@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:05:15Z",
+ "updated": "2026-12-02T13:53:02Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,146 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 8,
+  "added_last_run": 12,
   "feed_errors_last_run": 3,
-  "rejected_last_run": 473
+  "rejected_last_run": 412
  },
  "items": [
+  {
+   "id": "116d7846a8fc",
+   "title": "Nike, Inc. : RBC Capital Markets maintient sa recommandation neutre",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObC1pSUtfTWFPUWJaeERpZjJxRTl5WjlDT2tQX0xsendlNDA4dklYMlowX3hNZjFrRnktTTdaX1RTRnlUQ2NZR2NlSUhMOXhySVVreWRZckpIVUwwUW5fdHFWaGpnMXNSS1p2TFBQcXAtejV1bkVLMjBWdW4xTmd1azZZNlR2RFFFNEI0NFZCQk1zWW02anVHSEY0TFlheUV2cTE1XzNNMEFYUGxfTUhCLWxXQnhCdFpHeWc3cFRuelY?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-02T12:04:47Z",
+   "first_seen": "2026-12-02T13:53:02Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Recommandation neutre maintenue par RBC sur Nike : signal boursier sans effet direct sur les livraisons, marges ou assortiment de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "6b0b08364d35",
+   "title": "PIF to take 25% stake in Saudi Arabia’s Red Sea Aluminium Industrial",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYk4zbnN3cWdLZFcxYWI0NllmODdzTWp0SVE0NS1kTWU3a3l0UkE4MmQtOHZNcXVsdDZobld3cmJuWkxsVHB2bF9VUUNNQ0ZwVG9qUzRPUDZYMWNBS25kNkNSalNOYjV3cTZRaUVHbTdrZVZ4Z2ZDRy1kcEx3bHo0WUdWb0ZRMDlnUjczTlFyREItSmVjYllIOTQ1dFNjcHQtYThzczV3WC1TbWZW?oc=5",
+   "source": "Arab News",
+   "domain": "arabnews.com",
+   "date": "2026-12-02T11:26:32Z",
+   "first_seen": "2026-12-02T13:53:02Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "red sea"
+   ],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "83860667b210",
+   "title": "Nike, Inc. : RBC est neutre",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjc2UE9CNG1sUG1BVzE1clZ5ZU4ybHJIT3dYOG9JdFZIVDhuOE82XzJnZFBoWUF4aElzSHV2bl8xTWxkYTNkaXg2U0hvaWFqUlhSNUhadC1oMWFCa2hfWFZ3bnFqanBIUDlnd1l2S25LSzhFeWF6Y3JJT2JlOVVZbFNnbUFYRm1rcnJF?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-02T07:46:22Z",
+   "first_seen": "2026-12-02T13:53:02Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Doublon d'une autre couverture de la recommandation neutre de RBC sur Nike, sans information nouvelle pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "3344b2d54e27",
+   "title": "ATP > Carlos Alcaraz : \"Si je vais jouer ce tournoi en fin d'année ? Pour l'instant, oui\"",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObFpBdFRtS1EwLXYwdktJZEloQUVvZnFsYkJsZEd6STVNYWp4M0lGNGJrbkhqMl9qTWhoN3dhVjZ6aEtBako2Q3FrdGFBZnNDSl9wUVc1NUxvTmJGRV80NzkwOENPcGY5UloxUi0tLWxWU0p4WnhpenhCVDJjTi1VcVNZdk44ZDNWRmJZVWJTQ3owMF94VDdLZHEzUEl1OC1VYjNrOGg0eFNDdw?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-01T15:26:00Z",
+   "first_seen": "2026-12-02T13:53:02Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Alcaraz hésite encore sur un tournoi de fin d'année : incertitude sur son calendrier et sur la visibilité de la demande en produits Nike.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "b089b6adfd38",
+   "title": "What the USTR Section 301 Reporting Says About China, Vietnam and Bangladesh Apparel and Textiles",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWVNiVjkwVERUZzRFVjAyUnNsZXN2engzOWExUEJxU18zTm84SEl0T1dSOVhsSDdUY2k5Wkx6WGZtTHdZczNlQmI3b3VqTFE5a0xxT2lUXy1hTVkzekUzX0NzNUJtRzBHX1ktOE9GczVLQVpYTDdKSXBsTzdpUTFtdVc2R01Mbi1lYk04NjZtalNKWHJfS0ZMcTQ4Q0liQy1FTnJ4NEZaTWpENmt0bEdET3pFZHJPS3hidmlTcm5R?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-12-01T13:05:56Z",
+   "first_seen": "2026-12-02T13:53:02Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Rapport américain Section 301 sur textile-habillement Chine, Vietnam et Bangladesh : possible hausse des coûts de tenues Nike importées et tensions tarifaires.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "6ae43eb5fbb0",
+   "title": "Ian Poulter: Golfer 'really disappointed' bankrupt tour LIV Golf owes fees to small businesses",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50ODI3enpaQ1A3Y3hLZ3VHTHFYRTVZLTFPWmVIMGg0d1U3Wm11SzdJeDlfUHJRSkdZNmFLMHp6WVZycXhmei1WaWZuZDNoOTJUUUdTRC1aY0ZmLXViaS10dk05VQ?oc=5",
+   "source": "BBC",
+   "domain": "bbc.com",
+   "date": "2026-12-01T10:05:35Z",
+   "first_seen": "2026-12-02T13:53:02Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Faillite de LIV Golf, tour financé par l'Arabie saoudite : limite indirecte du sport power saoudien, sans effet direct immédiat sur Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "5534577d0b9d",
    "title": "Next Gen ATP Finals: Programme, diffusion TV et règles spéciales du tournoi",
@@ -81,6 +216,31 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "73c9dd103815",
+   "title": "Dopage: Lucas Pouille l'assure : «Arthur Rinderknech est à 100% innocent»",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUFNwcFJWaDIwdjMwZjNDUFZZQ19nWkYtMDA1YmVjUWxQZTBndmY2NmtRUDE3VkVwYlpFZnJpZGRlTzlrZ1dPWWdFWDJjWEFBUnBvUHJBVHNwak5uX1hON0pOV3pqNjV0TEdSNFI4d1FPVUVVN2tsaFVPLUdrQjhBWkdBQ2p4RlFyc2Y5SEwwbDBFQVBuUC1Gb1gwTnFnaE9xdHk5dU5rTnBKcW9nZzY3U9IBsAFBVV95cUxNTEp0bkEtVGE0MFdRTWdoZ1lNc29ydGxBZm9jSzVEYlA0WEdORFBpVl92QkFEc3d0bHBhTWowT1l2cUFpcXhqRm1WOFR6cnA0MVlvek81dzZPZUxvUkRDdmR2OFJyQ2ZaZDB0WFdtVWpSbGg1MHVHU24wVHM3MXctam9pRWJWMlMtazBCcFBBTWE5djhQSS1HdmZMenVNUEN5NVJNbHRXajI5WDU4UzBqcg?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-11-30T17:48:00Z",
+   "first_seen": "2026-12-02T13:53:02Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "dopage"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Affaire de dopage impliquant un joueur français : risque d'image pour le tennis français, effet direct limité sur Tie Break à ce stade.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "82602877f248",
@@ -356,6 +516,28 @@
     "r": 3,
     "impact": "Litige fiscal belge de 1,5 Md€ sur droits de douane visant Nike : risque d'image et de tension sur les approvisionnements européens, donc sur les livraisons à Tie Break.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "9f25df2f3ba8",
+   "title": "Nike sort le grand jeu pour ses Black Friday avec ces mythiques Air Jordan 1 à moitié prix",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOWtYU2hOS0U5QjkyZzVkLXpUSDl0TnRKa0NiT1JSTHBnV0lTYndxaWNBU3QxcmdTUmNiUFRCRkxWSGVPTnd6RmpEbTNuR0N5VlpDV0pwQnNIclFPN0FIRUNNVnR6OWRzaVFnNUhMYnBybmdrSzdZX2ktVk9wNXoxVEc3b0Vjb3BEYUxwSmtkM3FhQzRCd01ZcHQxazd5WkdzN1ZtQkhBVHN4MDBRZEp4aXd2Q0lvdEw0WU9oRXVfU2hkX1RNSHVSbzV2aEx3U1puQk9yY3JYcG1hY1NuT2I4?oc=5",
+   "source": "20 Minutes",
+   "domain": "20minutes.fr",
+   "date": "2026-11-29T18:32:00Z",
+   "first_seen": "2026-12-02T13:53:02Z",
+   "axis": "E1",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Promotions Black Friday de Nike sur des modèles hors tennis : signal de pression sur les prix et de concurrence avec les revendeurs.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -996,6 +1178,28 @@
     "r": 2,
     "impact": "Titre au ton critique sur Nike en Bourse ; le contenu reste incertain à partir du seul titre, à vérifier avant toute conclusion sur le cours.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "4ea25a73e0d4",
+   "title": "Al-Qadsiah FC 2-0 Al-Fayha, Championnat d'Arabie Saoudite : match terminé",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRXBtcXdDX2RPM1l4MmZMS3JaOUhpYWRFeDN5VVlWdDZEZy1BLTdhc3NsRzNWekZ4UnVvVEJnOVVUQV9CemlXX1Jma2NIdmVaMzNDQ19RTnE1VWMxNmZMUXdkU1l6LXJvRnFVUFlaSWlkWjktZmxxOHoyWGx0NnJadDdqZVBUc1RCaWxEME5XMzdIcm9weS11bW82aHV5S3VNcHpuTWNuNk91bmNXLVMxcXpFdkdhLUV6Mzdj?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-11-27T14:20:00Z",
+   "first_seen": "2026-12-02T13:53:02Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -5388,6 +5592,51 @@
    }
   },
   {
+   "id": "639faa4b6176",
+   "title": "Bousculé par Adidas et de nouvelles marques, Nike tente une nouvelle fois de rebondir",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSEFyV0djRjF5ZkhHVkZucjVFUEFTUUhzMHkyckltUVJ4dEY2TFluMFAwMFI0eVJGUkliSGJBV3VQbTJ0S3A5MXBwRnRtZjl1dmNnYlpwM01rWW9MWXVRSGtxWE9fOVBvbUswU0xiNHg4RW85RzdvR0pmOC15LXZ0MG5iVWx0akczYzE2aVg0bUw3VWw1aHhObUViNGJSWlhzUmRESXV3MHdrUWl3SVRqNEhfQTByVDBBRnM0WGxQSUJZUEtM?oc=5",
+   "source": "Le Figaro",
+   "domain": "lefigaro.fr",
+   "date": "2026-11-18T08:00:00Z",
+   "first_seen": "2026-12-02T13:53:02Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Nike bousculé par Adidas et de nouvelles marques : risque de tensions sur l'allocation, les nouveautés et les marges des revendeurs comme Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
+  },
+  {
+   "id": "657786d0532b",
+   "title": "Nike, Inc. : JPMorgan Chase révise son opinion et passe à neutre",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV2RTT2c5d1JVSEE2LVdtZEtXM2pReUNSaVJWMzB3Zi03UlVRcTc2S3pYampxd011MjFJUkkxUTY5ZU5JNW9OUm16MGx6WXFfbkxkRk5QRFNhTlBWakx4b1NhMkRqd0dLQnhmQ3dWaGU1WGVQbFZSdG1hOHg1SlJ1cmxwcUVGRmdZRlhHS3B0YXc3dkR1dlVZb053MjUwN0UzV2p4NHRGQXQtTHpmMEpqMWNadDJnT09rQnZjdUJB?oc=5",
+   "source": "Zonebourse",
+   "domain": "zonebourse.com",
+   "date": "2026-11-18T08:00:00Z",
+   "first_seen": "2026-12-02T13:53:02Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Passage à neutre de JPMorgan sur Nike : signal de prudence financière, sans effet direct sur les commandes ou marges de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "c05e60011c09",
    "title": "Nike’s Long Road Back to Growth",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHlWR01POU9mZk1Sc3BHeFhHY0VlWlUzMmFybW1id1RldVB5MVRXZmUxVUJhTHoxMHRDMkg3UlJZbmNyWXpvSzMxc19HdFk1YmRoNjFrcFVPTExwd2JMNl9TSEpCREUtMUtnd3VsUHJrSnpRUXhuZ2V3blRxZWVDeDY2X0dGQkdk?oc=5",
@@ -6409,6 +6658,28 @@
     "r": 3,
     "impact": "Cible de 5 Md$ de revenus supplémentaires d'ici 2031, compatible avec une reprise après 2029. Tie Break doit suivre cette stratégie, encore à confirmer.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "bba937761f41",
+   "title": "Arabie saoudite 1-2 Ouzbékistan, Matches amicaux A : match terminé",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWW9tWkp0VU9ieWtSQTBwS0hxbWRSWFpSRDlFNmxkUXo0YXp6Yk1JLTZBWDdTTjJUc25NN2pNS2YtYlhZTFdodC1vdjlqWGZOMTA5QWVWXzZadElYb3BTckp4VHpPVGtKbGxIUjlzRFU3Mjk1NjRMSGNnd1Q4TW9YRENqNHVpZEJfOFhld1k1MmliUS05d3hsaHN4SE03SlVBcVllQ0xhWG5LelVHTEpvLS1R?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-11-17T08:00:00Z",
+   "first_seen": "2026-12-02T13:53:02Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -26327,5 +26598,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-01T16:10:49Z"
+ "ai_updated": "2026-12-02T13:57:54Z"
 }
