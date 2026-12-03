@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:53:02Z",
+ "updated": "2026-12-03T16:34:52Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,81 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 12,
-  "feed_errors_last_run": 3,
-  "rejected_last_run": 412
+  "added_last_run": 11,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 422
  },
  "items": [
+  {
+   "id": "228868d682c3",
+   "title": "Le calendrier de l’Avent de la FFT, épisode 3 : les médailles d’argent des équipes de France de tennis sourds et malentendants",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNenlNM2ZPSmt3NnJwY2V0NmRtWW9uMTd2RktmZW02T2RXMXptT2JwNzJzTkN1NG1tZ0xYeTZscmFFRktrbndjcHEzbWY3X0IyOVdTQTI2NDdoVWpaLUhzcnl2ekJfeTFWTmxTVWVmV3R0aGhJZzZvc0pSZWhiY2dGOWRLYW9FVjV6UU0xc1NEaDdqT3hOa2JaX1VkNV93OU1MMk5mODU2U1owZzlyRGQ4UW9B?oc=5",
+   "source": "Fédération Française de Tennis",
+   "domain": "fft.fr",
+   "date": "2026-12-03T10:01:30Z",
+   "first_seen": "2026-12-03T16:34:52Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "A",
+   "score": 3,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Actualité fédérale sur le tennis handisport, sans lien direct avec les marques distribuées ni avec le marché des produits Nike.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "2a70c341f557",
+   "title": "DÉCRYPTAGE. Le canal de Suez de nouveau emprunté par la plupart des porte-conteneurs met les ports sous pression",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSlNOT1ZwZDQ1bDV2V3NCYWxJMUdVME96YTdfUkhkV2thR0pDdTBjbnA4cW41MXJFcTZIelRpQ3RqT2FMVm9FS1BpdFB0V3lVbkxpazk2TXhHempSQ2ZPdjNMNnFlTGJlZ3RtSG1Vckd4THdGODl2S1Bfa3FwVmdpaTk5OE1UcHJfVmEzXzl1eHNUMlV3SWZnTjA1RFZZQzZibW5GYmJjRllyT29zU1VJX2tRRGh1Y2FDdWxQWktpX3ZKQWNPZWVLMzhoblhLNW96eEVyNFlVV3RjQUI4YjI4M3lCTnhXOGVoRlZPRllYb29ySklHcWJtazgtYUo5MHNveU4zQjJWdEhxel9UTmJQbERHYm9WTGpI?oc=5",
+   "source": "Le marin",
+   "domain": "lemarin.ouest-france.fr",
+   "date": "2026-12-03T06:39:02Z",
+   "first_seen": "2026-12-03T16:34:52Z",
+   "axis": "E2",
+   "lang": "fr",
+   "query": "mer Rouge conteneurs Suez",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "suez"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Retour de la plupart des porte-conteneurs par Suez : possible amélioration des délais Asie-Europe, mais tension dans les ports pouvant freiner les livraisons Nike.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "a62e1e94de08",
+   "title": "Hapag-Lloyd Plans Full Suez Comeback in Q1 2027",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVd0VVpPRzFPbUNqS2dLRXJvSEtZTHhPbWozNElVenpVUC1NdlpyQkFBYk1xQzhZUDZjV3h0VUtNa0Z2Y3ZHYlJhZ3BBR1hsWFFEc2pTRzV6SURUdFI5amhxUXZXSWROa2c0Z3pER0VkcVNFNEhnUGJTbEZJQnBhSEJGakxJSjVNSUNuOTdLaE1UNk56anUxTFppZ1VKVVhoT1BpSmI5TjdaYWpzV1FhTGdDY1AtdktleGtaczZn?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-12-02T18:06:40Z",
+   "first_seen": "2026-12-03T16:34:52Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "suez"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Retour complet de Hapag-Lloyd par Suez visé au T1 2027 : réduction possible des délais de fret pour les livraisons Nike, à confirmer.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "116d7846a8fc",
    "title": "Nike, Inc. : RBC Capital Markets maintient sa recommandation neutre",
@@ -192,6 +262,29 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "009ab1a875f6",
+   "title": "Alcaraz participera à trois événements caritatifs avant l'Open d'Australie",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaEpJdUg0MmltWWZKdkNmOGtpY3NaRGRibk5wbVRHQ29TYTFmbFVicUdvVGg1VTJDVXR1TWxWb2V4ck9hdW9xYXlwZkloYzZyNXRacW5GampPTkVYQ2hPVWNNcEZFX3hjOUtjT3ZZdWNSSWlJeU01SDBCZ3ZrZ1E3aGhoajNVamhyUDR2amg4MW02NFlHTkdGZldmc0puM2Z6eldNQ245X0VZYklyTmN4Y0hNbw?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-11-30T18:54:40Z",
+   "first_seen": "2026-12-03T16:34:52Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Engagements caritatifs d'Alcaraz avant l'Open d'Australie : image positive possible pour le joueur Nike, sans effet direct sur les ventes.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "7cbeb3017baf",
@@ -494,6 +587,29 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "2d25e38730a4",
+   "title": "Erreur de prix sur les Jordan Spizike ? Nike les affiche à -40 % ce lundi 30 novembre",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMmZjeG9iV2hXckF1MlJiUHJlRThtaWNITVN2YVV5S0hCRDRXVzJSSXRKSXlUQ1N1Wkd5TG03Xzc3LXJEeTNaSEFEQXZkUFlfQTlRdEpySl8xeDRfVXJDZ3pWc2h2SmNVZzNsYWhObEp5STZKNEdKSHBVRVJ1aG8tUEVEWDlCNDBjNHJ3RlprNC1uU2JNVHM1WlNNY2t6cUJyTUZnZWpHYXVCR01BU3IzQlNtNUpLd3FBZEpIUC1sVFBQa0NNcTMxSGljZUQtMGxDam5fYTV3?oc=5",
+   "source": "20 Minutes",
+   "domain": "20minutes.fr",
+   "date": "2026-11-30T05:32:00Z",
+   "first_seen": "2026-12-03T16:34:52Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Possible erreur de prix sur un modèle Jordan (basket) : signal sur la politique promotionnelle de Nike, utile en comparaison tarifaire mais peu lié au tennis.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
   },
   {
    "id": "1e4c33060ab0",
@@ -1138,6 +1254,28 @@
    }
   },
   {
+   "id": "b6bae9d2f5df",
+   "title": "Beyond Fashion’s Bleak Sustainability Headlines | BoF",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV3VxbXJHZ0o3MGlXTmxPdkNsMmdPZDJBQXdXUnNXemw5NTZGWlF3dWlKYkJfLURsd25hZ0dZYU1sWkxUQmJlbVJna0ZXXzB6RDJ1b2FQVlNMMEh6V0QwTEZkSlc2YnF5WDlzZnZrWU9JRlExZ1NmcHBYRG9vYjZmWklVVnBYcEN2WGR0QTlYaF9iVVVXajNHb0FGTTF4RmhaTFNDaTJ3blVMZw?oc=5",
+   "source": "The Business of Fashion",
+   "domain": "businessoffashion.com",
+   "date": "2026-11-27T20:00:00Z",
+   "first_seen": "2026-12-03T16:34:52Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Nike supply chain workers wages",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Bilan général sombre sur la durabilité dans la mode : contexte RSE, sans lien direct documenté avec Nike ou Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "7c4afea05613",
    "title": "Nike décroche en Bourse : le titre a perdu les deux tiers de sa valeur en trois ans, les analystes de Berenberg et HSBC se prononcent",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQYUo0ZG9NX0Z5S3UyQm9JTDRSUjdLbzJSMVc5cW41YXB1SkRHdU5kRHNSTnRaTnNxa1BsS3FscjI3a3RCX1pHU2FBSjcxMEg5QVl0QzdwNy1YNnI5SHk0SjNuSWRTQmRaRjZyc0J0MHVmeWM4VVQ0dWw3QjdXV1d6clQ3MHdVWGp1ald0ZHQ3eThnMTVOQ1NCLV9qcGs5bDI3Qk9wVVZQNl9OOHlVM2tVbV9aQVFqTVhTbWJ6ZkFaS1FmUDFrTlVYeUIxd3FlLUROYVRkSVRLeXcySDFBb1VQaUprSTItWENMV2Rma2xsOGxNV3M2TE5zWlB2Tnd1LTBCYUNCTGdZemROMEYw?oc=5",
@@ -1385,6 +1523,30 @@
    "axis_original": "E3"
   },
   {
+   "id": "7a93776ae3e9",
+   "title": "Nouveaux droits de douane américains: les pays visés s'indignent",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeVYzTWlCaGJWZ2hCQUVnd1B6elNvNHpUN0Z1SExIYk9SMmVtWFJ3U1d0d3R3b0hRM0ZvV0ppT0dHRDRxa09vYlprZTVkU1JpZ19tUUR0c0dBdVBzbDBsVTFlcTkwcjNNaTlrUDBTZmNpREttOVpxTlVuVDBuWUlyOWh4X1RHV2VYTUZrelpXSEd6VFBKcTVDaVlwNm1ibDVkYjUweTFodUNzTWpjMDJscg?oc=5",
+   "source": "FashionNetwork France",
+   "domain": "fr.fashionnetwork.com",
+   "date": "2026-11-26T10:14:43Z",
+   "first_seen": "2026-12-03T16:34:52Z",
+   "axis": "E1",
+   "lang": "fr",
+   "query": "guerre commerciale États-Unis Union européenne textile",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "droits de douane"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Nouveaux droits de douane américains sur des pays partenaires : risque de hausse des coûts et de tensions commerciales pesant sur la chaîne Nike et les prix en Europe.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "587b8dceafd3",
    "title": "Trump Riles Trade Partners With Tariffs That Undercut ‘China+1’",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNalFybkwxanpDZHdLeGlnSHN6dTBsUnoxS0Zrc3FjaDJ1ZDhGS3Y4Y09qRnNEMmhMazJfeXRlMVdnNy1RM2RoenR0VDlCOWpfZTdWME5pY19lcFlkbzIzUDgwYkN0RXVlcTRET0dEMGNpUnFUcnhkUDQ0a1dzZGpzaXByMnRvTGFMQlZZRVlMOHlBdDRfNUV2VlBPZklRdmFyeTZRWC1lZGdGX1R4MmdGRU1R?oc=5",
@@ -1547,6 +1709,31 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "4fd727236ace",
+   "title": "Tennis : Sinner forfait pour l'Open d'Australie après son opération du genou",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMWphOXdrLXdUSGF1cWw4ZTU4UTBYZEFHaC1GZk1STS15aUdxYm15X05EUlNFWHdfNEdnMEZZSFVBVlRrUmVNZTQyNUhEY0pLWERHSHdYSGhwQXRUZFR2eGpyUmZJNm94Q0doeXY4M3pEbkZvc09mdWRWMDJmZjQzTzNKZENJcXhTNGtXTWZWOGFpREIzWFdNSHBMR3ZhTThhWnFtLWhoQ1cyanBjeTFkd1MxMFlPbDRXVkNleFFSaXhfMjgyWGVmdXJyVGpxY2NKbkFv?oc=5",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-11-26T03:37:26Z",
+   "first_seen": "2026-12-03T16:34:52Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "forfait"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Forfait de Sinner, joueur Nike, pour l'Open d'Australie après opération : effet possible sur la visibilité de la marque et la demande en début de saison.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "6b662b7cd3a8",
@@ -1904,6 +2091,31 @@
     "r": 0,
     "impact": "",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "e2f6d0614567",
+   "title": "US proposes new tariffs on 14 major trading partners, the EU included",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbzZPVXJSWGlTV1kwSWlfVDZMQ2FRSFNCNUpBOWFUNTBpSEF2S0tlYm53ZjQ2U3NpRjRjejVBVjFTblhnQ0wwYWEyR2o2MjUtLVBOaHExYzMzTG9xTTdEbkZzZWE0UGZPM05NZlRPOXVxMlRlcXBHcVhqWno2UzdEUEd0VUNnTzF0V1lmYW5UZHhtdFA1eUJtQjI2OTlDY0JFWkF5Q3FCcw?oc=5",
+   "source": "Euronews.com",
+   "domain": "euronews.com",
+   "date": "2026-11-25T14:42:07Z",
+   "first_seen": "2026-12-03T16:34:52Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 6,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Droits de douane américains envisagés sur 14 partenaires, dont l'UE : risque de renchérissement des coûts Nike et de tensions transatlantiques, à confirmer.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -4387,6 +4599,28 @@
    }
   },
   {
+   "id": "da4d9fc46cff",
+   "title": "Fred Nile, former NSW politician and figurehead of the rightwing Christian Democratic party, dies aged 92",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT1JSNmlTMm9rUDhmRWlnU3VrWVNsUjVZLVV0b3o0bE5WdHB4eTJwVWpUeW9XTGNFZUZxZklzdVprNEVqWFk1TTdPemZCTDU1a2NlRjNuSjhkdjF4Y1ZpMFRVd3FfcHJLUnc3Y1BaVG1UaUpSR3JuTGEtMDBVNnZxNElPQ0FVQWlEY1JSOFRGdWlINEM4WVhFOW9JM0ZQd0toZGw0cEkwck5WM1kxZE1tMHQwcjg5eFl6aS1vXy1Eb0toVTlYX1dpc0pmMkZOZDhiRDFTb3NHc0hudWE0T0ZIUURyWEtfMDJLVTFoY1VxZw?oc=5",
+   "source": "The Guardian",
+   "domain": "theguardian.com",
+   "date": "2026-11-21T08:00:00Z",
+   "first_seen": "2026-12-03T16:34:52Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "Nike political controversy",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "211131909041",
    "title": "ATP > Mats Wilander très inquiet pour Sinner : \"Revenir après une blessure aussi longue et retrouver immédiatement sa domination, c’est impossible. Ça pourrait prendre environ un an\"",
    "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPVkdKdldLM3ZQbVRNSVJSZEJkQW43ajR0dTBiemhhbldhcVZHUkNEU1VmRW1IelQ2bVNOaGU4blcxRGgxOXhRd09lUlZKMmpWYnQ1U2xyYXQwcS1CZUtiUE1Ud0tMcVlkdFNXd3BWQ3d4Yk1ld0FOWjVGb2drT05Ic0dSblg5QzZraTl2TzFVRnNfZFFNVnB2YTBZSF9vTkMwZE9BVEdGTVYxUGJwc2wyYkhacFVISXFCc2NxQkhvaDMtNWhhclFad3gxS3YwYlZyTU1BRzhvWFlhVDFuY3FiRmw1UGFFY0RKV1VFMVFMeW5nbG5QUVBxU0U3WWhzSG5sbVNWODFNSzVGUm15NEp6ODVzV3hrVHJIbW1lcndjSE1aSG8zb09VYQ?oc=5",
@@ -5182,6 +5416,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "T5"
+  },
+  {
+   "id": "981f4258d661",
+   "title": "Newcastle chairman Yasir Al-Rumayyan to attend first match of the season",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVFdsZXczdFp0NlJpcXRNRHFrcmloZHU1NFFsUFozSnRKUTJTMDNsZy1CN21oWXltMURwb3RoejJ4Y3VyUlVrNk1ocjZfZUhwbVRXWDk0S0NjNGhKUUR5b3BlS2dCcTdlU1ZmYklYTlFuY0VOdnN5dnU3d3dGcHZJS0RZTkdsQUozUU12RWRORzhJUQ?oc=5",
+   "source": "The New York Times",
+   "domain": "nytimes.com",
+   "date": "2026-11-19T08:00:00Z",
+   "first_seen": "2026-12-03T16:34:52Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Présence du président de Newcastle à un match : contexte de sport power saoudien, indirect pour le tennis et pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "52a8640b7bf8",
@@ -26598,5 +26854,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-02T13:57:54Z"
+ "ai_updated": "2026-12-03T16:39:41Z"
 }
