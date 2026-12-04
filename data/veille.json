@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:34:52Z",
+ "updated": "2026-12-04T09:40:47Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,56 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 11,
-  "feed_errors_last_run": 2,
-  "rejected_last_run": 422
+  "added_last_run": 4,
+  "feed_errors_last_run": 1,
+  "rejected_last_run": 455
  },
  "items": [
+  {
+   "id": "b2e4f2e45fd1",
+   "title": "Tennis de table. Quitte ou double pour les Sarthois engagés dans les championnats nationaux ce week-end du 5 et 6 décembre",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQMTZRT0Q0aDNtaEJKQ3N6NFZqWWZ2MHdNTVA1QWxZRVNLRnBrWjlWU2QtbnIwS1hOY1pKZEJabW50OHJGWi03ODJTZ2lTMlNzQnZtMGRMMm1iY1RHSTUxRm94RmtzdXkxWDI5ZmY4ZDBnOWxLU1BpLW5kQndFSzVRb05TOERJckNXMXRTYzE3UkZzT0k3SEtabnRfZjgyaFNzMEdHWDFvNURlQ1lXT3p1bUdPeGVXMGY5a0FfSEpYOHViWFJJRVpYY3lwNmNsYWdPX1JyWlh2Zl8xVU85RldBUGZvWDhWNlZEdl9RTGhOa3BHcTdoM2dmX25RMmRDR184QVpjZEpueGF6LTd4WklMeS1ONEJWUHFKV2hpcTZ4Q2lWVVJVWXJPek1ac2tlM3Rtc3c?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-04T08:42:02Z",
+   "first_seen": "2026-12-04T09:40:47Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "T5"
+  },
+  {
+   "id": "406aebe1d281",
+   "title": "Moody downgrades Nike on prolonged turnaround , weak cash flow",
+   "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
+   "source": "cnbc.com",
+   "domain": "cnbc.com",
+   "date": "2026-12-04T03:30:00Z",
+   "first_seen": "2026-12-04T09:40:47Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike (shares OR stock OR wholesale OR earnings)",
+   "origin": "GDELT",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Dégradation de la note de Nike liée à un redressement long et à une faible trésorerie ; pourrait peser sur les livraisons et les collections.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "228868d682c3",
    "title": "Le calendrier de l’Avent de la FFT, épisode 3 : les médailles d’argent des équipes de France de tennis sourds et malentendants",
@@ -60,6 +105,28 @@
    }
   },
   {
+   "id": "b09e41762294",
+   "title": "EU and US revive China talks with roles reversed under Trump",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDVIcEpvR19zM1I0Z1ZFQUlTZzB1Rm90UUF2NTlXdHBQOTFVblg2TEFOWlZvTzFUSHJkR25nMUxkRURDX0dCX3BVSFhadGhfLWhmWWoya2VwcGR4NkhxbGtfWW94a2VwTWJzcHVRWmh5ZXBObU9Hb0s3VUlyQVFKcWhTM3hOVExOQ290ejhNd2VsVXB2NDRqU3JLZWpKQzNhTEJGMExoNUN5WGpEcnBGU2RUNNIBswFBVV95cUxPSzQ3MU1DRThYS0lMckIzSzh3YmxCQnZEMl9oTDJPS1plaUY5VTNnNnc2STJmTHdPc2prYmJLc050MzFyb2Y2VERZc1RSYzVQblUyMW1zMmg2ck1laDFUUlBaODM0cm1LQ0lMZENqNWdHMDdrZ1diZTFYb3NUS1E0WGxlTDZzUzk2aFZ3LTRibmNGTmhqQnV3NkFmSzNaLUxGdXo0SFJTNjExOHRLRlRwaWZkUQ?oc=5",
+   "source": "South China Morning Post",
+   "domain": "scmp.com",
+   "date": "2026-12-03T06:00:12Z",
+   "first_seen": "2026-12-04T09:40:47Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Relance des discussions UE, États-Unis et Chine ; effet direct sur les droits de douane ou les prix des articles importés non précisé dans le titre.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "a62e1e94de08",
    "title": "Hapag-Lloyd Plans Full Suez Comeback in Q1 2027",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVd0VVpPRzFPbUNqS2dLRXJvSEtZTHhPbWozNElVenpVUC1NdlpyQkFBYk1xQzhZUDZjV3h0VUtNa0Z2Y3ZHYlJhZ3BBR1hsWFFEc2pTRzV6SURUdFI5amhxUXZXSWROa2c0Z3pER0VkcVNFNEhnUGJTbEZJQnBhSEJGakxJSjVNSUNuOTdLaE1UNk56anUxTFppZ1VKVVhoT1BpSmI5TjdaYWpzV1FhTGdDY1AtdktleGtaczZn?oc=5",
@@ -80,6 +147,30 @@
     "r": 2,
     "impact": "Retour complet de Hapag-Lloyd par Suez visé au T1 2027 : réduction possible des délais de fret pour les livraisons Nike, à confirmer.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "f5064f63ec4d",
+   "title": "News Premier Alliance to route two more Asia-Europe services through Suez",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQUFzbEFzdUhDZUpzR1JmNS1iTzVtT0M4RldlUmI4bE9zY1AxbkZMSTRGOHJEWFhCa252S1g2OEhvTENVYXloVm9FVEJTc1BQam1XSGxteXhvd1RFUjFHQnlGYkZGYVhPRk9MSW5ycno3aWNwMmp1M3dxQldlaF9tRTY5dVdxUl83NGJxeVZsR0pmc2lwRms2eA?oc=5",
+   "source": "The Loadstar",
+   "domain": "theloadstar.com",
+   "date": "2026-12-02T13:17:06Z",
+   "first_seen": "2026-12-04T09:40:47Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "suez"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Retour partiel par Suez sur deux services Asie-Europe : délais de transit et coûts de fret pourraient évoluer, à suivre pour des réassorts déjà en retard.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -26854,5 +26945,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-03T16:39:41Z"
+ "ai_updated": "2026-12-04T09:45:51Z"
 }
