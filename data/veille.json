@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:40:47Z",
+ "updated": "2026-12-04T19:03:51Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,125 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 4,
-  "feed_errors_last_run": 1,
-  "rejected_last_run": 455
+  "added_last_run": 7,
+  "feed_errors_last_run": 3,
+  "rejected_last_run": 417
  },
  "items": [
+  {
+   "id": "cb9c60adb4f0",
+   "title": "Alexandra Eala, 21, becomes Jollibee's first-ever brand ambassador",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM0NwZE5wcmloN1VGOUhvdGJLaGFrRXdoRUxQR1JNSnk0bDNZNlNkYkg0RjRFSDdVejhnUjJWZEFBcHpGSXlUTk9rNGpxTDRnZG9oYzdBWGtfRDZQZE1vcnZ5dHBjWl84M0tjVUVyM2ZGWGJON01QOUV0OWNWQjBYRkY0OVZMOW51WU5ZZg?oc=5",
+   "source": "TennisTemple",
+   "domain": "en.tennistemple.com",
+   "date": "2026-12-04T17:20:21Z",
+   "first_seen": "2026-12-04T19:03:51Z",
+   "axis": "T4",
+   "lang": "en",
+   "query": "Sinner Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Le titre ne mentionne pas Nike : contexte lointain sur la valorisation commerciale des joueuses hors équipementier.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "c16bda107186",
+   "title": "Rhone names first president and apparel faces new tariff woes",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVXN2Ujl3Mmc4TUZDVDI4SVpjanN4U3NCNG1PbEE3cW8zenRRRURZbVNVOG9YUFkwQVZjQW5tZHZRMWgxR01tTFpMNHVwaEVlM0JMZWMxYktQSGQtM3YxQjFqajI1OGcyTEVpN0xJczVHaEU3ekF0ZUx4QzdLYlVjb08zTDlkSUowTW9yS0g0ZWttTGVXcGRWVE1Qcm5wdUlaR2lWR1dZc3RHRTNWSC1GdE9ubw?oc=5",
+   "source": "Retail Dive",
+   "domain": "retaildive.com",
+   "date": "2026-12-04T17:01:56Z",
+   "first_seen": "2026-12-04T19:03:51Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "Nike tariffs",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Nouvelles pressions tarifaires douanières sur l'habillement, sans mention de Nike : peut renchérir les collections textiles importées par Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
+  },
+  {
+   "id": "9e1d95d14528",
+   "title": "Moody's dégrade la note de Nike alors que les ventes en Chine s'effondrent, ce qui accentue la pression sur le",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQVW45c3FqRE1kSFdZYWtqU2dlOVprTUVBbU1FRlQxVlZ1Y2hJWE1nMDh4OHRVaEhLUTg3OFotdkxDSXp2RUd3UmJhejg5TUN5LUhmZWNycHlMdHJ1V2hLTU1wWGNFUHFHS0pWaEliQ3E2dTItSnl5MnlEZTdzVlhUd2hPTU9QeHlQUW1HN2Zqc0Z4UnlTTHVMcExZbF9BdldWYWtYaG5pSU1UVFA0Nk9EMzFRdm4yWDlYb3dZZ1BfNGZZb01Ja1BFbHlKazRwU3RBcXpHXzRpWnd6ZU5EREprLUNZOG9FR1lBVFZBN2VKc0FNSE5MaUJIVUM2V19oTXZqN0FPbmFVMEhQMUFKbGxQa0VTZmVNS2VSVFlBQzFxSmdfMG9FbWlmT1hIbWt6akRVbFV6R1VMZjkwQdIBugJBVV95cUxQVW45c3FqRE1kSFdZYWtqU2dlOVprTUVBbU1FRlQxVlZ1Y2hJWE1nMDh4OHRVaEhLUTg3OFotdkxDSXp2RUd3UmJhejg5TUN5LUhmZWNycHlMdHJ1V2hLTU1wWGNFUHFHS0pWaEliQ3E2dTItSnl5MnlEZTdzVlhUd2hPTU9QeHlQUW1HN2Zqc0Z4UnlTTHVMcExZbF9BdldWYWtYaG5pSU1UVFA0Nk9EMzFRdm4yWDlYb3dZZ1BfNGZZb01Ja1BFbHlKazRwU3RBcXpHXzRpWnd6ZU5EREprLUNZOG9FR1lBVFZBN2VKc0FNSE5MaUJIVUM2V19oTXZqN0FPbmFVMEhQMUFKbGxQa0VTZmVNS2VSVFlBQzFxSmdfMG9FbWlmT1hIbWt6akRVbFV6R1VMZjkwQQ?oc=5",
+   "source": "Boursorama",
+   "domain": "boursorama.com",
+   "date": "2026-12-04T16:29:58Z",
+   "first_seen": "2026-12-04T19:03:51Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "La dégradation de la note de Nike, liée à l'effondrement des ventes en Chine, peut peser sur ses marges et ses allocations de réassort.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "32c242bc2dc8",
+   "title": "Moody's abaisse la note de la dette de Nike à « A3 » en raison des craintes persistantes concernant son redres",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTG5UV0cwbE5GWlhDUC1yMWw1SUhmbWJtbXNScGlSeTVXYV9tMW5NdDlIcDByZFVveXEtc3oxVm1jdXVZVUlxdERqUjVLMXJqdi1NcjZjQzJ2TVhlZlAyaXNob0tVZXROOXBFUVlVU2ZnSnhzNjZ1ZjRoaUdqUTh2RXNxYUpoWTBoZlRWSkNER0pselNqVVF6b1dnZzdfZ0M0MGtETnZRZmh4dmkxdVpCM0ZjeWVDNUl4eXB2YkJIRlBmNHlick1zODBtOEhGOGMxMG83WVFqcUhSY0UxeG01d19lMV9LTFIwOEpIYnAxamJ1MXpZVWJwVjJTa0FGSDZoNnRJeGpiNlAzSVhaQjl3T2RsajlxMWRTUWF3bll3Y9IBnwJBVV95cUxOTG5UV0cwbE5GWlhDUC1yMWw1SUhmbWJtbXNScGlSeTVXYV9tMW5NdDlIcDByZFVveXEtc3oxVm1jdXVZVUlxdERqUjVLMXJqdi1NcjZjQzJ2TVhlZlAyaXNob0tVZXROOXBFUVlVU2ZnSnhzNjZ1ZjRoaUdqUTh2RXNxYUpoWTBoZlRWSkNER0pselNqVVF6b1dnZzdfZ0M0MGtETnZRZmh4dmkxdVpCM0ZjeWVDNUl4eXB2YkJIRlBmNHlick1zODBtOEhGOGMxMG83WVFqcUhSY0UxeG01d19lMV9LTFIwOEpIYnAxamJ1MXpZVWJwVjJTa0FGSDZoNnRJeGpiNlAzSVhaQjl3T2RsajlxMWRTUWF3bll3Yw?oc=5",
+   "source": "Boursorama",
+   "domain": "boursorama.com",
+   "date": "2026-12-04T14:55:49Z",
+   "first_seen": "2026-12-04T19:03:51Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Abaissement de la note de dette de Nike à A3 : même événement que l'article précédent, confirme la fragilité financière de l'équipementier.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "db9ae40ff999",
+   "title": "ATP > Dix jours après son opération, Jannik Sinner donne des nouvelles",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWtrR0t0aWlNV0VGT0FWV3FlTzhaNTRLNTg3MEF4T2RqQzUxTnVxUkt3Z0s0a3k1YlVDRmMyem13QWNYNHIyNU5OSTVXV1U1N0Z5WVZuT1ZCc1pDYnNVNW9IV0luczV2QVo4enJ2eVRLbWtNMm9vaEtYeERPSHY5bEpSakpZY0ctV0dQYzVRWURJM3h4TkZjOE12cw?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-04T09:54:00Z",
+   "first_seen": "2026-12-04T19:03:51Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "L'opération de Jannik Sinner, joueur Nike, peut affecter la visibilité de la marque et la dynamique des ventes de tenues en magasin.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "b2e4f2e45fd1",
    "title": "Tennis de table. Quitte ou double pour les Sarthois engagés dans les championnats nationaux ce week-end du 5 et 6 décembre",
@@ -471,6 +585,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "f728125a0c85",
+   "title": "A Growing, Aging Global Fleet Faces a New Era of Shipping Disruption",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjBQUkpFX0tydWhZN0F1S291R3FNUE1fbVNJUUJiT0N0UlNmdXExam9RcXVTVGt1ZWctamd3Z0V2LTJOZm9qcUN5ZVVzZFk4bVhrNjdCTno3dG9qdlhXM1lRQmdhOFczbzFIa3czVFVkRlpzWDR0NVI2V2gwcXM4aGpaOFo3ZTc4NXcxTkFnNVVyZlU?oc=5",
+   "source": "gCaptain",
+   "domain": "gcaptain.com",
+   "date": "2026-11-30T15:21:07Z",
+   "first_seen": "2026-12-04T19:03:51Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Une flotte mondiale vieillissante et des perturbations maritimes peuvent allonger les délais de livraison Asie-Europe des collections Nike.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "3855bae71b7e",
@@ -2064,6 +2200,30 @@
     "r": 1,
     "impact": "Enquête tarifaire américaine sur l'habillement indien : indice de tensions possibles sur les coûts du textile sourcé en Asie, impact direct limité pour Tie Break.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "03fe1c6091e3",
+   "title": "Que risque Arthur Rinderknech après le refus d'un contrôle antidopage ?",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcndFTWJhUEJDRjVweTRteWhaTlo5dV9uT0ZDNnFsWUxvN25KbFdqZmtFZkRZaVZfT013Zk5YWVlNVHB2UlNqYVhWa3RCWkVNZ1BRQUdpS2ZFbHdrOVB3ODN5dHBxTTJlM2owZXEtblRhZXFON0NNYmp3Yy1ZQmFSNkc1a1JLMDlwdVdIUXJaanA5aDFEczZjc00tZDJVQzFxdjdmM09QMXU0QXl2RWdnSUptUndmTDd6aXY3TmszT0ZwTUtFZXc4Mk5lRmpOajlKV2M0VzEwcUVYWkdEeWZGMWdZczRhcmRJ?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-11-25T17:58:00Z",
+   "first_seen": "2026-12-04T19:03:51Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "dopage"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Refus de contrôle antidopage d'un joueur, sans lien direct avec Nike : contexte sur la gouvernance antidopage du tennis.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -26945,5 +27105,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-04T09:45:51Z"
+ "ai_updated": "2026-12-04T19:09:22Z"
 }
