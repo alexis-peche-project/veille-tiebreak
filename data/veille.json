@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:26:45Z",
+ "updated": "2026-12-05T13:20:39Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,34 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 5,
+  "added_last_run": 7,
   "feed_errors_last_run": 3,
-  "rejected_last_run": 453
+  "rejected_last_run": 406
  },
  "items": [
+  {
+   "id": "169372fdd966",
+   "title": "ATP: Buenos Aires pourrait perdre sa terre battue et son site historique",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRlU0VE0yWHhSVjByTEJBTGZrZ0xYVzJwWmFJTnZQajZRZEdkaEpVWDNwT1VsTHV0MExvV0JhRngyRTctd2NWNHZ6dGJUWlRuNUpRWXFsSnJBZ040aG9KMzdrenZlVnBTcXVCNW9yck5qVjN2ZGZDdzU5REhISHFTSTFLek5FVmhfc0dITmlKMk1Hd1RXYXEzckJDMTRkMHpINGE1ZUZHZ1dKdHBFT2xGU2VnSVZNUdIBtgFBVV95cUxNeDVqT0ZKUTJmbzlOT2I4NkJxLS1UQ29CTnkzTkJmYXI2NFVaVGZmbnRpMGJkT05nUjRubTdfNVNVZ0FUX1NyZTZCcEFkVFhRaHBOS0pvb0dGV2dkZ2J0WGxvY0ltTU95Y3djbEFxajRnLVZtbTY1UHBCRGlQYjZXQUd0QUgyVFBOendtSWJMc2VKTEtLNDhMZ2VVWGdYWUtaZkRRZk9XcHkwSDdxM0YzX3M4WGM4Zw?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-05T09:39:00Z",
+   "first_seen": "2026-12-05T13:20:39Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Aucun effet direct sur Nike ni sur Tie Break ; possible impact indirect sur le calendrier de la terre battue et la demande saisonnière en chaussures et tenues.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
   {
    "id": "cb9c60adb4f0",
    "title": "Alexandra Eala, 21, becomes Jollibee's first-ever brand ambassador",
@@ -195,6 +218,28 @@
    }
   },
   {
+   "id": "f53132022935",
+   "title": "Moody's abaisse la note de Nike à A3 en raison d'un redressement prolongé et maintient sa perspective négative",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNR0preTdET2dYbGhqR05qU1B6Q1RCTC05WE5fa0gtQVBubjdycGlFY0lZTnNRWWpUa1d6YWFBOVQwUm9vXzRTbVlYQ1ZsWGpVTlJDdlR0N1JQalVWdGdrLTJXOF9pc3lwcUdLQXBUT2thZUtLNjAxUVVWMjhOT1gzMWpPUnNwSEY0d2p2SVFXcDZFVm9BNl9jWW1ldHVIVFozNjVyY3EwbnpTN2h4NkZ1Q1FKQUR6dWR0YjVtUW9GZkhJODkwaU5rZ0MxMS0xWllwVFRoLXo2eEpiWlN1MkQwQkZMNWV2WGxZRFZ2RkViVUxBQQ?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-04T02:35:42Z",
+   "first_seen": "2026-12-05T13:20:39Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "La dégradation de la note de Nike à A3, avec perspective négative, confirme un redressement long et renforce la prudence sur la stratégie de distribution et le budget de Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "ad455f2eb579",
    "title": "Moody’s abaisse la note de Nike de A2 à A3, avec une perspective négative, anticipant un redressement prolongé et une faible génération de trésorerie",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNXllSFRMaVdocGFZSVRCT29WNmNBVkp2aVVjYkx0b09NTHNSLTFwWDNISkd1Rlk2SzlCdnprQkcwb3dYSG1rWXZkRkhyNTRmdXEzMVd4ZG1tRlF3Vkt0NGNFbUVKX0Z1elFrV3hEMzgxYkZzemZkZXVoU1ZOX1VYYWFRMUVORkxydkdFdlBGT2JHNll4Vm1iZ19Wckp4ZXlObExBelhPRjVuZFdWWk9FQzk0SWN4SDdTU244OVVVZHoxSWdkc09XeUFGMGwxcUM0Zy1LV2xMMWpXd3duakthOFlmZVlESENOaC1DYjBn?oc=5",
@@ -305,6 +350,30 @@
     "r": 2,
     "impact": "Retour complet de Hapag-Lloyd par Suez visé au T1 2027 : réduction possible des délais de fret pour les livraisons Nike, à confirmer.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "a18fc6923978",
+   "title": "Saudi Arabia's PIF to take 25% stake in Red Sea Aluminium",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2tKckZrWGVkdUVzWGI1WEpGYWJnNUp3REVTMFd4cDQ4cU5xTWZBTVRSSmhHYTdXNmc2R1JhQWc1b0lvZENrR1VQQkxGQjBCTV9wRFJGZnZkYnBFRGRSdlFZYXpuNVFXY3JpMEdlbG5sbzdkMUM0bnFPZV9vMVdVU0p0VHIzcEcwUy1FdklHWDBxZ1pNc0IwU3pRS05OTEI0VHAyTEdCUGZ4cWstUHU2R201OFRMQVE?oc=5",
+   "source": "The National",
+   "domain": "thenationalnews.com",
+   "date": "2026-12-02T14:46:56Z",
+   "first_seen": "2026-12-05T13:20:39Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "red sea"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Pas de lien direct avec le tennis ni avec Nike ; illustre l'élargissement des investissements du PIF, contexte pour lire le sport power saoudien.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -441,6 +510,30 @@
    "ai": {
     "r": 2,
     "impact": "Rapport américain Section 301 sur textile-habillement Chine, Vietnam et Bangladesh : possible hausse des coûts de tenues Nike importées et tensions tarifaires.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "cda93cfeb044",
+   "title": "Hapag-Lloyd to make full return to Suez Canal in early 2027, CEO says",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbWdKU2g2WHJCOFNzRTBrSkp1Mm41OEJrV3JQSWF2eEhxbC1lX3k3amJ5WHB1VHhoVlc4NFBKTS1uWXdyYUxwa1pNVFRjaC05d2w3R0ZpQ3VQZzJZT3BLOF9ZWEhfZnY4Vmg0UGZsMlh5TXFHZnh5OERja3NHR2lvMnhJcl9FRWZKY000UExweGVZLWQ1N2pYYXZ4VjNncE5EekRrUzJIdUdwSm42WFRF?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "date": "2026-12-01T11:51:54Z",
+   "first_seen": "2026-12-05T13:20:39Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "suez"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Un retour via Suez dès début 2027 pourrait réduire délais et coûts du fret Asie-Europe, point clé pour les livraisons Nike à l'automne 2027.",
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
@@ -7257,6 +7350,28 @@
    }
   },
   {
+   "id": "784452a9dc09",
+   "title": "Nike CFO Says It Will Take Two Years for Jordan Brand to Return to Growth",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYklwaGJJRTlnUEJnQVpHbzdKVW1aWkxzUmdaTXRJRUxtc1BZTmEzNzNnQU56OFF2RlFHUFJsY2FBbXZmdmwtWktDajdwczJOY1lxMmJwby00NFI3SHBhMC1RaDdrTmFwak8xRDJSZG1CXzFfUS1RM3l0QXprRWhtQkw0QW5ab1E3UFpwRXVwTUp2cVJMeEQyendETElOZmdzWFVNWGtldEhjTjl0WmJr?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-11-17T08:00:00Z",
+   "first_seen": "2026-12-05T13:20:39Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike wholesale partners",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Deux ans annoncés pour que Jordan repasse en croissance traduisent un redressement lent de la marque, cohérent avec l'absence de croissance attendue avant 2029.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "5c7750a8a276",
    "title": "Avant même le Black Friday, ces Air Force 1 n’attendent pas pour passer à -30 % chez Nike",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSThZWmczakEzUWZRT1NhNFgyYWhNLUNuMWtoY24yRXVXdkNuVFdLOUhwNnNuRU1ISWxlV1FVNmZJazNjMjdEQzZGSTd5UzR2QlRhUmtpN0NvVkNTbmdtZURpOW5jSzJSVmFuMUppNFpMM0VUYVdCYWVhSEt4Z3RxMWVfOG1fSXh0eE1yaGFydndycXR5Uzh2SEtxa0EyY0lEaHA3UzliRjh4UDBCbGRMM0R4bEF1SGNOdUJHbWt3VnlJMGx1YlJRRUtSLWdSaDg?oc=5",
@@ -7980,6 +8095,29 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "35ef168c124f",
+   "title": "Masters WTA. Elina Svitolina impressionne et rejoint Mirra Andreeva en finale",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdjJGUlRBNUVFSzhKUmx1Z2dDSHV4Q2xLeWZxQ0F6U3Z6X1E1ZVVWSm9rSUtsdWt1VDc2UUR0ekxlanc1bVVHekh6VFAtcUpVVlZtX2h2dWVaUktQV05LS1dOdDZsNFZDN2h3QlZiYWZKaHpCbWVnTlhkcHotaWljN2RCNGJBUkZnV2tfdTlzTE9nX2RRS09VZER0RXRvdFZPMTRBRVhCa2N4TUNqekIxR2EtQ0lNNy1jMzZXMzJJQ1hiLTVZWlhEVHpNejZaenY1QnVnWEhHZ0hGU2toVmF0OEVtRmVJZmZJZWJ0d3BBYw?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-11-15T08:00:00Z",
+   "first_seen": "2026-12-05T13:20:39Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Résultat sportif sans lien évident avec Nike ; aucun effet direct sur les ventes ou l'image de Tie Break à ce stade.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "T5"
   },
   {
    "id": "9d6b97ab6891",
@@ -9607,6 +9745,28 @@
     "r": 2,
     "impact": "Commentaire sexiste visant Sabalenka, joueuse Nike, condamné par beIN : exposition médiatique de la marque, risque d'image limité pour Tie Break.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "0f36cb697619",
+   "title": "Fast-growing order book looms over container shipping industry",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNDNOR0N5OVZiUEIxTGR2S2RlSlNTUVRaelhkajdybEY2TFFCdWNuc29QRk9sTFU0MHg5V2dXWWVCNmVsNkc1Ty1yTE9CWFVnYUhka0QzTGlUamxUSjA2Y3JtU3FKWFFHa2hkM2FKM2wxTDVVTm5kRVZpMHR5ZmpkT2l1YnpqVTZ3WEZMNjlwX1kxZXV2aHN5TkxiT2FVMVk?oc=5",
+   "source": "Journal of Commerce",
+   "domain": "joc.com",
+   "date": "2026-11-10T08:00:00Z",
+   "first_seen": "2026-12-05T13:20:39Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Un carnet de commandes de navires en forte hausse pourrait peser sur les tarifs du fret à terme ; à surveiller pour anticiper les coûts d'approvisionnement Asie-Europe.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -27215,5 +27375,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-05T02:32:05Z"
+ "ai_updated": "2026-12-05T13:26:10Z"
 }
