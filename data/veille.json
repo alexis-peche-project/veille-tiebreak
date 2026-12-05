@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:20:39Z",
+ "updated": "2026-12-05T21:54:21Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,33 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 7,
-  "feed_errors_last_run": 3,
-  "rejected_last_run": 406
+  "added_last_run": 4,
+  "feed_errors_last_run": 5,
+  "rejected_last_run": 401
  },
  "items": [
+  {
+   "id": "a8d0a8d56587",
+   "title": "Pro A messieurs : le TC Boulogne-sur-Mer double la mise",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSXJLbFg3VUphSzZ6VWJxelJPdGdfWnJEYVFGM1FwaVRHMnFBMmdoQURBQWM1NGFMd1VsU3ZBVXhKYkxMSGtKcVVRTVRSZVFEUWd5dWNPZ0RwR2h0cnAwdkFWVDdKazNDLWZJMmtpXzdybXIxWlFoYVJwN2tQRU5pRDlkYV9YQjVsSEdYT0p1RzVYdEE?oc=5",
+   "source": "Fédération Française de Tennis",
+   "domain": "fft.fr",
+   "date": "2026-12-05T20:04:35Z",
+   "first_seen": "2026-12-05T21:54:21Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "A",
+   "score": 3,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Compétition par équipes de clubs français, utile seulement pour suivre la vitalité du tennis club, principale clientèle de Tie Break. Aucun lien direct avec Nike.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "169372fdd966",
    "title": "ATP: Buenos Aires pourrait perdre sa terre battue et son site historique",
@@ -258,6 +280,28 @@
     "r": 3,
     "impact": "Dégradation de la note de Nike, perspective négative : redressement long et trésorerie faible, risque de tensions sur livraisons et conditions pour Tie Break.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "b1fcfbe57e66",
+   "title": "Nouveau directeur pour l'Europe du Nord chez Puma",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNWVubTdUT0FsTTlld1IydF93UEZrZlpCS2lvbVVPa2dOaHFuMDJRTTBnMC1PRmRlTEFIN2RTcFFmc21abmtoUWJVcDRYR2dTSTBVSVlWdG1CNXE3UlkycHNtWFFjckNCLWJUMWs2NEFQclpRMDdHbF9Kb2RvQ2NDNC1SYTNWOUFVX2VobmQtajU5Rm45WnVpdFRrWHFMLVNFemRsRHd5RDlmYVp3Vnl4MVdmVHg4WUc5LXBCN2QxZW1OOEE4R2VtUXhCWdIBywFBVV95cUxPNWVubTdUT0FsTTlld1IydF93UEZrZlpCS2lvbVVPa2dOaHFuMDJRTTBnMC1PRmRlTEFIN2RTcFFmc21abmtoUWJVcDRYR2dTSTBVSVlWdG1CNXE3UlkycHNtWFFjckNCLWJUMWs2NEFQclpRMDdHbF9Kb2RvQ2NDNC1SYTNWOUFVX2VobmQtajU5Rm45WnVpdFRrWHFMLVNFemRsRHd5RDlmYVp3Vnl4MVdmVHg4WUc5LXBCN2QxZW1OOEE4R2VtUXhCWQ?oc=5",
+   "source": "Boursorama",
+   "domain": "boursorama.com",
+   "date": "2026-12-03T13:34:00Z",
+   "first_seen": "2026-12-05T21:54:21Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Nomination chez Puma, concurrent de Nike en équipementier sportif. N'a pas d'effet direct sur Nike ni sur Tie Break à ce stade.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -744,6 +788,29 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "68d1633c9a74",
+   "title": "Tennis de table. L’équipe de France continue son sans-faute à la Coupe du monde mixte en écrasant la Grande-Bretagne",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPSWlHSE9iNXdtblJrV1c3bmxlbHpmSHRCa3FpUGxMclZCMFpoLU5jTlg2WEJ0N1h2OGsydndBZkxMQWlUNTJVTk1ENWZqZ0ZhTVdKNWdxSTRyVzFITEl4MjFRTzVQSkt2VWRVb01iNWdUN0UxektheFZnXzlBTDZyNERpNVJZelRZR1V1LUczVVdPdlFpN1dIWGR1ZUE5SmhNV2V2TFl6VjdNcFlUSWVOQmZPaTVhcWdZbkt5bXF6eUxsNE9XMTBNeUtRTFhGU1ExNDdOYVNzTlpHOER4blYyWlc2bTgzdjl4UUVVZ0dLeWtvb2ljWDNMOTJQcnYtUWhrUzRtSlFfSGdFY1o4NEJMZHVYTTRtS1VzbW5TQkczcnE3Tk1DLVJJNQ?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-11-30T14:06:47Z",
+   "first_seen": "2026-12-05T21:54:21Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "T5"
   },
   {
    "id": "3855bae71b7e",
@@ -5372,6 +5439,29 @@
     "r": 1,
     "impact": "Nike devient partenaire vêtements de la F1 ; signe d'un investissement sportif de la marque hors tennis, sans effet direct sur Tie Break.",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
+  },
+  {
+   "id": "4e95da85ecc3",
+   "title": "Nike commence fort son Black Friday avec cette paire d’Air Max 90 à - 40 %",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbm9LSE5xaHZ0WXNrbmk4Z19RcmFPZ3FmZHVyYXExaUdLSnp3VjQ1dmExTkN2aDVfSk0xOERQQnlpcjlGSF9YMG01ZlZqX1lWNlE1bUtrY0FQb05GcEFIMGlEc0lYNGN5UXREaHo4cjFFbmZJTzh6UUgyVjRmbGVseTdPcFU4eV9sWkR1dnVRYS10bWZiMnRIOXNaaHdzN3NvV3ltc2M3Q1RzRVVpSEsxV0V4bVRVeWNWQzFZ?oc=5",
+   "source": "20 Minutes",
+   "domain": "20minutes.fr",
+   "date": "2026-11-20T08:00:00Z",
+   "first_seen": "2026-12-05T21:54:21Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Nike lance des remises fortes pour son Black Friday, ce qui peut peser sur la perception prix en magasin et l'écoulement des stocks.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E1"
@@ -27375,5 +27465,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-05T13:26:10Z"
+ "ai_updated": "2026-12-05T21:59:20Z"
 }
