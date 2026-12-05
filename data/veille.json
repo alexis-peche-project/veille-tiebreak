@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:03:51Z",
+ "updated": "2026-12-05T02:26:45Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 7,
+  "added_last_run": 5,
   "feed_errors_last_run": 3,
-  "rejected_last_run": 417
+  "rejected_last_run": 453
  },
  "items": [
   {
@@ -80,6 +80,28 @@
     "r": 3,
     "impact": "La dégradation de la note de Nike, liée à l'effondrement des ventes en Chine, peut peser sur ses marges et ses allocations de réassort.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "29d0992f45ff",
+   "title": "Arabie saoudite : sept personnes exécutées en une journée pour trafic de drogue",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaEloS2dDdFFxZ01Fbk81bG5ybUxDY2Q4TW1hRmYzeDVCaWZKSXE5cG1TMDI3NGRaeGwyMFpSSXhaYnZSMTZSbC15dDRQTVUzOEhKUS1VYy1BUjQ1eEJUN1plX0V6VXRHOWpfbjJTdkd2Z1Z1MjhyRkQ4NXlDMWllWW4zOGFzVnJEU1dXS011UjZwSzVoUDZPWE10VWx5LVhpSnJ4d3BTTGZwY2VtYjNaM3hxRzJJeEpKNE1uYnNWaDRodjViUU1j?oc=5",
+   "source": "Sud Ouest",
+   "domain": "sudouest.fr",
+   "date": "2026-12-04T15:52:02Z",
+   "first_seen": "2026-12-05T02:26:45Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Ne touche pas directement l'activité de Tie Break ; contexte lointain sur la gouvernance saoudienne, utile si l'on traite du sportswashing lié au tennis.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -168,6 +190,28 @@
    "ai": {
     "r": 3,
     "impact": "Dégradation de la note de Nike liée à un redressement long et à une faible trésorerie ; pourrait peser sur les livraisons et les collections.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "ad455f2eb579",
+   "title": "Moody’s abaisse la note de Nike de A2 à A3, avec une perspective négative, anticipant un redressement prolongé et une faible génération de trésorerie",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNXllSFRMaVdocGFZSVRCT29WNmNBVkp2aVVjYkx0b09NTHNSLTFwWDNISkd1Rlk2SzlCdnprQkcwb3dYSG1rWXZkRkhyNTRmdXEzMVd4ZG1tRlF3Vkt0NGNFbUVKX0Z1elFrV3hEMzgxYkZzemZkZXVoU1ZOX1VYYWFRMUVORkxydkdFdlBGT2JHNll4Vm1iZ19Wckp4ZXlObExBelhPRjVuZFdWWk9FQzk0SWN4SDdTU244OVVVZHoxSWdkc09XeUFGMGwxcUM0Zy1LV2xMMWpXd3duakthOFlmZVlESENOaC1DYjBn?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-03T23:27:04Z",
+   "first_seen": "2026-12-05T02:26:45Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Dégradation de la note de Nike, perspective négative : redressement long et trésorerie faible, risque de tensions sur livraisons et conditions pour Tie Break.",
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
@@ -6746,6 +6790,28 @@
    }
   },
   {
+   "id": "393ae1de50d4",
+   "title": "Nike Inc. Maps Out Road to Recovery with Ambitious FY 2031 Growth and Margin Targets",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3ZRZFdmMlNaeTNsMm1wX1c0Qnc1Zldoam5BVjhSeWdCbkVWdkdvOUt4eDJjOFZVcXpQNXBIUnYyZmJRMjhTSDQ2eWRjQ19pQjFwYVVYbXE3RGVIcU9ZLW9Qc2VjU1ZsZjU0RHVtakticVRnaFdITjltWko1UnVkclBTSDZrbkRZUHNNbHZ6eDRHME1fRnpIOGJsa1JjRHVx?oc=5",
+   "source": "SGB Media Online",
+   "domain": "sgbonline.com",
+   "date": "2026-11-17T16:25:30Z",
+   "first_seen": "2026-12-05T02:26:45Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike earnings guidance",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Objectifs de croissance et marge Nike à FY2031 : horizon long, reprise attendue après 2029 ; Tie Break doit planifier une dépendance prolongée.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "92cf82e16180",
    "title": "Nike progresse et vise une croissance de ses ventes d'ici 2029 ainsi qu'une augmentation de 5 milliards de dol",
    "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNVzlIWHhqT3I4YkhMcDR1RFZRWFZnYXNzYmhDeFFhNk9ERWpKWWN1WmVGcVduTHdPckZqUjNXNEZjUjhSZ2RkaFhBRjFWTkRvNlJvcUNuUW4yMkRjSVh2Z3p2VkN0MUlITzd0SnVEb2hyUWhPeTJ6aFZpSk1zNlZXMVdRZmY5M2RnTGJDV0U0QW9YT1BaYmlsRXE4akNabDI3aVZ1R0NfbmxlQkNaQmJnQXZqV2lWdUxybzVxckRIclBIeDBHQUlvQ2txVEdkLWs0VjlhczBHZW5PenFrY2JkOGRYY01TNWF5MExIelB4LWpyT21jWFQ5d2NWRWNFSF9nQnFxbDc4YmdNM1dzei1OMU1Tem0zRGZkUGtRaHhIdmt3QWZEYk1IYzJDZ2h2Qk9vRmlxd1J3aVRXS3Axd1c2amgtazl3U0o0alF5dGFpeUZ6cEHSAdMCQVVfeXFMTVc5SFh4ak9yOGJITHA0dURWUVhWZ2Fzc2JoQ3hRYTZPREVqSlljdVplRnFXbkx3T3JGalIzVzRGY1I4UmdkZGhYQUYxVk5EbzZSb3FDblFuMjJEY0lYdmd6dlZDdDFJSE83dEp1RG9oclFoT3kyemhWaUpNczZWVzFXUWZmOTNkZ0xiQ1dFNEFvWE9QWmJpbEVxOGpDWmwyN2lWdUdDX25sZUJDWkJiZ0F2aldpVnVMcm81cXJESHJQSHgwR0FJb0NrcVRHZC1rNFY5YXMwR2VuT3pxa2NiZDhkWGNNUzVheTBMSHpQeC1qck9tY1hUOXdjVkVjRUhfZ0JxcWw3OGJnTTNXc3otTjFNU3ptM0RmZFBrUWh4SHZrd0FmRGJNSGMyQ2dodkJPb0ZpcXdSd2lUV0twMXdXNmpoLWs5d1NKNGpReXRhaXlGenBB?oc=5",
@@ -9681,6 +9747,28 @@
    "axis_original": "E3"
   },
   {
+   "id": "b6d94fcc34b9",
+   "title": "The Week in Charts: Crude tanker correction worsens in wake of US midterms | Black Sea shipping activity plunges as escalating attacks deter owners",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNYW9jS3NpZHc0Z3hvcjEwR1UzU1g5VnFxbUg4ZUp6NkJDZTlHUm1LTl9CZDY5bUNndURDc3FfYzA0RDdDZmV1TU52ajZweU9FTVdKejZDT25VNmhSOE8tMFNob2Vtc2I5QjRfZWFhLXBHbTVzbWZMcWU3V2RMVndPSEx5Rm1XRm5PYmo0eXFTelgwVEl0T3I5Qm9BQ2hkUjk2b1E3UjVnWVRWNjhMUjhJeURYYVZTbE5yTEVMYkRwZnY5OHdOSWxFUVBVcC1Rc3RwMFFQUWJRRXNtSnlVUWJoUGZ0Y0h3MjRsNExMR29taXFhMDc2amJiamVKaFFMcUxrSUxHOFhBbGpjbTU1MGQ0?oc=5",
+   "source": "Lloyd's List",
+   "domain": "lloydslist.com",
+   "date": "2026-11-09T08:00:00Z",
+   "first_seen": "2026-12-05T02:26:45Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "1ab2e6e4d72a",
    "title": "How yesterday's waste is becoming tomorrow's fashion",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEbGRfVmctNTRyeG5BbHVEUDZ1WWNYTHVxX3FLQ1ZLa0pMWXpRYkNKdHpnUTNRWUZHM0dFYldfS19RS08tSjNUUC1aNWFybGkwZmtkd3BkQ3V5RTg?oc=5",
@@ -10418,6 +10506,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "T4"
+  },
+  {
+   "id": "66913ba34238",
+   "title": "News Calmer waters for container spot rates, but 'fragile' Middle East a threat",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ3dXa0F3cmxQV3RBMmh6R1BkOG5ZQlk1M1A3aHpsc2ZWQnlNeThvXzJXdnFscm9ucFE2c1IxbWZNV2NYNVdoUFhCY3VYa04yRmVhX1R0amJlVWFOMXFENUZNeVJSVllIZGRXeWlMaXZ0MTZVeUY3ZjhyOFZidzktUlhfc0pyR2hWaERNSWVVc1ZXdVRPcGJ1VzNuQko?oc=5",
+   "source": "The Loadstar",
+   "domain": "theloadstar.com",
+   "date": "2026-11-06T08:00:00Z",
+   "first_seen": "2026-12-05T02:26:45Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Fret conteneurs en baisse, mais menace au Moyen-Orient fragile : coûts d'approvisionnement Asie-Europe possiblement volatils, délais de réassort à surveiller.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "fc828c02f18d",
@@ -27105,5 +27215,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-04T19:09:22Z"
+ "ai_updated": "2026-12-05T02:32:05Z"
 }
