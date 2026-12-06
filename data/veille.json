@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:15:19Z",
+ "updated": "2026-12-06T13:30:08Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,33 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 2,
+  "added_last_run": 6,
   "feed_errors_last_run": 1,
-  "rejected_last_run": 412
+  "rejected_last_run": 432
  },
  "items": [
+  {
+   "id": "017055d639af",
+   "title": "Verson. Le circuit national des grands tournois revient au club de tennis",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQem5kczJGYzlTS2plUGk2X0JmeHJDTHdoY3hGNXRkclhmVTYwVGZySjlpaTNETHIxLVF1ZmRGbWV5VkdpdV9kZGcwaXhCS19JajUzNk9pdXdhczdJR3c0N2JKSEhPTnlGUkVWZVlxZGNObDRvMy1xa3pRM1N0WHVDRjYxaXZ4N3BoN1dpMDktYTB5aExXTUZYQm5ON2gwSzNQYlYzcjBVSEN0UDJwNVVBTjBWZVM3YnFCVEJ5SWZTN0tQOEF6YnY0cHVTNlpRQ1ktRmw3NEw1X3VlYWVmb0hpUl92TzhyRWJpdHdwR3BUa2ZJZw?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-06T00:37:22Z",
+   "first_seen": "2026-12-06T13:30:08Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Événement de tennis de club en Normandie, sans effet direct sur Tie Break ; indique la vitalité du tennis de club en France.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "a8d0a8d56587",
    "title": "Pro A messieurs : le TC Boulogne-sur-Mer double la mise",
@@ -80,6 +102,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "a368eacd7b4b",
+   "title": "Saint-Pavace. Tennis : un bilan annuel solide",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYWgteUlzM0c0SGlhUWNGckYzRUtSd2VqazktUjc4SkdPVkdvYkpkX1Y5ZTFRYUJ2XzNSbjJ6b25UdlVPNlJuUFRQc3AzV0tBNUs5LXZjWmFxYk1LSmFHZmVXMl9QVVdneGRQdVBpQ1FOM1JCUU1XYm5oT2tTSGVVS1FiR1NkTVZKVTJoVDV3VFdJTmFJUGM4WHR3VndQc1V1cUVHWVY3QVdTei03SG5WOVc3dG9Kc1Y3S2dIRnFTQXcwOGc2MW80MEdUdEd3M1FuZUtRR2o0c3phWlE?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-05T05:04:21Z",
+   "first_seen": "2026-12-06T13:30:08Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Bilan annuel d'un club de tennis local, sans effet direct sur Tie Break ; contexte sur la vitalité du tennis de club.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "cb9c60adb4f0",
@@ -369,6 +413,28 @@
    "ai": {
     "r": 1,
     "impact": "Actualité fédérale sur le tennis handisport, sans lien direct avec les marques distribuées ni avec le marché des produits Nike.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "65956435a35d",
+   "title": "Calendrier des matchs de Championnat d'Arabie Saoudite 2026-2027 - Football",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeDl6UTlmdFZkcXRNX285d2NjZzhwdGhicHF5bUp0M1hoVDFvbzZDX3lfVlRhWmdmcVJUTXlJOE9DaE5rWnU2dS1GMXRRTjYtblh6MVJZZi15R0FXT3YycE1NN244S0FXOElSalhNbFR6cWo5bGctRFJ6aFMxcTZqT3R2SVVLSlpuZXRScVNRRUI?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-12-03T08:00:00Z",
+   "first_seen": "2026-12-06T13:30:08Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -1903,6 +1969,30 @@
     "r": 1,
     "impact": "Format et diffusion de la Coupe Davis 2026 ; lien indirect avec le tennis de club et le calendrier, sans effet direct sur l'assortiment Nike.",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "3006b9f3a443",
+   "title": "Red Sea Brief - 26 November 2026",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNnNiS3ZSM2ZQaFZkWGJDd0ozcExlMWZkYnh2N1MtaG1LYkhFR2p3ZTJ3NDBzQ0tvWURocC0zZENwMU5JZ3lOd1dBRzdCd2pQUDBqcmhPei04Ync1SXd2Q1lXWHdSWWRmVmxCRWRJMmVDWC1XTVZ2MWxEaHd0NkVhZ1FWczZST3I0bDRqc05HVQ?oc=5",
+   "source": "Lloyd's List Intelligence",
+   "domain": "lloydslistintelligence.com",
+   "date": "2026-11-26T23:29:37Z",
+   "first_seen": "2026-12-06T13:30:08Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "red sea"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Le titre ne précise pas d'événement ; une situation en mer Rouge peut allonger le fret Asie-Europe et retarder les livraisons Nike.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -3769,6 +3859,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "T5"
+  },
+  {
+   "id": "68fba9361c02",
+   "title": "Revealed: Newcastle’s new stadium plan",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc3dNaTM0c0MxZ2syNHduUE1hU0c2dnY0MGFUMGpPcHlxdzYwZFF2T0VvckxCVUZZN0lwLUNsblpBdzdRdS01VXF1dlNiaXNwWUZxNDFfQ1pjdGNWd1lTQTRWN3dzY2VQM291aEZSb2FWT1k1M1E1MWxrdmRnMVhrOGdDRW9lLUlYTUVQdw?oc=5",
+   "source": "The Telegraph",
+   "domain": "telegraph.co.uk",
+   "date": "2026-11-24T08:00:00Z",
+   "first_seen": "2026-12-06T13:30:08Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "9b36bc113844",
@@ -7504,6 +7616,28 @@
     "r": 2,
     "impact": "Deux ans annoncés pour que Jordan repasse en croissance traduisent un redressement lent de la marque, cohérent avec l'absence de croissance attendue avant 2029.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "d96a28e01e8d",
+   "title": "Jannik Sinner speaks about dangers of social media: I recommend staying away from it",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYmh5MDFlWnRUODlSMlNLZTI5MDR6Q1NjSlRTX3VDVzhBMV8zaG93OGJTTjF3bUpMRmxTcVNyT3E3OGZmQWhZdmhWd3RFMFlLbzBnRVZleVhwLVVqOE1IWDJHQzBnWTJTRmYtZ0FPT2JUSENTYWI1Nk9yVmk4ZDdjTmtCd2FkZXFGSDI3c05NZllBa21udEREUWRRTy14aVJzclNkR29NTUktOENsQ1ozS0hncnc1T3NIUWFvM1JuNGd1dXVDY21JT0pYbVRvNUpZLURfZDJjRUJxbzltaXNFR2Rn?oc=5",
+   "source": "Tennis World USA",
+   "domain": "tennisworldusa.org",
+   "date": "2026-11-17T08:00:00Z",
+   "first_seen": "2026-12-06T13:30:08Z",
+   "axis": "T4",
+   "lang": "en",
+   "query": "Sinner Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Propos de Sinner sur les réseaux sociaux, sans effet direct sur les ventes ; possible incidence sur l'image de l'athlète Nike.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -27511,5 +27645,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-06T03:19:50Z"
+ "ai_updated": "2026-12-06T13:34:53Z"
 }
