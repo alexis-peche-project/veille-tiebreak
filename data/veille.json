@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:54:21Z",
+ "updated": "2026-12-06T03:15:19Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 4,
-  "feed_errors_last_run": 5,
-  "rejected_last_run": 401
+  "added_last_run": 2,
+  "feed_errors_last_run": 1,
+  "rejected_last_run": 412
  },
  "items": [
   {
@@ -34,6 +34,29 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "3443b814aed4",
+   "title": "Next Gen ATP Finals: Programme, diffusion TV et règles spéciales du tournoi... ICI",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWGdtaVhsbkswMl9JSk9GWjFaa2p2cUY5QzRQMWpyNktDMHBuMEM2bHNWT0xzdnYwalBNUUp1SEhHOGRKenpmaXhHbW5OM01ualBTcUMwdzNHLU1wV1hHUmdGRXBtbkdXdW9VRGg2bzBubm1NMlI4RExYVzk5WF96Q1VBaE1mQlFpZUhaX25saURBdHBSUjN4SHhxTmpHTEVGb0xDVEotRFBqU3k5RG12Y2VwZ3pmenE5UHpVQ0JB0gG-AUFVX3lxTE9YZ21pWGxuSzAyX0lKT0ZaMVpranZxRjlDNFAxanI2S0MwcG4wQzZsc1ZPTHN2djBqUE1RSnVISEc4ZEp6emZpeEdtbk4zTW5qUFNxQzB3M0ctTXBXWEdSZ0ZFcG1uR1d1b1VEaDZvMG5ubU0yUjhETFhXOTlYX3pDVUFoTWZCUWllSFpfbmxpREF0cFJSM3hIeHFOakdMRUZvTENUSi1EUGpTeTlEbXZjZXBnemZ6cTlQelVDQkE?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-05T16:51:00Z",
+   "first_seen": "2026-12-06T03:15:19Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Programme et diffusion d'un tournoi des jeunes, sans mention de Nike ; aucun effet direct sur Tie Break, à suivre seulement pour le calendrier tennis.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "169372fdd966",
@@ -282,6 +305,29 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "8cc5c9000c76",
+   "title": "Le nouveau modèle des Nike Air Force 1 fait un carton pour cette fin d’année",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU2FiNnBLWlFRa2l1QmxWRTUzTmMtWWRrRkNLREFVSVNtRlo0YTFTNkgyeFhxZk1ORDJlZWhlTTRfTWFieUNURmhtVUN3WVUwSWhoQktiMDl1WE5wQ2xrWm41MlFIbGJTVHl0Slo2QWEzQ3laOC1raG9WbFQ1V0VNRXlkam1lRlNlRVNlTzVaaWQ5d0FuOG5jQTB0UDl4dW42cmJDRXpCSUJ5TmppaVg1WjJXS25ZMjRUX0h0Y0dn?oc=5",
+   "source": "20 Minutes",
+   "domain": "20minutes.fr",
+   "date": "2026-12-03T18:07:00Z",
+   "first_seen": "2026-12-06T03:15:19Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Succès médiatique d'un modèle lifestyle Nike hors tennis ; n'affecte pas directement l'assortiment Nike Tennis, mais peut animer le trafic en magasin pendant les fêtes.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
   },
   {
    "id": "b1fcfbe57e66",
@@ -27465,5 +27511,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-05T21:59:20Z"
+ "ai_updated": "2026-12-06T03:19:50Z"
 }
