@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:30:08Z",
+ "updated": "2026-12-06T21:52:53Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,80 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 6,
-  "feed_errors_last_run": 1,
-  "rejected_last_run": 432
+  "added_last_run": 4,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 392
  },
  "items": [
+  {
+   "id": "ba280a8dce76",
+   "title": "Arabie saoudite : une tour emblématique de Riyad frappée après des menaces houthies",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMVc1bE9pLUtTemo2ajVRcFlPSXgyR2o0TGhfbXFQQ1FycnoyUTNqTlVPd3VoTE9WbmdINHpZQWZ2bVNOdkh4MEY0MC13UHoydExnSENPUjNSdzRYdUJqQ3lkWmZINGVSd0h0OEJkMzZWa1RScFV1QXRHQ1dzRjhZbFdMOC1CbW4wcGd3RnlkLTdsR3Y4NlZNVkcxejl6NmJoalRYcnhxZ3lYU2t6dGdHbVFDOUpJZmN3Z0V4Sm9tU0FDcmtDUXpVYWNxMzBSbGFtam9VRjNtMG9GRjU0ZjdfRlR2SXpmVE9EX0FaM2lNTWNBQzNtNEt1eHNJWQ?oc=5",
+   "source": "Sud Ouest",
+   "domain": "sudouest.fr",
+   "date": "2026-12-06T16:15:09Z",
+   "first_seen": "2026-12-06T21:52:53Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "houthi"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Frappe à Riyad après des menaces houthies : tension régionale en Arabie saoudite, pays du PIF ; effet direct sur Tie Break non identifié.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "e2be41dd345f",
+   "title": "Un coach mental prévient Jannik Sinner sur sa bles­sure : « Il ne doit pas cher­cher à rede­venir celui qu’il était avant »",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PeEtZaEpONUFiMERNaEVoMVNFOWxyWjJSM0NmV0pDVlJHMjFCcFZ4Q0duRjYzWGxIYW1VTTdkMHJUaFlQUDA4SnJzbFlzUQ?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-06T14:15:00Z",
+   "first_seen": "2026-12-06T21:52:53Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Blessure de Sinner, joueur Nike : risque sur la visibilité de la marque et la demande en produits associés à ce joueur.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "b8fbcfc0a0a2",
+   "title": "WTA 125 Limoges : la liste des joueuses avec Loïs Boisson et Ekaterina Alexandrova",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWjVkZ1VGZ0lIcXYtcXJLa2llYWY2TE5XRlFHU3FtVk81TVE0c2w1REJJb01RRmw5bnVINHdlQVNRejJteFkyOF9VdnRBYzZLemZaUG4ycjFrcktNbmlUNVVZYldXamNqSmYzUmROZUJ4RTZkSjItMklnWE5BOEp0QWk3aw?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-12-06T07:07:58Z",
+   "first_seen": "2026-12-06T21:52:53Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Liste d'engagées d'un WTA 125 à Limoges, sans lien identifié avec Nike ; intérêt limité pour la veille, hormis l'animation tennis locale.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
   {
    "id": "017055d639af",
    "title": "Verson. Le circuit national des grands tournois revient au club de tennis",
@@ -324,6 +393,28 @@
    "ai": {
     "r": 3,
     "impact": "La dégradation de la note de Nike à A3, avec perspective négative, confirme un redressement long et renforce la prudence sur la stratégie de distribution et le budget de Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "12b17d0813c4",
+   "title": "Moody’s abaisse la note de Nike alors que les ventes en Chine s’effondrent, accentuant la pression sur le directeur général Hill",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORk5GUzZkc08tamV6V2N3NmNyc3YxZTdIYU9WbTFWSldCb1NLY09VdWJKcXZEdXd5SzdUUjRjUVpjUjE0OG1SSTJfdWJDS2s0Z2F0MkNkUnZXTlVJTHlMSmtCR3lsM0dLQ1BDT3gybDhzdXRoSGEzQnVQWExMZDhJeDNabndMb3BWYjRNMVQyamtaaU1UQXBkYUsxRGd5ZXV3eEZWSmhaVjhFQzI2OUcxWHczajNiTDV5ZjVfaWVLQ1hQUWVvYU4xUE1xdTB6dks2eFZRR2ZpbzlYcEVYWlhyamxXbjRLNkdpRzc2NFNITzdGVTQ?oc=5",
+   "source": "Zonebourse",
+   "domain": "zonebourse.com",
+   "date": "2026-12-04T02:35:42Z",
+   "first_seen": "2026-12-06T21:52:53Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Note Nike abaissée et ventes en Chine en chute : pression financière pouvant affecter les allocations et le calendrier des collections Tie Break.",
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
@@ -27645,5 +27736,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-06T13:34:53Z"
+ "ai_updated": "2026-12-06T21:57:19Z"
 }
