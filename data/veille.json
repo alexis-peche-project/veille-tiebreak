@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:30:15Z",
+ "updated": "2026-12-07T15:21:58Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,84 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 1,
-  "feed_errors_last_run": 3,
-  "rejected_last_run": 390
+  "added_last_run": 6,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 405
  },
  "items": [
+  {
+   "id": "3c0419dc5d5f",
+   "title": "Retailers Facing Risks to Earnings Estimates Due to New Tariffs",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmJKalkzbzFVZGVZTV9lODA5d0hRVkFDanFIdW5KQ015Q3VjMEtoZFVjMkIydWxlNVR6TmV1VXBqSUhDbGNZbjJLMktiX3JvZjgxMWlKamk2N0lqVVBNVmFTTTlJemtnbG5vaUhDbmRid3NjamFQel9lem12ZjRLX3NrVEw2SElfaU0tS0x2dm83RXRsT2gzZ05UeV9vbWNvZGItRlZETVNaeWlkT20wSGNUT09xUQ?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-12-07T15:02:13Z",
+   "first_seen": "2026-12-07T15:21:58Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "Nike tariffs",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Les nouveaux droits de douane pourraient peser sur les résultats des distributeurs, donc sur leurs commandes et leurs marges. L'article ne cite pas Nike.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
+  },
+  {
+   "id": "b0e73c457a96",
+   "title": "Container lines accelerate Red Sea return as Suez routing nears 80%",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOXFjSW5KdWRlcFJwRmJTeTNFbjRqUEoxVWdVSm41bzFNLXFiRlBYRGx1SFlxYUhtYTVPVS12aXFTOVVTVTI3alotNk12UHkyOWZrbDZqZTg1dGV0REpuZmZLYmFGUGVSLTY3dEdwRzBkT1N3ZktJYkJhNEJxalQtWjgyMGNxNGd2X3FISzJzUTBVRktzUjFVWEFmbFprUVFZTUc5b2Nn?oc=5",
+   "source": "Lloyd's List",
+   "domain": "lloydslist.com",
+   "date": "2026-12-07T11:16:11Z",
+   "first_seen": "2026-12-07T15:21:58Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 6,
+   "signals": [
+    "suez",
+    "red sea"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Le retour des porte-conteneurs vers Suez pourrait raccourcir les délais Asie-Europe, ce qui peut aider à résorber les livraisons Nike en retard.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "7aa7d3fe70d5",
+   "title": "Banned Chinese Cotton Is Lurking in US Drugstore Swabs, Tests Show",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcFlhb2g2bklvM1dmXzJfZlZXNHV3MFFkSlhkd053RjhyQTlUQmNpOENkaGhuVXB4ZmhoVTBwcFJPVUZaSWc5U056Y0Q0ZHpXVzlja0kwVUtjWDRUMUVCY2xFZG8zRUdYU0o4bHVqTFZ6d3VCZzctQzVZYnVGbTVHem4zMmZoYXlqTlRXd1Z4Q3pfbE0ybHVNQXJGR0JlaGNva0p3bVZ1WmNUc1Jsb09wZ0NHazlGUloyNm9IWVVZbw?oc=5",
+   "source": "Bloomberg.com",
+   "domain": "bloomberg.com",
+   "date": "2026-12-07T11:00:26Z",
+   "first_seen": "2026-12-07T15:21:58Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Xinjiang cotton brands",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Révèle du coton d'origine chinoise interdit dans des produits américains, sur un secteur différent. Illustre le risque de traçabilité des matières textiles.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "ba280a8dce76",
    "title": "Arabie saoudite : une tour emblématique de Riyad frappée après des menaces houthies",
@@ -56,6 +129,28 @@
     "r": 2,
     "impact": "Blessure de Sinner, joueur Nike : risque sur la visibilité de la marque et la demande en produits associés à ce joueur.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "5d4a8d7dc029",
+   "title": "Alcaraz parmi les 65 personnalités les plus stylées de 2026 selon le New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZS1wclFrUGlkMzIzVG1xTDl6UFE3OUpGUWNJUjFmOXhwNjF6NEZSRjdtN3VDZlk0NWo4VW1ab2UzaVJjZm4zVzVqWlpENTMwMzE4ZV9qN0puRWtPcWlWT3BuNVNTZDAwcHhFYzVRc3A0dUN2R3lVdU5JekhXMGpPVHMwSHIxUmd0b3c?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-06T14:13:22Z",
+   "first_seen": "2026-12-07T15:21:58Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Distinction d'image pour Alcaraz, joueur Nike, sans effet direct sur les ventes ou l'assortiment de Tie Break.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -1129,6 +1224,28 @@
    }
   },
   {
+   "id": "d0acda3306f3",
+   "title": "Tennis de table. De retour avec trois médailles, deux jeunes joueuses du Mans ont été à la hauteur aux championnats du monde jeunes",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPSFE5bC1XVVd3T0xVN1QteVNnZXBHQlN2aEY0X1k1Y3cyUVVRSEY5N3RhUmU5ZzZldUdWYjZvRTA1bllNWS1jcHNucjhpVGgxZTR4M2F3YndtQnZ5eGtoRFcwdjZmWTJMMjg5bGFqU0V0bnRtaVNQSXhvdURZSVlCaV9DMUJmc1Q5aEh3QUZkTkFwa2pQZzFFTmJHTnlwejNrcjFXbkh1VlZiYU9JWUFWdjV5bVQtYkFVVHZaaDhTa3BPZjFueE1pT1MtNVZ5NUpwQ1U5eHNaaUhHajFXaHZVVDBZSXRzSE5Tb2ctcTE4T0FXN2FOdWRBdHAwUVVEU0E3djAySkpteFdFS1VMQ1hEN29xUlN4V2tkR3FOeU4xNGJka3V1TDFrOUZteGo3VGpSclk5dDJ4MXkweVRN?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-11-30T11:05:34Z",
+   "first_seen": "2026-12-07T15:21:58Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "219297aadb3b",
    "title": "ATP > Le jackpot pour Daniil Medvedev après le forfait de Jannik Sinner",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTjdMSUJEZHQwYWZZS1ZQalJ4SFpNUzd1cVNrTU1Ea2M4cHdobTFwQl9aWmxGcGV2OUFMbF9VcGpQZW9oY0RUeEVNM1kxNWstVkw4XzkxOXhsYjNXZUhpTE5jS1Z4MU85QkR5cVVqaWtkQk53RUJOU0NRb2dxSjdzU0tDRHhKMWZtb2JsOXM3YW5OTzRlSVp2c2RyXzNCUQ?oc=5",
@@ -1195,6 +1312,29 @@
     "r": 2,
     "impact": "Plan de préparation d'Alcaraz pour la pré-saison ; information utile pour anticiper la demande en textile et chaussures Nike début 2027.",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "e28ace31ebae",
+   "title": "Le plan d'Alcaraz pour la pré-saison et une grande énigme à résoudre",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzV3aThHeC0tYy1pWEowTzlQRmhRLUw2a3NVTDhPNXh2RDhSMXFNLXVEZDRHWnQ4SnpkanNGdURZOFVQX2RZUGtlbWFqQ25wMkhNal82WUtSNGZnVGIxUUJoeGliM1BkUUhtekRYTXZYUTRfQ1cwbWs3OGtlUHNNUWM5VFFza0hWaW9hQUZTdHdsRlBDUFUzbjJrejV5WW1DekZMRXhsUkw?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-11-30T09:23:23Z",
+   "first_seen": "2026-12-07T15:21:58Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Le plan de pré-saison d'Alcaraz, joueur Nike, peut influencer son calendrier et sa visibilité en début de saison 2027.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
@@ -27760,5 +27900,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-07T03:36:00Z"
+ "ai_updated": "2026-12-07T15:26:26Z"
 }
