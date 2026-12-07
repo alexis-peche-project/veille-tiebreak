@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:52:53Z",
+ "updated": "2026-12-07T03:30:15Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 4,
-  "feed_errors_last_run": 2,
-  "rejected_last_run": 392
+  "added_last_run": 1,
+  "feed_errors_last_run": 3,
+  "rejected_last_run": 390
  },
  "items": [
   {
@@ -148,6 +148,30 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "72c330290454",
+   "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUzRmTXFuTlVWVmh6aUxma2V5OFB3b2hadWIwUTh2ZjJTQVpHR2dxQkV6LXNBcktiRWlHLW1ZV1Npb2NKTTlndnI5Nm43VmhmcU1pUnVLcFVOWm51LWZTUlpneGhnSmhOZVdmUXNjM25jR19CV0x5TnkybUVfQlZQS0k4OEViMDdMNTBvc2djRFJoY0lwM2ZEMHlmS25YSy0ySnNGQUswT09hQdIBrwFBVV95cUxOMXczT3NlUFpjV3hVdzFwZ1NXalBabnJjejlueUhCUG85aEVPQ3FBMDgwMUszM0UybGYtRXZYeDRvM045N1RGVS10SGRrU1JjT2g3bUk2YTluNGxTb1VvcC1UbU1FZG5FeXA3WG5FUmFuS1VnYUdWb0JzdGRWejhmY25QY1NPdlBXN2tDbWp0WS1FTF93eFZIeU8xdnFWejBkZ2U0NWlkNnc3TmtnSXM4?oc=5",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-05T14:18:23Z",
+   "first_seen": "2026-12-07T03:30:15Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "houthi"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Menace houthie persistante sur Bab al-Mandeb : les délais d'acheminement des collections Nike venues d'Asie pourraient rester longs, pesant sur le calendrier de livraison.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "169372fdd966",
@@ -27736,5 +27760,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-06T21:57:19Z"
+ "ai_updated": "2026-12-07T03:36:00Z"
 }
