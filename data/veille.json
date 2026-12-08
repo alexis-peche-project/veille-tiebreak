@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:21:58Z",
+ "updated": "2026-12-08T05:01:24Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,34 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 6,
-  "feed_errors_last_run": 2,
-  "rejected_last_run": 405
+  "added_last_run": 7,
+  "feed_errors_last_run": 4,
+  "rejected_last_run": 384
  },
  "items": [
+  {
+   "id": "c1e2f46f7375",
+   "title": "Alcaraz, Sinner et les autres : Comment le Masters NextGen a conquis sa crédibilité",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNN0NWNDBjaVBva3lTamhLTGdoM2tyVkNBMHM0enRaMGpSTW1McHNqZktwdGNGYlJTZGp2VzZWZ0hEWE1ySU9PdkZxa2JwbWx6QlFtUjlYUWlXckxQaDJwRVlTaW9ENzJQOU9tMGcxMC1SNUlvb2pDcUd1MHM4ejRjTXlHTTVVMmQ5TGFEbHVoQVhpdzNZcHlCcy1STjlRcU5meE9yd2l5aVFNRlJuTDVad0NJRjhIZzFpbm1KdVNacVlwVElvM1dKRFZmRzNwTFBwUTNudWhrLXhENTNmTzN6VlRiMA?oc=5",
+   "source": "Eurosport",
+   "domain": "eurosport.fr",
+   "date": "2026-12-07T23:13:00Z",
+   "first_seen": "2026-12-08T05:01:24Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Le Masters NextGen met en avant de jeunes talents, dont des joueurs Nike, mais l'article ne mentionne pas la marque et n'a pas d'effet commercial direct identifiable.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
   {
    "id": "3c0419dc5d5f",
    "title": "Retailers Facing Risks to Earnings Estimates Due to New Tariffs",
@@ -38,6 +61,52 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E2"
+  },
+  {
+   "id": "3bda7a7d1c74",
+   "title": "Alcaraz parmi les 65 personnalités les plus élégantes de 2026 selon le New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZS1wclFrUGlkMzIzVG1xTDl6UFE3OUpGUWNJUjFmOXhwNjF6NEZSRjdtN3VDZlk0NWo4VW1ab2UzaVJjZm4zVzVqWlpENTMwMzE4ZV9qN0puRWtPcWlWT3BuNVNTZDAwcHhFYzVRc3A0dUN2R3lVdU5JekhXMGpPVHMwSHIxUmd0b3c?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-07T14:10:54Z",
+   "first_seen": "2026-12-08T05:01:24Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Distinction d'image pour Alcaraz, joueur Nike, sans lien direct avec l'assortiment, l'approvisionnement ou le calendrier de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "e9f0f7f55d0c",
+   "title": "ATP - Blessure: Jannik Sinner aperçu avec des béquilles après son opération",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTEhPUmlLSEItV0tjV1BFUndOdl9DdmFWMmxTVDNkS01oemV4SGhGUUV5ZTM5QmVKRzZvOUhIZnlDcjZ6Z1gtVHpzLVBwaFFaX2txb1ZHdVhSVUtrdEc0X20tYW1CNkNNTUtjMUF0bmN0RmlJajlRNEZiVVp1elpwN3YyMk9FQWM1UE45N05vaEs2X2ZSbnFYR1ZLUFlTbzhlcllraFE3bWFOclA5bnRiRUFOS3lkLVnSAbcBQVVfeXFMTTNrSDlkY1ItNGRJNkhzT3JYZHNlcDN6TnZNQ2RGMGJSd3RvNi1MTEFGdEtlX3BMVXNRLWd1S1FMd0dzT050c3YxV29WY1g3SmNsVm9vOHlCeXBhQjBMYnJacXRvS1FfZ0Fnalp3V05tSXZZelQwQm1KbUpGNFdYYTJZRXEzbTI1aWI1dlozTmtEVDRHS0w2UlBiaHluYm1HZGxFR256b2JYejB5b3cxZWtCRHE3Vk1F?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-07T13:11:00Z",
+   "first_seen": "2026-12-08T05:01:24Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Blessure et opération d'un joueur Nike phare : visibilité du sponsor et demande en tenues associées pourraient fléchir pendant la convalescence.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "b0e73c457a96",
@@ -155,6 +224,29 @@
    }
   },
   {
+   "id": "cd76d0f45c0a",
+   "title": "En vacances, Carlos Alcaraz pose avec Nick Kyrgios à Miami",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNEViVHR6SG9kREpMc053ZWVPQUtKdlh5elJLMXdrX1k0YzA0NzhPa1VVeS1Cd0VIT2JXdGhmMjhId3FIU1VZUUNuWUNrQnVlYkcxZG9mOXFIT2hCNHJrY3Fjdk45SUpLOC1TSF90ZktERXhYM3htQ3Zad1RVVlYyazFSZ2NkUGZiSGFjTmhGU0VHQQ?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-06T12:22:37Z",
+   "first_seen": "2026-12-08T05:01:24Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Image personnelle d'Alcaraz en vacances, sans effet identifiable sur les ventes, l'approvisionnement ou le calendrier de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "b8fbcfc0a0a2",
    "title": "WTA 125 Limoges : la liste des joueuses avec Loïs Boisson et Ekaterina Alexandrova",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWjVkZ1VGZ0lIcXYtcXJLa2llYWY2TE5XRlFHU3FtVk81TVE0c2w1REJJb01RRmw5bnVINHdlQVNRejJteFkyOF9VdnRBYzZLemZaUG4ycjFrcktNbmlUNVVZYldXamNqSmYzUmROZUJ4RTZkSjItMklnWE5BOEp0QWk3aw?oc=5",
@@ -220,6 +312,29 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "25f77c1e22db",
+   "title": "Medvedev note sa saison 2026 : « En Grand Chelem, ce serait un 1/10 »",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc0lYNkFJM0xuV0d2MDU0MTNWMS1EMUttM08teEQxNVlaQWx2NHV6NWZXbjd6ZF9pLXlCbjRKSEItWUtpMmtpQ0JfSWZqZU9hckVmR0tsdkYyUEU2REt6TmZvQnM3ZUVJdUVoN2N5aUhYeEc0ekZ2cjV4c19kcEl3R3FfamlmU3BaQlRIYUZHTQ?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-05T17:45:02Z",
+   "first_seen": "2026-12-08T05:01:24Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Bilan de saison d'un joueur sans mention de Nike : aucun effet commercial direct identifiable pour Tie Break à ce stade.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "3443b814aed4",
@@ -2228,6 +2343,28 @@
    }
   },
   {
+   "id": "a1dd9f942cf5",
+   "title": "Tennis. Opéré du genou, à quelle place pourrait se retrouver Jannik Sinner après quasiment un an d’absence ?",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPQXBlVm1UTGJKUmpyci1KQlNpODAzYWdkZlRPWkw2eTVjd1g3OWhadDNmNGhPM0xYYmQtV2w2alBkZ0dxOXpmOFU2WDQ4c3BIMDdGcDlZWVMxUWJJSDJwWDJKT3VoUUVJNUp3a1pnZTMyNE5iTWZXeXhaYnNobFBlaFVBZmFLVS16MGw1b1JHR2daS0xEMGd6Mmp2Z1owdmlQS3haeHRteWdBaVJldjZVRktqMm1xS2VrOHlvTzBWQUdGbjB2cVI4aFdyUnJOeTV0M3NkVTFpYWFWckItY09FeDZWUldhY2FsQlBFTUNySC1relMxeUNxV09FT2poaFU4d2xCUHVSTUZqTmtBdUJBUlVmaEJxcDBsaW9Ec0d0V1I?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-11-27T08:00:00Z",
+   "first_seen": "2026-12-08T05:01:24Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Absence prolongée de Sinner après opération du genou : pourrait peser sur la visibilité Nike et la demande en tenues au début de 2027.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "3006b9f3a443",
    "title": "Red Sea Brief - 26 November 2026",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNnNiS3ZSM2ZQaFZkWGJDd0ozcExlMWZkYnh2N1MtaG1LYkhFR2p3ZTJ3NDBzQ0tvWURocC0zZENwMU5JZ3lOd1dBRzdCd2pQUDBqcmhPei04Ync1SXd2Q1lXWHdSWWRmVmxCRWRJMmVDWC1XTVZ2MWxEaHd0NkVhZ1FWczZST3I0bDRqc05HVQ?oc=5",
@@ -3439,6 +3576,30 @@
    "ai": {
     "r": 2,
     "impact": "Un nouveau droit de douane américain pourrait réorienter les flux des hubs asiatiques, dont ceux fabriquant les produits Nike ; effet indirect sur coûts et délais.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "9f3cf752eea1",
+   "title": "Tennis : une enquête ouverte sur Arthur Rinderknech, soupçonné d’avoir «refusé» un contrôle antidopage",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdDF6TmVCTC1LWmdoRmFVSmZrR2liNE1lT1FlTnFVYnB3YU1rQmh1T2dnanZLb2MyRHJ6b1BnWkhIVVV1cFFJMDZYSkhNSTZjWDBEMHJ2bDRoU0FMMGtNbmMyUXlYVEdSeGhUQnRqZEtrVVBEWENpRnRRR3BlbWFUV2t5cHhZNG01OUVOSnpNZ1Y5Wm0yc21LUXlreWNJNUR5VmZiWjhDVktNWTFrWEh5SmFmVHlxdmtCMnFQT3djWUtHWHRZZmlLYkZUelB2ZEhhbWhrcy1HT01MUmhs?oc=5",
+   "source": "Le Figaro",
+   "domain": "lefigaro.fr",
+   "date": "2026-11-25T08:00:00Z",
+   "first_seen": "2026-12-08T05:01:24Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "dopage"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Enquête antidopage visant un joueur non identifié comme Nike : peut alimenter la défiance envers la gouvernance antidopage du tennis, sans effet commercial immédiat.",
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
@@ -27900,5 +28061,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-07T15:26:26Z"
+ "ai_updated": "2026-12-08T05:07:04Z"
 }
