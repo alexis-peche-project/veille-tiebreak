@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:01:24Z",
+ "updated": "2026-12-08T18:26:46Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,234 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 7,
-  "feed_errors_last_run": 4,
-  "rejected_last_run": 384
+  "added_last_run": 13,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 380
  },
  "items": [
+  {
+   "id": "77b5aea81953",
+   "title": "Le rapport du T2 de l’exercice de Nike ne devrait guère changer la perception du titre après la récente journée investisseurs, selon UBS",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUWJPaVotTXBuMlo4ZzM1Y1c3Y3F5QzYzUEZhbTFrTGpCTVJQVWFJWGZRd0pEdEpuR2c2NjltX3VJZklsMEt4RzZvS2ExblRCdFJ5UnBTRElzQjU0MklrdkpXZmdIaFZwc2tMWUdteFA5T1lzRDk1Q0ZqUTZDSkd1RFRWbnFfdEZLcjRPdHNwMWY1a3dyak91bzRsekJvbmFGZ0NuRlBSU29aUDVIb1UydkxQWHQ1QVNKTzBfNGNad09mMVpUMmd4YXo5RjZIVExrdXRuYkp0MUkzR2RIQm1kUDUwSUxpVnRIcHlXaWZacjk?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-08T18:07:20Z",
+   "first_seen": "2026-12-08T18:26:46Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Une note UBS juge que le rapport du T2 ne modifiera guère la perception du titre Nike après l'Investor Day. Pas d'effet direct sur les commandes de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "18f5d16a1504",
+   "title": "Les Finales ATP Next Gen par ceux qui y ont participé : « C'est la première fois qu'on a vraiment les projecteurs braqués sur nous »",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdXROZHpOZWZrMVlTSjhYblA4RHJiTDBzRHplLWlyOF9PWWhHY1JnNWFmU25YWHJSMEtRYllTajNyb2ttV2dndEtTdHd5SDdHTVJKSFhwNklVX2dEY1BMS3JNRmhDWmZjVURJTXVSMzlhRzN3YmNQNXlhcWp0cDB0bUlqaW1tTDBqTXRNX2RHSXpueExBZ1lOdWtBVW5pQ2VkOGFiNDcxcGFjQ0hsWkFFUjB3S1VBbFVTdVZRQ3M4MzBUOGM5aW5tTjhGNzRjLXA0OVRhYzVyVVdkSDlSUG5Oa2FYUThnSVkydGZjTGZaa21VdHlGWWFTdW90M0hEQlA4dGc?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-12-08T17:10:00Z",
+   "first_seen": "2026-12-08T18:26:46Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Témoignages de participants aux Finales ATP Next Gen sur leur nouvelle visibilité. Contexte lointain pour l'assortiment Nike de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "c8c635398a22",
+   "title": "Nike, Inc. : UBS maintient sa recommandation neutre",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTWVxd2ZEclBTOXVsRjJkZGFsZEY0QXlIQmdQdVBsdFp3Yzd3YmJ6YjRudW44ZjBxcWNhcGxqR3NQTVlhTkJfSGpXaVNGOHI2dk41cmxnNmxBZkFjR2ZnTE5BVWMtTHlVSS12QjBlNVpRdUtBMzNmZld5UVZYVU9TbjFaVVB6VHpVcTlQaHNGWmFkOWJ3TE9QUHE4RkxHMHRycWo1QXRac2N5T2c?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-08T16:37:14Z",
+   "first_seen": "2026-12-08T18:26:46Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "UBS maintient une recommandation neutre sur Nike. Signal de sentiment d'analystes, sans effet direct sur les ventes de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "bcccd0fba14b",
+   "title": "The New York Times names Carlos Alcaraz among its 65 most stylish people of 2026",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSkNtYjMwVzdveFczdVJBN3lwR2RvNVB3OUhFWWhud2ZHOUZfMzU3Uk9IemIxX2YwUVFIN2FESzd1YWZxUF9TN2JubDdOZVo1UkJfN0p0cHZLSS0ybGdoZ1dKOUFodF9VTm1MWEZDOU5NSVhCeE9nbzZvRFIwQU1BTTIxVkpxenRLQzJFdlVFX0tQU0M3ckxGZWNzQ0tjWUZGeDgzWGRNZkxIMGlZQldyTlZoclROeUpOOUdhMF8xS2dFWW84TUYySGRQbnREY3RDR2FWanp0dklLcDVqbG9J?oc=5",
+   "source": "Tennis World USA",
+   "domain": "tennisworldusa.org",
+   "date": "2026-12-08T16:30:01Z",
+   "first_seen": "2026-12-08T18:26:46Z",
+   "axis": "T4",
+   "lang": "en",
+   "query": "Alcaraz Nike outfit",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Alcaraz, athlète Nike, distingué dans un classement de style du New York Times. Argument d'image utilisable en magasin pour la marque.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "a4bddc7db72b",
+   "title": "Next Gen ATP Finals 2026 : dates, joueurs, groupes, format, dotation et palmarès",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPd3hJUVk1ZWVtX2RQWGpUNEI4eWVNYVVCdnhHb21MRlBwb3Y2V0dadWJJTmkwU1paT1ZtdzZNb2x3bXp5dTB4aTZTNDU2RFFHcDJBOHo0MV9sZGw2ZmRnRzNyT3dSUEpwTlM2aHZFbHFld2xpa0VQR0F4SGZmSi1rTEUyZkdUYmQwcF96SGFVeEd6Y0ZKY1U2bkQya0JQZ05GZ0FUbkkteW0zMkVyZmdKeXNFYTNLVFRvVV8wc3FZQ2dMZ1o5dXc1VDl2UWFSVVFXcjBOLUp4aWVzZw?oc=5",
+   "source": "Tennis Majors",
+   "domain": "tennismajors.com",
+   "date": "2026-12-08T15:20:47Z",
+   "first_seen": "2026-12-08T18:26:46Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Présentation des Next Gen ATP Finals 2026 (format, dotation, groupes). Contexte d'événement ATP, sans lien direct avec Nike ou Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "a2465587e020",
+   "title": "Return of ocean carriers to Suez routing enters final stretch",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUXd3NEwyQm44NVRvZjlOTzl3ejRnSWdNV0drM3JmYlF1RjRFaWwwd0lkYmE2WW1lT2xLM1FURFBaSzRZZGhDRk91VlJ0QlZ0NzQ5UEZLUEpleFNPb3VlX2JVa2hQTjgzd1lONktwcWM3UWF0VDhHenR1VWlmRWhpdkR2SkNQNGZmM0N3eUhZelh1QXM5NWl0al9XaTBJUQ?oc=5",
+   "source": "Journal of Commerce",
+   "domain": "joc.com",
+   "date": "2026-12-08T14:52:00Z",
+   "first_seen": "2026-12-08T18:26:46Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "suez"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Retour des armateurs vers la route de Suez en phase finale. Pourrait réduire délais et coûts de fret Asie-Europe, donc les retards de livraison Nike de Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "3a1887af1983",
+   "title": "US' Nike extends Duke University partnership through 2037",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOFdIMlJ6aWtmc25FUzNmSXY0dFBQUnBqWk1ZLXc5czg4UE9IUm1OMURvckpWYW1OcjNOcVZCdmp6eHFJLVB0bzU1ZldPRjU2b0NCNUx1SlZocE5pdURtTFpZMjdYNTdYWmZIWEtuS1VrcEJIVmRuX1BmbFZXUXFKbGtqenUzXzlaVl92Y1ZwQmE3VkU1eV8zU3hOamdoVnZjNE93aGtPRDd2WXRia2p1c1pZSDdNODRtVnE5aXVnVkFlcFY4aFE?oc=5",
+   "source": "Fibre2Fashion",
+   "domain": "fibre2fashion.com",
+   "date": "2026-12-08T13:07:17Z",
+   "first_seen": "2026-12-08T18:26:46Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike wholesale partners",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Prolongation du partenariat Nike avec l'université Duke jusqu'en 2037. Sans effet direct sur l'approvisionnement ou les ventes de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "4fe6227e68bb",
+   "title": "Nike Renews Shanghai Marathon Partnership Through 2031",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV2JaV2ZyXzMwX0ZLRzFmMlFtendIeWh2Zk40SkpWU2pxVnZDMEhWdXJPNHdvbWVNQ3Zya05nYUotNVpQRnNjM1dpN1g1S1AwdXpzNzBBUWFyOWoza0NjRmpqb2JfVFlLY2JXUWsxSEtScDJmTlNLakhOV0xLV0VSNDdyTQ?oc=5",
+   "source": "SGB Media",
+   "domain": "sgbonline.com",
+   "date": "2026-12-08T12:14:57Z",
+   "first_seen": "2026-12-08T18:26:46Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike wholesale partners",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Renouvellement du partenariat Nike avec le marathon de Shanghai jusqu'en 2031. Indicateur lointain de la stratégie sportive de Nike en Asie.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "216b2ce34f93",
+   "title": "Calendrier de l’Avent, épisode 8 : Ksénia Chasteau, l’éclosion",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPck9qUV90Xy1mNEJPcVZUTEtSZGF2NVlOZkFPQV9qQTFUelR2UEUzZ1BQN0l1aW9hU0xHT2RNMlhxVjFnQVNQVnVrTmZlTjZ6TXgxUGxFNS1ZVWtYel9ieHJhTFJTdUhTWXctNlI4RmVyU3JUdzZTWl8yc2FIbFpVeDE1dUNqZnJuZG5vcHZSbDdQTnQtTU1fdkNTZE5DdzlYMnVLTw?oc=5",
+   "source": "Fédération Française de Tennis",
+   "domain": "fft.fr",
+   "date": "2026-12-08T08:39:20Z",
+   "first_seen": "2026-12-08T18:26:46Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "A",
+   "score": 3,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "T5"
+  },
+  {
+   "id": "6e783d674c4f",
+   "title": "Après la terre battue et le gazon, et si on pouvait jouer au tennis sur… des coquillages ?",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQXhpNmVzVWhRU1pLZUlLdnJrVjlkWXdFTi1FMHlRZzRqLXYwOEFxTVgyd1pLUjJQRlQ0WlBNRkdMU1BFZ201dkxxRE50ME91b2ZrNkdhNGNuaWtZYmN0SGR1TmpibllMelFvc0VyUjYyRUVVdHpxdFZyQ3dBcHFPVzFQMmE3dTNwUTBuSTBOcEFaSEVnSjNkbDktQ0RqQ3ZyU2hnLV9ZNW1qczRQbGZ2MExHQS13a2tHU2dXUEstMFlIdmt5UkY1RnBWbm1xa0RqQ184TjlycmY3VUZCWGVUcWd6eFBxd2tjamgtNHM0elhYNmhDa3hSd0pzVlNkeG1UOUpXNXZZQXM?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-08T07:03:10Z",
+   "first_seen": "2026-12-08T18:26:46Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "c1e2f46f7375",
    "title": "Alcaraz, Sinner et les autres : Comment le Masters NextGen a conquis sa crédibilité",
@@ -104,6 +327,30 @@
    "ai": {
     "r": 2,
     "impact": "Blessure et opération d'un joueur Nike phare : visibilité du sponsor et demande en tenues associées pourraient fléchir pendant la convalescence.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "5e8cf62b3daa",
+   "title": "ATP - Blessure: Jannik Sinner a été aperçu avec des béquilles après son opération",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMXZOTzB2bnNoc1IxOWVLdTVRV2dzaHN4aWpEOWJ2UHAtQjZrR09OQUE1SGJOVmdNVXJHcllGSXB1Wm9TeTlyRFVHVDYxVS1XVE91dTlwbUNvWlpZN0x1dnZyTmp6Z1NIeThqTXl4NldSdVBycXNrcUg5dHdOYXVJbEl0OEh4RGVPNEI1NDNNSEhBcUdOcm1HQ2dvVFlRMEFwTmJYVHBzUFFmMkxoRnpwbl9jTnM2amh5NDl5QjctSdIBvwFBVV95cUxNUmlSMjFhdk9XeXUzTUx1Y0EwZ2h4eHpEXzNVNDJzQWt4dlRRRVFxTUFqY2JSMkN1SDZ0X1B4bVUtRlNRMTFRc002ODVuRVpZcGQyME5QbzV5blc3TVF6OThxaVFoWkxndGVzY1Q5b2ZFek54bC11c3pjc0lnOFRicUFsNTZRdFVrQWtQS1IyRUFFYTFpQ2dtYW1PQ3psd1NtSEFkbnF1QnZ5RTZMa3hZVzgtajF3UlljcHpSQVJ4bw?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-07T13:11:00Z",
+   "first_seen": "2026-12-08T18:26:46Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Sinner, athlète Nike, opéré et visible avec des béquilles. Blessure pouvant peser sur la visibilité et les ventes des produits Nike liés à sa figure.",
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
@@ -380,6 +627,28 @@
     "r": 2,
     "impact": "Menace houthie persistante sur Bab al-Mandeb : les délais d'acheminement des collections Nike venues d'Asie pourraient rester longs, pesant sur le calendrier de livraison.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "e78ab15dde7e",
+   "title": "Rublev balance sur Medvedev et révèle sa boisson préférée : « La chose la plus dégoûtante que l'on puisse boire »",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM2JpZl9Ba2ZQRS1TTy12T1pibWxUTERaSW5sWjMxSmVoZE1OSklWSDNndy1QSzRtd2YyT1VSeGw2ZVQ2RkFUMEt3ZjlmLWpFZ21yUDFFdEhWalRPem1GLUItaDhQYU1BSTFMbm14UFlKVmZDSF9GMHl6d0Q4TW4zTGZDUGxEd2dYd2FsTl9tdDI?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-05T11:23:59Z",
+   "first_seen": "2026-12-08T18:26:46Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -2363,6 +2632,29 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "7d72d1848a18",
+   "title": "Adieu les Cortez et les Air Max : voici le modèle Nike que l’on va voir partout dans les rues de Paris en décembre 2026",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNWVZib0ZfWGlhemVvN3hCdkdkNWh5UTdHMmdCcnp4WENVakVUMDlVSDdQQ3FUWXJzOTVKQnNoaDZDaFItRnIyVG55cTA5ODhZMjJQUEZ6VlZRdS1keXZlNTJQSzR5OEZ6LWJGakVxSVEyRGh1eVZQNk8wY29yaTI4QTJPZVhFMG5rSWdVTU1Nb3IzTlM2MTdXdk5lcC05V0MyVDRoQ05Tb1pqejJaMzlvcUFQa3huVzd6T1kxbFdCanRPU1BneVRlVV9JYmZSbmN0Tk1uc2lNYWltcW9hUXpsVUxLeVktNzN6MkdNSEFyQQ?oc=5",
+   "source": "20 Minutes",
+   "domain": "20minutes.fr",
+   "date": "2026-11-27T08:00:00Z",
+   "first_seen": "2026-12-08T18:26:46Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Un modèle Nike lifestyle (remplaçant Cortez et Air Max) annoncé dans les rues parisiennes. Tendance mode, peu liée à l'offre tennis de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
   },
   {
    "id": "3006b9f3a443",
@@ -28061,5 +28353,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-08T05:07:04Z"
+ "ai_updated": "2026-12-08T18:32:10Z"
 }
