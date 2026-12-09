@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:26:46Z",
+ "updated": "2026-12-09T04:47:27Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,56 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 13,
+  "added_last_run": 5,
   "feed_errors_last_run": 2,
-  "rejected_last_run": 380
+  "rejected_last_run": 384
  },
  "items": [
+  {
+   "id": "b3cd43add2e4",
+   "title": "17 ans et 9 mois : Kouame, élève pressé parmi les jeunes maîtres",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOFItbEtJWDIzY1lYc3pQSlpIZFVBUlNwUWRNQ3o4VFdRYjBTMDBadGMxa0xiWnhzOUtrdklzYkdpc0VLVEhrMmJXRk1waVB1THIyd1FKNHBJSHRmMVV3RjkzSlMya2dZOTNfNTc1T3hTdTVhcDY1Q29MbHlkT3JqelIwZjhMVlYxcGJ1RjhvZEtZUUFveDFialdkdFZPNWNlY2VyaGQ0RWNjenplc2l1OTFISkN5bWxhcG5pMzU0YkxJMEE2eHFOekJWaV9Uek5aZDBrX3RzSjJuVGF4dHNaajVITjFvS3VDNEtxcDFKMFJBWWN0RHpvUV8tVjRXSVNEWWxsZ2ZPY0Iydw?oc=5",
+   "source": "Eurosport",
+   "domain": "eurosport.fr",
+   "date": "2026-12-08T23:03:00Z",
+   "first_seen": "2026-12-09T04:47:27Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Performance d'un jeune joueur sans lien établi avec Nike ; intérêt limité pour l'assortiment Tie Break sauf équipementier Nike confirmé.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "f8a48547a7c1",
+   "title": "Nike has lost nearly half its value this year. Why I'm buying the stock now",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RaUVFM3NKSzdpTmt5YWJ2ZkFVX3VjV1lNR0ZYNzBPN1FyTVUyTjlZVTBfSnE1aWxpZWR0VzBYdW1tSmRFcS1xQ1I3RjJjOGZReEdjWlpCV0ktbEp2elhvbXhrNDhYUUhHYkNVZjdHX0hxdmhLbzE4?oc=5",
+   "source": "CNBC",
+   "domain": "cnbc.com",
+   "date": "2026-12-08T18:56:25Z",
+   "first_seen": "2026-12-09T04:47:27Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike earnings guidance",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Une chute de près de moitié du cours de Nike en 2026 accroît l'incertitude sur sa stratégie de distribution et ses priorités wholesale, donc sur le partenariat de Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "77b5aea81953",
    "title": "Le rapport du T2 de l’exercice de Nike ne devrait guère changer la perception du titre après la récente journée investisseurs, selon UBS",
@@ -1215,6 +1260,28 @@
    "ai": {
     "r": 1,
     "impact": "Doublon d'une autre couverture de la recommandation neutre de RBC sur Nike, sans information nouvelle pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "3d1f4a6bc9c6",
+   "title": "« Tisser des liens entre les joueuses » : à Quimperlé, ce club de tennis de table organise un stage féminin pour ouvrir la pratique",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPcjBZb0x6WE8yV2VGNFZpZEF3UzlsenJ5T0tnN1hodmQySE1BeElHb0hoSDY3cGtKTFR4WXQ3dFhwMGxBQTh0dFZTaC1seHZoNFczNUtuMlhadk04aEtNb2RycW1SbF9OWGF6eEJyQ1ZvN0QzbkdSSWpEcjRrZHFlVVhYOUVaVkk1eTZqWURXLXJtWDlVQWVYNDFVZWk5QUVpeHBTY1FNM2hRLUppY0gybDZ6WVpyREV5TnluakFlcVZkdjY5aGRsWTFKRm9jOHJKRlZWbEZBSjlaX3NKR0daMDZkQW92RnU4OVNkOWRJZHZham5FUU1panl6LXVONEJTeVpvSEZWZHM4M3dBWEc5QXpJV3VBb0NvczFWUTgzWk5ldzhVNXppMnRPWXJzT1QzaGcyV3M5cW9LQQ?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-01T19:31:00Z",
+   "first_seen": "2026-12-09T04:47:27Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -3892,6 +3959,55 @@
    "ai": {
     "r": 1,
     "impact": "Enquête antidopage visant un joueur non identifié comme Nike : peut alimenter la défiance envers la gouvernance antidopage du tennis, sans effet commercial immédiat.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "cb4d483ee8d4",
+   "title": "« Dans l’intérêt de personne » : Chine, Brésil, Japon, UE… Les pays visés par de nouveaux droits de douane américains s’indignent",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPVjBibnNmQThTb0ZjcG9BejVRT2ZWaVBma01FTld5NTRYUEFBWkJndmtQQnkxVXNSVEJfSjBHb3p2eFZMQmNkSDdmVlNXT3NGMmpxbkJQMWVvYUMxaVgyb0x3VzR5SldKdUxyMU1WRFVHVGpfUEdjWURzMm0waUJwNC1aeWg4bkdTUUVxaDZWdFh2dGdSd09INTk4WE80X1RVY0E4bGlORnVCMlU3X0RObFQtYzVSM3pjTjJySVhsaVpYUjFZMjN3bExvbDdyaFdxbkVVYTVRQU1XU3U3NG50T1d1TVBiM0FOZVZfSDVGaXRzUWd5QXdFT3RBSGJHWkJPblc4VGFGT19KZE1WcDBLbVpSUmU4Zml4Qm1CZTZnR25RXzBZOU9qZUtzOWNsdHFhdVd3Uw?oc=5",
+   "source": "Le Parisien",
+   "domain": "leparisien.fr",
+   "date": "2026-11-25T08:00:00Z",
+   "first_seen": "2026-12-09T04:47:27Z",
+   "axis": "E1",
+   "lang": "fr",
+   "query": "guerre commerciale États-Unis Union européenne textile",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "droits de douane"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Des droits de douane américains visant aussi l'UE et l'Asie peuvent renchérir les coûts Nike et les prix, et provoquer des représailles touchant les produits européens.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "1b150b87e0f6",
+   "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYUJrQ3VzcUs4NmJmXzMtVmx0dUYzaUZ0ZGw0MUM2X29UdG83c2Z1d2ZRR1JIQVYzbC1BQlA5NzgwUnFJUERLTG81aHd1WmptOU43UjFaekpVWGFFeDJtQUtybnpoNUVsUTdYbDV3MF9MME1hN2hvWl9BQ1U4NUd4NmZwR1FlTXBhckdUQTE1c21JMFR5ZHlOQWtR?oc=5",
+   "source": "The Guardian",
+   "domain": "theguardian.com",
+   "date": "2026-11-25T08:00:00Z",
+   "first_seen": "2026-12-09T04:47:27Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 6,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "La Chine menace de mesures de riposte aux propositions tarifaires américaines ; risque indirect de tensions sur les flux Asie-Europe et les coûts d'approvisionnement.",
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
@@ -28353,5 +28469,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-08T18:32:10Z"
+ "ai_updated": "2026-12-09T04:53:00Z"
 }
