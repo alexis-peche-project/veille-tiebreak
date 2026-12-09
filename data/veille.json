@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:47:27Z",
+ "updated": "2026-12-09T20:58:59Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,79 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 5,
+  "added_last_run": 8,
   "feed_errors_last_run": 2,
-  "rejected_last_run": 384
+  "rejected_last_run": 375
  },
  "items": [
+  {
+   "id": "a346a39003aa",
+   "title": "Tennis. « Je me suis battu » : Moïse Kouamé sauve huit balles de match et s’impose pour son entrée en lice au Masters NextGen",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQaktXTVllSkhPY2Z1MV9SWVEwZ2pibWthLTdGR05Yb3JNZV9fbXp2N1M1blZSMThxWmR3cjdyUG9KRkppTFBqd3lIX1JFSEhfTGF4czZWdmlJa1FRVXVsb2JzNldtWHM3WkwwOTBMT2ZJeVpqaTZqQWNZNXltcTh4RlZxQkNVX3p2ZXhURWNFei1pMl9GVHhodkY2OWtOVEl1QmdLdkV6UXNXRk54LUthZzdESEJSNFkyX2tqY01iT2sxbDB6cHo2OGV4ZUt3WExBdDRWcGxZY21JVmpsN3E5Vmh1cEpudmMtOExnVXViaFpzYklUeXBiWHlaREZQeEc0ZHhCTjItQVVMQ2UxcXN3WFZmQUU3aTFJSU92MVNxbHE?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-09T16:04:34Z",
+   "first_seen": "2026-12-09T20:58:59Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "ca51555d0f98",
+   "title": "Nike and SMU Extend Partnership and Launch Nike 101 Undergraduate Course — NIKE, Inc.",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTdodm10d01NTU9WbHVyc0JtTUYtRTRiaGJja3k1UFNoN0pWNXNvOXlsWEVnUWM5Wm1vdGUxSVJkeVRCWUs1cURkM1hTdzlSV0FTOTFHSzU3Slk4Nk5JbzJaaDlER2tMUjAxbmtUbnZTUlpCejgxLWp4TkM3Zl91ZmRCMnBESG1iYzZGZ09Ec2V6V3cyZFpjdzI3clJDUG1hV0hjQ0tjT0dkQzdQaXB1X3MtdXdVdlk?oc=5",
+   "source": "About Nike",
+   "domain": "about.nike.com",
+   "date": "2026-12-09T16:00:00Z",
+   "first_seen": "2026-12-09T20:58:59Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike sustainability",
+   "origin": "Google Actualités",
+   "reliability": "A",
+   "score": 3,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Partenariat universitaire de Nike sans lien avec le tennis ni la distribution ; aucun effet direct attendu sur les approvisionnements ou les ventes de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
+  },
+  {
+   "id": "4b25efcec820",
+   "title": "Nike, Inc. : Berenberg toujours vendeur",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGdDYzFjMk5YYUdndXI2SlhTNHZveE5maElhbm1aXy1DMXFXMzljajBuVlBWRFV6VWhkU3FJLWlOUDFfel9Ga05kbFF2SnZYSG5zbXhaczF0bVE5RElFM1diZFpqSl9uQVdSNkJkRWFZMm5WLUwyemVZOUdlVmQ0a3F4eDdwSUJUck8tSGhyX19qWHJQclRFNWRnYw?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-09T08:25:43Z",
+   "first_seen": "2026-12-09T20:58:59Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Recommandation vendeur d'un analyste sur Nike : indice de pression sur le titre, sans effet direct sur les livraisons ou les marges de Tie Break à court terme.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "b3cd43add2e4",
    "title": "17 ans et 9 mois : Kouame, élève pressé parmi les jeunes maîtres",
@@ -1239,6 +1307,30 @@
     "r": 0,
     "impact": "",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "aa437e40d522",
+   "title": "Arabie saoudite : les Houthis revendiquent plusieurs nouvelles frappes d’envergure contre l’aéroport de Ryad",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOb2VpRFMwS3VDeTFIUlhGVUhaekRpV205MFhRZWNsUS1wV29LaElMRVk3WlFiRll6b1QtenFXNEJsbU1sLS1TelFtS1FVWFJFcG1VaFBYdkR3UDY0XzZFQVlNQndFWmlsX0VaZjZnal9ub0k0WmxmeU45em1FUkVPSGNOTnFVWWFPazFPTWhUMHlTaXlGUDV1aEpFODhZS0FNRTdrSTZ4eERsY2FWdExLVi1rQnRKdEh6Rm9TWlRKdWNBZ2l4RWVnNDdNYTlhVGotLWw2ckMzdl9Uc1FrZURzT1MwY0ZBLXhvSUkyU21LcjU1ZGhUVElFUDlrMXlFUmc?oc=5",
+   "source": "Sud Ouest",
+   "domain": "sudouest.fr",
+   "date": "2026-12-02T08:00:00Z",
+   "first_seen": "2026-12-09T20:58:59Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "houthi"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Escalade militaire en Arabie saoudite, contexte lointain pour Tie Break ; risque indirect sur le fret et les routes maritimes si la tension s'étend.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -2722,6 +2814,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E1"
+  },
+  {
+   "id": "291224691f50",
+   "title": "For Nike, a comeback is a marathon and not a sprint",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xdFRsLUVhRE4yTnVlMjVXUWQ1cDVudUFzWHI4eFRkSFFSZ1dqZklTNkN1dENpUkVZbnZBNUl2Z1RUUTlHOWRvUmk0dVY0Ums0TFRNTVZPdU41RGRveF9xVjg3Ynh4LVM5MjB2SEcyNEFCUUJybnJ0Rw?oc=5",
+   "source": "CNN",
+   "domain": "cnn.com",
+   "date": "2026-11-27T08:00:00Z",
+   "first_seen": "2026-12-09T20:58:59Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike stock shares",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Analyse du redressement de Nike, présenté comme long : cela peut prolonger les tensions sur les collections et la stratégie wholesale subies par Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "3006b9f3a443",
@@ -4707,6 +4821,29 @@
    }
   },
   {
+   "id": "b7b19e0ded42",
+   "title": "Sinner annonce avoir été opéré du genou : « Je vais maintenant entamer ma convalescence »",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUoxMG8yZTFvMUFRZFFpZDZFZEdmMTllaGhSRTBjdmY4ck4wUmJjTGpzLTZyNWFUcDlLcDlfX0R4cmFPU0hWM3FYWEZOZmtUM0JmUlVqS0MtOGs3RXhrakRiN0JlbzRvcVppd25ITmxNZjdmZlRYVnlwWFhzaDJFMHFvWWR2bmFJOHIzSXJR?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-11-24T08:00:00Z",
+   "first_seen": "2026-12-09T20:58:59Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Opération du genou de Sinner, joueur Nike majeur : la convalescence pourrait réduire la visibilité des produits Nike et l'attrait des collections en magasin.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "9b36bc113844",
    "title": "Tennis. « Un déséquilibre au niveau du bassin et de la hanche » : d’où vient la blessure de Jannik Sinner ?",
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOZHUtZTlIQ0VrcXF0UXJSMlVldVBPdWt1Z2U5Nm52QzJsVzNRbWZldHhzZnF1bXIzcTYwU21nbEt3WVoxMGRsTV9aSHBVa2RhRENaaU54cFp6VlVJYk0xU1dPeGpaNDczY0lMQlRjMFktcDVCWkRndjVvRlg0dmFsOG1nTWY0VWk2YlZkazJUeFBFLUJkUXhzckFHNndJM3hSRXczQlozR2tmNjMzT25rRnhNTzZyYXJqNUp6Qm0ycWFqYjE0dDZudFlyRFNaY3JqMlNCQXJYdDZrd3ZhUmc5NUpsWmtONlZHQTd4THJRTHhTRjEyQnNaUmxlX1dqaEU3TGwtSjQ1N0Uta3hJdmtVejFZb1M3am51?oc=5",
@@ -4911,6 +5048,30 @@
    "ai": {
     "r": 1,
     "impact": "Sanction pour corruption dans le tennis : affaire d'intégrité sans lien direct avec Nike ni avec les activités de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "71e7e9c58823",
+   "title": "Corruption: Un Colombien suspendu 18 mois a volontairement lâché un jeu",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmMtb1h4M292cFA5V1NLNFYtdmRLdWRDR2hXSFR5VDYzcmF6b2ZDSDAwQWU5bU4tdWFKQ0hUR0RTRTFlVjNmT2hvREN2TE51eVdFcmtrdWF5cFRtS1paM1RFc2lyVHBUNWFyMS1ybHlwZnJHTFF3bXkwRElobDAweloyVkx5ZU5WdVgtVkVHYVdzMXFwUWVBdjBYNjFyZllQUWZ1WlNUa09PV3l3UGxEWFB0bVbSAbQBQVVfeXFMTm9scm5rV0hTeHhWa1o5bnQ3UmdsTDRhSXpSMXFicFNCcXd6YmlVTmtvakl1YXo1TGYxR3dZY1JsNmhkdV9idWdvZEVOZHhrU2p2QWhFMC1WOUhPOGY1R1l5Mk5yMjZxanZRR0ZGZlRINjFqNWhYRmRKT1BoaWVHZjVjMWZ6N1E0ZEVXNDBNTTJGeUlxN003aW1uM0pCb2NFSjBNNFRpanRBUGY3MVBEbjRZNXlF?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-11-23T18:45:00Z",
+   "first_seen": "2026-12-09T20:58:59Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "suspendu"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Affaire de corruption sans lien direct avec Nike ; elle touche à la gouvernance de l'intégrité du tennis, sans effet commercial attendu pour Tie Break.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -6895,6 +7056,28 @@
    "ai": {
     "r": 1,
     "impact": "Présence du président de Newcastle à un match : contexte de sport power saoudien, indirect pour le tennis et pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "89c364c96bbc",
+   "title": "Championnat de France par équipes 13-14 ans : la Haute-Garonne en force avec le TC Balma, le Blagnac TC et le Stade Toulousain Tennis Padel",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOX3A5Y1MxVGpQVU5TNnlzTmNKME9BejRabTQtTHJFRW8wdU5WS2FZT3FlRkcyY1gwSlozRHAxdmFtT3lLYml1WVJ4TWc2ODZyWGZQVWxaakZhX2xScmgwaW5IRHcxR3lpcW16N2JQVFVGM3pBeU5zY2RSdzVsRFM1cGxIaXFvWnQteWxyT1VZNVFxOE14U2RFWTVidS1VUllvRlBvNVFqRmVoUklmN0I0NmpRSEMzSGl2VVlKR2h4a1pHckE3M3gzSi1ld3R5UGtqdHlQT3pPMkt4QkRVOEtobTJ4VGhnMGtYS0piZHlzU1F5UGxXd094MVV5TFVVZ0E4YnJsdGkzRGVBZlVHMFN0RkF1Zw?oc=5",
+   "source": "ladepeche.fr",
+   "domain": "ladepeche.fr",
+   "date": "2026-11-19T08:00:00Z",
+   "first_seen": "2026-12-09T20:58:59Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -28469,5 +28652,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-09T04:53:00Z"
+ "ai_updated": "2026-12-09T21:04:49Z"
 }
