@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:58:59Z",
+ "updated": "2026-12-10T10:24:30Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,81 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 8,
-  "feed_errors_last_run": 2,
-  "rejected_last_run": 375
+  "added_last_run": 7,
+  "feed_errors_last_run": 4,
+  "rejected_last_run": 370
  },
  "items": [
+  {
+   "id": "08eb0737e1a8",
+   "title": "Next Gen ATP Finals: Programme, résultats, classements, règles et diffusion TV",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYS1VbzN2WjNSazZhN3FIcDdRdExCVmtpR3FHbUhHcGdtb2VSRDVfeUoxa0ZROXNvb0xKVUt2SFdBbXBGWk9CeVUtUVRTUmlBanp0ZHRJa0VNUkp5SEQwbk9JUnp2eXgxemdMNHpPaGkxTFRyWkJiX1JxQkQ1LWw4c1lTX1EwT19vdFZFVFJiY3RidEcyRUlwanlIX2MzNlpRdUJrZmtSZG9TYlZyVC01dDg1Vjl2WVZLZ0HSAboBQVVfeXFMTWEtVW8zdlozUms2YTdxSHA3UXRMQlZraUdxR21IR3BnbW9lUkQ1X3lKMWtGUTlzb29MSlVLdkhXQW1wRlpPQnlVLVFUU1JpQWp6dGR0SWtFTVJKeUhEMG5PSVJ6dnl4MXpnTDR6T2hpMUxUclpCYl9ScUJENS1sOHNZU19RME9fb3RWRVRSYmN0YnRHMkVJcGp5SF9jMzZaUXVCa2ZrUmRvU2JWclQtNXQ4NVY5dllWS2dB?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-10T07:39:00Z",
+   "first_seen": "2026-12-10T10:24:30Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "b30db452a500",
+   "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWNmZE1hVFFvM2dEMXkwMzJGNEttUzhyWmY0cUdYNHlDZ2lnTXRTNVVYVzFGZlB3WnNhZV9RTjZ3aUdGWFNGcWpQNF9weTdpdUk4T3o1NTU5U244U0UxczY3a2dHRWlFRHNQQ1o4LTlkdGd4aGcwSDhvNGtKZEZodmVOLWRQZmREYjZPWngxcEw2TUFCSGhCUTlGWmd4d1RFZWVkNl96Y0FSTWpoVVNnVk91QmI3WknSAbwBQVVfeXFMUHE4M0R6clFmeGh0dUN3TnRGdDRPS0ZpNmlFNVpkMlNMUzFDSGNJc2Q4QzZPUjJzYms4WC1qRE5sRG9ZYjdwc1FabWk4eDNvSjZwdkpQaVdkYlZjeFhlbFB0RHl1MHAxZUk1M2JXdWd0MWdWU2ppNE90dUd2Njl5MFd0S1pJSkFyX29jaEVmRXctZWlMTWV5SHFEV0VWRXBHVGt2cHl1QkduZE91dTlnVGhPbFRYM1ZvNENjblM?oc=5",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-10T05:13:56Z",
+   "first_seen": "2026-12-10T10:24:30Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 6,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Contexte lointain : des accords commerciaux de l'Inde avec l'Europe et le Canada pourraient atténuer les droits de douane américains, sans effet direct sur Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "f4a924461448",
+   "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rQmRuMXpaNGF2RS1aMDJLRVk2b1VMU3FVNTItVkJBa2hUdFU2STJBd2J0NVlPT3dpOUMwMlNLZ2dJRkpvaTU3N05mTzE5RW9nSXk0YUZOZUcxTFZsMlowNnc2NmdQNmNlUFNmSzU3SdIBdEFVX3lxTFBIa3haUHFSVFlpT2hmVDB1TnoxRThiTDdYNWFIT1ZXU0RrczRRM01TMjljNUN3aVk3ZHU3UXJ2bm50RVhJcnFaVjJTVHNhUzU1WE54Vi1Ud0ZWMl9zb2hKeHQ2RVJNeVZKYXZsVlJkUGpJZWF6?oc=5",
+   "source": "CNBC",
+   "domain": "cnbc.com",
+   "date": "2026-12-10T00:10:00Z",
+   "first_seen": "2026-12-10T10:24:30Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Contexte lointain : l'Inde cherche à transformer la guerre commerciale américaine en accords, ce qui ne touche pas directement l'approvisionnement de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "a346a39003aa",
    "title": "Tennis. « Je me suis battu » : Moïse Kouamé sauve huit balles de match et s’impose pour son entrée en lice au Masters NextGen",
@@ -8649,6 +8719,52 @@
    }
   },
   {
+   "id": "163d28f2c1ff",
+   "title": "News Gemini carriers target complete return to Suez transits by mid-January",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYkZfdmlTMl9OU3NReFRyQ2JtWEdFc2RXUDNPdkJRNkUzUG44dHlsVzVMYUxVejBxQkdOaHk3QjdMNGlRRjhhTWI2OEdMeEhIYUVObFJ4NERDa0h5bVZGUFJmVUc3RlVTcjhDOFpYWV9ZazJYbWdRMWkzMGFXT2RydnpXblAtZGJlVHVXUllvQjlody1jSkZxXzlSZw?oc=5",
+   "source": "The Loadstar",
+   "domain": "theloadstar.com",
+   "date": "2026-11-17T08:00:00Z",
+   "first_seen": "2026-12-10T10:24:30Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "suez"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Un retour des transits par Suez dès janvier pourrait raccourcir les délais et baisser les coûts de fret Asie-Europe, utile aux livraisons Nike, à confirmer.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "da32260e46f6",
+   "title": "Wall Street recule avant les résultats de Nvidia et l’introduction en bourse d’Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZ0hCdnQtbmpNNmRKN3pPWmtSTXdtM3ZReXRKdzNxMndVcTBuRDFJbTVZU3dVT1dQekVYNmRPRUNvMThsLXpBOExUcjJ1M2pjWUpDdGtxRmxoOHNXdUx6LTJuajV2QWh6Z190VXlucDlhQW1ZaW90SzN0WjVERGlUbEJSWndkdXpjMEgxaGEwS216UG5UajJXaDJWMnJkRUdTNjhsdllLMVpHeXhPNWtUaEJrTTQtOW9XbGdMdnZoelhSYkdJNzl1U25vUlFjaGR0dUxoWnQzZnhyTVJzVzRXeXJqSjFrZw?oc=5",
+   "source": "Zonebourse",
+   "domain": "zonebourse.com",
+   "date": "2026-11-17T08:00:00Z",
+   "first_seen": "2026-12-10T10:24:30Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "5c7750a8a276",
    "title": "Avant même le Black Friday, ces Air Force 1 n’attendent pas pour passer à -30 % chez Nike",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSThZWmczakEzUWZRT1NhNFgyYWhNLUNuMWtoY24yRXVXdkNuVFdLOUhwNnNuRU1ISWxlV1FVNmZJazNjMjdEQzZGSTd5UzR2QlRhUmtpN0NvVkNTbmdtZURpOW5jSzJSVmFuMUppNFpMM0VUYVdCYWVhSEt4Z3RxMWVfOG1fSXh0eE1yaGFydndycXR5Uzh2SEtxa0EyY0lEaHA3UzliRjh4UDBCbGRMM0R4bEF1SGNOdUJHbWt3VnlJMGx1YlJRRUtSLWdSaDg?oc=5",
@@ -8875,6 +8991,28 @@
     "r": 3,
     "impact": "La première réunion investisseurs de Nike depuis des années peut annoncer des changements de stratégie de distribution, avec effets possibles sur les collections et le wholesale.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "96fb367834e4",
+   "title": "Les contrats à terme sur actions américaines reculent avant l’ouverture, dans l’attente des résultats de Nvidia et de l’introduction en Bourse d’Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQc2xNWnZtVllMWWJHZTRsWjQyZ2dQOW0yTnlETk8yT3A3MG00WTM1RXZuTU1mRER2YnBhN21XTVl0UDRfTUh4WHIxVkR0ZU8yT0NGVGVMTVZVMFE4eGhObERYc3BHc0oyYzVJaDgyUUlsbGd6WGVsY2NkZ1hCZlNIYjdYanhWdWQ1ZTF0WkExYll5TWp2dHNVTkFaeXU4Ukhzak5iNVdJNW5RX3pwb01SZjBORXdGMktYMXRmcllLcmd3NUhxWmpQTWdxN2V6V001c0c4OXE0WGtLVjRhVGpPVFc4WE91QkJXN0R6aWRR?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-11-16T13:58:35Z",
+   "first_seen": "2026-12-10T10:24:30Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -10217,6 +10355,31 @@
     "r": 3,
     "impact": "Absence prolongée de Sinner depuis juillet réduit la visibilité de la marque Nike tennis pendant la période de commande des collections, avec un risque sur les ventes.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "a79e341857e6",
+   "title": "Holger Rune déclare forfait à Stockholm quelques minutes avant son quart de finale",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT3lGZGpKN3lqbGRlMzhlcnFPTmZ4VlFTZWFZREdoSFp6YTJad3g3cEJUNk5CRmxfRnBLc2ktdDhSU1d3WFVXNGhtczJ4RDVFOUVmSXI5MTR1dHZoLXNmc0JLRHk3ZUlLSkNQZ25ZTUtpTzNKdzR5RDZLSlE2U2E2MDdpUEZCaWJBdTE1SHRRTQ?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-11-12T08:00:00Z",
+   "first_seen": "2026-12-10T10:24:30Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "forfait"
+   ],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
@@ -28652,5 +28815,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-09T21:04:49Z"
+ "ai_updated": "2026-12-10T10:29:31Z"
 }
