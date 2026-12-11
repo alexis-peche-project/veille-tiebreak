@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:24:30Z",
+ "updated": "2026-12-11T05:52:26Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,144 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 7,
-  "feed_errors_last_run": 4,
-  "rejected_last_run": 370
+  "added_last_run": 10,
+  "feed_errors_last_run": 3,
+  "rejected_last_run": 372
  },
  "items": [
+  {
+   "id": "49471ec8086f",
+   "title": "« Il faut forcément hausser son propre niveau » : à seulement 14 ans, Albane Rochut découvre la Pro A avec Le Mans Sarthe tennis de table",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNbzJSc0FvU1NRQ1VZQUFlXzZfb0ZVaFU3b0M5LWozaW94MEY4aHFsaWJHenVIaTBKSnhTaFd4eVZWTDdwVVFOMTNCQ2l0MmVmNnRWUzQtQk9DcDBxa3JNYktHcG1vMUJvYnZDdndsWU1fNVpRa1F6Z3EtMEVVUmh5TloyQ0U5dkVOMmpZTS1BbFBrZGlYUkEwSzVYYWRiQm1WejF1LXcwc2hZaXNOSHR4M3dlS3k4b2ZhLW1yMmF6enpsZ0g1YlRPVW5sdDY5NnhNdWdZbDJ6eVliS3ZuOFZZbGIzMmJNRFVyQm9zQkQxWkFCeVlWNjZwckR3a1VuNEtKSFhzYkJvWm9fb0dCVG50N0pUdzg1bGVHZmRpWWVnWjlPRWhWRHNULTFrczdHMDBudENyYTN4WEc5THY0QXc?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-11T05:44:03Z",
+   "first_seen": "2026-12-11T05:52:26Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "578c4179287a",
+   "title": "BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uYlMtclJJQjJfa19vbGVCdEZVYzk4akZZbjM0Snpocy1LUnRxWWJPUWdhRG45a0o2YnBuZWxTcHdJazQ2c0owMjFteVI5T0xENWc?oc=5",
+   "source": "Boursorama",
+   "domain": "boursorama.com",
+   "date": "2026-12-11T02:32:46Z",
+   "first_seen": "2026-12-11T05:52:26Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "01162ab9a6d5",
+   "title": "Nike, Inc. : Bernstein persiste à l'achat",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdDQtS3dGamQwX0ZtV3dKUjhSd0ZLbGhjZU1PZzhyakFzaGgyeDR1bkpwZFJQcTZkaXRNM0w3ZjMwekJIbUhkMmJXUEVIckZHY3dabFptWGltOGFDWnljSk9YXzd1dVNueVRIa2hZaGxBXzBJMUFRdlRUaDk4dWRRVzhkaHI2MGpzSmtYVE9VNmYwcEx6TDJpWFIzLWpXQQ?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-10T16:32:34Z",
+   "first_seen": "2026-12-11T05:52:26Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Un analyste maintient sa recommandation d'achat sur Nike : signal boursier sans effet direct sur les commandes ou l'approvisionnement de Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "e1539af4cab9",
+   "title": "Tennis. Moïse Kouamé balayé pour son deuxième match au Masters NextGen",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQclEzcm9kT3M3SXB5a1luemhiSWlyTjlHWXRGY2g1ZlMtazNXRlVkRllRUG53TDhrWG9xMndiQmVMdkNyc2VRYjVFVE5mbTBITmJQVkc0S2UxVkNqSUVwemdXcC1qSS1pY1ZLLS10SFhFR0N1OXo4N3BlbWlRZjdpaU05LWVIa0hvY2V6X0lZVm5xQkh6aHRlQ3lkMUJ4andKTGl0Vk9ZU1JHNFcwZGRXck9DU1ZfYlZ1bURJOE1hUGk5akhJajlDLVBrMVZxUjluYTlFbVdpQzhQWUhoazNVd1BZMW1kaF9ZeldNTFN4ZFVsdw?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-10T15:52:27Z",
+   "first_seen": "2026-12-11T05:52:26Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Défaite d'un jeune joueur français au NextGen, sans lien établi avec Nike ; effet commercial direct nul pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "1b5926abd63a",
+   "title": "Mode: Alcaraz et Osaka parmi les 65 personnalités les plus stylées de 2026",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYmJfQTVyOUFzVnVZOXNUSlZ3TlJaYlZscDRkRnptLWozdHZHX0lmaE90bTdoeV9XMlAyVDB3V2hPUUhRQVJEcnZfdHFwWmVRZldIUzNPenNjV0tVbEVUNVFMWGNGV1dIcE1BOUV6VVFlcndnX3ppcjZiMWVueVFpNW41X1FyVXBZVnNQcVhhamJQWWJxTGxONm95YnJYYW5IYzA4Y0dGS3N3V1VsR0l4SzNQQkdvZFA00gG4AUFVX3lxTE9tZ05oNFkzclF4ajh5R3QwVlA3c3VvS3FuZlZaVC1BcXAyUXhBcTRLN1Z1MnBZLUpleVpFem9JYXItQUxRWkVFS2ZhMi1QLVVlWUtBRVdPM21RaGt0bjMwekJxT1ludjduRUg3RWt3YnM2SmJOSzVsUWhhRnF3TmhubmczMlpIZGY2OFB1ZGdEclRYUEZ4eTZ3Y00tM2Vld2NBcGVXSERQZmJROFpwZURseEZ3V2NBV1Y?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-10T14:56:00Z",
+   "first_seen": "2026-12-11T05:52:26Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Classement mode d'Alcaraz et Osaka : visibilité style utile au textile si ces joueurs sont liés à Nike, à vérifier.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "278705c6fc42",
+   "title": "WTA Finals: Le Masters féminin pourrait enfin faire son retour en Europe",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmVCNVBqWnNJS2FLWDBMV2xidUZDVTU2ZVdJX2VYOWJLSmM5YVFfeUxQeUlodk5Rem1pOEhZaV9vTlIxR3paNEFQR1pOcUZ0U0ZhWEo1Wjd3VXN4TUNsczdWcXpCSkRuaTliR0UxOWlTb0o0cGRvMS1zdXQ4VGg5TjFzMkdTWGFJbXFGT0F3Ml9OZUF1MHgzRURtMDhJRWVHUjdRTXF0bjBkTWp2dFJsR3hRUWVfZ9IBtgFBVV95cUxPOHh3ZEdxQ0pncG9GSFBfcHRvZ2Fqc1VoOFI4NU1LTW9UM0phdmFSRGdsTmdLRndqcjRwSlAyT09wc1BNYzFWczlld3FZa0dUU3NLS0M4MWFGRkJpU09mdWhQRWZSckpwZWY1QnpMMUtQcnR0VlpJYm5ZSXBGWlRKLXRuclZiVEUzY3ZZSS1mT2RndHdNeGxRRXltdUZtT2VORnRld2lyX3FHdm05TTNZelhSNnN3QQ?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-10T09:43:00Z",
+   "first_seen": "2026-12-11T05:52:26Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Un retour des WTA Finals en Europe pourrait réduire le poids de l'Arabie saoudite dans le calendrier et modifier la visibilité du tennis en France.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "08eb0737e1a8",
    "title": "Next Gen ATP Finals: Programme, résultats, classements, règles et diffusion TV",
@@ -1128,6 +1261,28 @@
    }
   },
   {
+   "id": "555fceb032e2",
+   "title": "Highest-Paid Female Athletes 2026: Coco, Serena Top $40M",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT0JTUW8xZHZsUDRNMkg3MlBreHJyY1FkU2ZnV2FnRUNocmNTcjBuZ1RLMXZrdm1ZYVhMNnNtb3gtZVBQYVZFU2t1Q0gtWXpnZlZ5LWh0M2tCcUIxSi1NV0Zrc2xxQzBpZ2VLWk40ZnkzRTNWTS1KdjJMb3ZYLXdnb0hseDJwUkYtaFUxbENpR0RSRWNmZ1RKb0s0cTdpTXdLNVFfSzRrS2ttZUppREZUNVJGdHpVYjByVmZLMQ?oc=5",
+   "source": "Sportico.com",
+   "domain": "sportico.com",
+   "date": "2026-12-03T20:12:35Z",
+   "first_seen": "2026-12-11T05:52:26Z",
+   "axis": "T4",
+   "lang": "en",
+   "query": "Sabalenka Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Revenus 2026 des athlètes féminines (Gauff, Serena) : visibilité commerciale potentielle pour les marques, effet direct limité pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "8cc5c9000c76",
    "title": "Le nouveau modèle des Nike Air Force 1 fait un carton pour cette fin d’année",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU2FiNnBLWlFRa2l1QmxWRTUzTmMtWWRrRkNLREFVSVNtRlo0YTFTNkgyeFhxZk1ORDJlZWhlTTRfTWFieUNURmhtVUN3WVUwSWhoQktiMDl1WE5wQ2xrWm41MlFIbGJTVHl0Slo2QWEzQ3laOC1raG9WbFQ1V0VNRXlkam1lRlNlRVNlTzVaaWQ5d0FuOG5jQTB0UDl4dW42cmJDRXpCSUJ5TmppaVg1WjJXS25ZMjRUX0h0Y0dn?oc=5",
@@ -1561,6 +1716,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "5ba4e050d33a",
+   "title": "Next Gen ATP Finals: Programme, résultats, classements, règles et diffusion",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMVVEYkxaNDI4Z1ZfclNlNmc2ekJIRnBESXktMUsxTkljZHgwbjFkbzBhUDVCRjgzdlFieGN1Yk5EbURYbWwxdnl3VEFCckJ5a0w3bFRBMkNTSnJET3hVZlVkMUdTVjZGelFRSVk4b3FOa3hSaHVzRWZEQkFnZnNHMURVRXEtakFNN3p5ZlVZVWZLbnFPTjRlWXJ0Q18tQS1FandoT1l1dEp5TnJhN0pZNG5LdV9LQdIBtgFBVV95cUxNa1JSYXcyS3p5eG9ubUl6NzN5NGlNUkhnVnBqcDZMdFZsTFVkQlQ4T3FxWnNSVFZTc213Z1hrX1R1eXQyN2F5ZjdMQmFwRFJzbTE2YzNLd25kbTM2Y0lVZlNRZFFxeGJOWXV1X2duZUNfTUtCN3d6NFpIU1pnVDZYSXlUYmlGRG5zRHVnS3V0bWlxQmJlcGplNGpkMmhRNWl4X2twVnpobXR0cHBKNEZzclk4YThsUQ?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-01T08:00:00Z",
+   "first_seen": "2026-12-11T05:52:26Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Programme et règles du NextGen ATP Finals : calendrier de jeunes talents, intérêt indirect pour la promotion locale de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "1112d5dab138",
@@ -7606,6 +7783,29 @@
    }
   },
   {
+   "id": "7bdcf840072e",
+   "title": "Trois ans au sommet : Alcaraz, Sinner et Zverev marquent l'histoire",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa0xsXzVuRWtjM2pQLXdQVHFwbDhoaVQ3N1dpUXlYanpJTG8tVDZxbl9VQlNHMG12SVMyU3NEd2ZCamFySVpOR2lWbVF1MWc5R0dGMkIzTmtXV0FOS3NxS3ZHbEVqZXVHME5QZjBDLUFWWDhId0YwZWtmS1FoY2ktZlNwRUh1T3VLOVE?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-11-18T08:00:00Z",
+   "first_seen": "2026-12-11T05:52:26Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Domination d'Alcaraz, Sinner et Zverev : forte visibilité des athlètes, pouvant soutenir la demande en produits de leurs marques, sans effet immédiat.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "c05e60011c09",
    "title": "Nike’s Long Road Back to Growth",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHlWR01POU9mZk1Sc3BHeFhHY0VlWlUzMmFybW1id1RldVB5MVRXZmUxVUJhTHoxMHRDMkg3UlJZbmNyWXpvSzMxc19HdFk1YmRoNjFrcFVPTExwd2JMNl9TSEpCREUtMUtnd3VsUHJrSnpRUXhuZ2V3blRxZWVDeDY2X0dGQkdk?oc=5",
@@ -9980,6 +10180,29 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "4af8d701f528",
+   "title": "VIDÉO. Tennis : « Jouer notre chance à fond », lance le joueur du SNUC Lucas Poullain avant le début de la Pro A",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNY0F1cm5uY0ZmTnJYWndsVVplLW05QVlRaGZBM1FGRnhIRGp0YkJXN3ZWd0V2OFBFSUxSUURWWU1Hb3NVZXFBM0k3WGZ4ZW9CVS16WjEzN0tUdkhoQmFJM2xsamZTNndscF9EdmNHbkdJcU1Kd2YydklSQmxxQ3FJUmVuT0JscjQ0cG9xVDB2Wm11ZEZfZElpWUMweEg5SndfU053OW5DQWlHR2N5NnRkeUFjQkNMWHQ1UDlUQ1BYNFdCU3FiMDMzWFZUd1k2Y3lTdDNmUmd2X0pWb3ZIeUJ6TDF3c3I2SFhyVDM4Z3NZWUhxaXplTVE3dEljSDZtS1Qya1BiTkx2MWxFRHlUQVVV?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-11-13T08:00:00Z",
+   "first_seen": "2026-12-11T05:52:26Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Préparation d'une équipe française de Pro A tennis : intérêt local possible pour les clubs clients de Tie Break, sans lien direct avec Nike.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "d9c09d8495f7",
@@ -28815,5 +29038,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-10T10:29:31Z"
+ "ai_updated": "2026-12-11T05:57:28Z"
 }
