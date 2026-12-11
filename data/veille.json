@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:52:26Z",
+ "updated": "2026-12-11T23:31:19Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,80 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 10,
-  "feed_errors_last_run": 3,
-  "rejected_last_run": 372
+  "added_last_run": 7,
+  "feed_errors_last_run": 0,
+  "rejected_last_run": 420
  },
  "items": [
+  {
+   "id": "5578ec213331",
+   "title": "La stratégie de Nike dans le basketball avec Karie Conner",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOVN1R1VKRXBUUnJLMmplRFA1ay1ZamtTZ0piVFUyWTl0X0JkMllWM24xbVpXRUJ0Rk9zRmc0YmlvTnlfLXF5RjZuSzlOVTZoS1pOYjdOTklZYVk4RDBGMk9SbmlwR1JLVWluV0xfOThYWjQ2LVI2cjlVOXBpVmxmMEVRN05SX3RnVVRXRTAwOFlYSUZsTGlCN203YjRCUi03bW1nckJwWC1TeXE0OUVFTGFRQnowS2dv?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-11T22:52:23Z",
+   "first_seen": "2026-12-11T23:31:19Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Stratégie basket de Nike, hors tennis : effet direct limité pour Tie Break, mais à surveiller si elle redéfinit les priorités de collections.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "d7c704554ba2",
+   "title": "ATP > Patrick Mouratoglou sur la blessure de Jannik Sinner : \"Roger Federer a remporté un Open d’Australie en partant de zéro, même Novak Djokovic semblait fini et a recommencé à gagner\"",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNb1JROWNNOTlVc0tEMHBaT3hia1VGV3h4enU4QTk4eENxbnlwaVlOMlE2UURXaGYzMTltaVktV2NiazlHMFNmdGtFcHlFWWFsMmxKeEtGTDJzSF9FUlE5akZ1LVVfeVpSMmYxbjFocTlQLXc1X3g5Yy1iSVRhVGZIeTZSWW1TTzdoRGNxSmxjRlg5SFk1cmhiRmY1QXdEdlYzZnhQTkRMdjhDS2V4cXpiS19ES2hVeTJXR1dNT2hiU1pIYnZRN2tGbjdXTFlaaV9iVllfUElFcTA4ZTdlLXAwOV9NbzJOcVlCMHJEdElDQnNvU1BaTXNSN3lZZ2pKSlZqcmg1a3lSd0hHY1o4c2FCWnVLUVd3LXFTMk1fZVdRdkxZTmJ4cW40alRLS2VhREU?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-11T15:16:00Z",
+   "first_seen": "2026-12-11T23:31:19Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Commentaire sur la blessure de Sinner : si l'absence se prolonge, la visibilité des tenues et la demande en magasin pourraient baisser.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "6669e45b2308",
+   "title": "Lululemon to Phase Out Shoes as the Category Tests a Range of Companies",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNllFdWpKU0RHQUdhVDRrSEVmbTBXUktScDJjY2dudm9MVmwtbnNYQmVzQmJlR09iNTk0SW05WkszVE05TWdoOHFyOGFkVlBMNTNhdHhwMVo4TDdGdnZ3VlFRdzNpS0VlWHlhSlQxZmdtdWRXM0lqYzM5cWdiVjl6b1gwQ1p5b1dRelQ2d1pWWWVfZWpmUzNLOWpyaFMxNkVSSmcxeTJyS3EtWFFSZms2bnpNRXQtT1dLNzZxd1dWaEt2eU0?oc=5",
+   "source": "Bloomberg",
+   "domain": "bloomberg.com",
+   "date": "2026-12-11T14:16:08Z",
+   "first_seen": "2026-12-11T23:31:19Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Xinjiang cotton brands",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Lululemon retire ses chaussures, marque non Nike : signal de recentrage des marques textiles, à surveiller pour l'assortiment chaussures de Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
+  },
   {
    "id": "49471ec8086f",
    "title": "« Il faut forcément hausser son propre niveau » : à seulement 14 ans, Albane Rochut découvre la Pro A avec Le Mans Sarthe tennis de table",
@@ -125,6 +194,28 @@
    }
   },
   {
+   "id": "06b79c1cf8fb",
+   "title": "Mode: Alcaraz et Osaka dans les 65 personnalités les plus stylées de 2026",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc0tyTTBYWEtTMjdrLVVXME9aOHBGTDNBRkh4SDZncEg1cVBUZHJ1eDFTNXlGcWYzMkJab1Q1cUNjcXhjUEF1WGJTX2dFOThjRzFSSl9FSjJncG04UkxPaWthSFpBR0Vkd1cwd1AtdHZtdDV0VFNJeWFndEptN3pFZkh2SFR0MkJIRFpNeWtzYm5ia21Da3pHeFNXMDlfeE9MNDlCRXpFTnFTU2o5bElGLVdhYTE2SVXSAbcBQVVfeXFMTXMtMHJHWjNkbzAzMng5TkFFMkwtaE9uMnh3d2pFdFZiT01pODBDZ0hreTZfOWFkakg1czF5WkNUXzhyR1ZONlRlRkx5bWFuajVqb0ZBWHd2VkNQSm5ia1pQN2YxVm5OTHBHNUhRZHA4SUxrSy1yLWlfUUd3MXZ6UHF2dWRSSkpVUWlSSmxxdURwQnlIT0lpc0E3MXdvSzVpZ1ZuanUxV2tZY1BHdHk5SDY2Q3VQbDZF?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-10T14:56:00Z",
+   "first_seen": "2026-12-11T23:31:19Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Classement mode d'Alcaraz et Osaka : image vestimentaire positive, sans effet commercial mesurable pour Tie Break à ce stade.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "278705c6fc42",
    "title": "WTA Finals: Le Masters féminin pourrait enfin faire son retour en Europe",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmVCNVBqWnNJS2FLWDBMV2xidUZDVTU2ZVdJX2VYOWJLSmM5YVFfeUxQeUlodk5Rem1pOEhZaV9vTlIxR3paNEFQR1pOcUZ0U0ZhWEo1Wjd3VXN4TUNsczdWcXpCSkRuaTliR0UxOWlTb0o0cGRvMS1zdXQ4VGg5TjFzMkdTWGFJbXFGT0F3Ml9OZUF1MHgzRURtMDhJRWVHUjdRTXF0bjBkTWp2dFJsR3hRUWVfZ9IBtgFBVV95cUxPOHh3ZEdxQ0pncG9GSFBfcHRvZ2Fqc1VoOFI4NU1LTW9UM0phdmFSRGdsTmdLRndqcjRwSlAyT09wc1BNYzFWczlld3FZa0dUU3NLS0M4MWFGRkJpU09mdWhQRWZSckpwZWY1QnpMMUtQcnR0VlpJYm5ZSXBGWlRKLXRuclZiVEUzY3ZZSS1mT2RndHdNeGxRRXltdUZtT2VORnRld2lyX3FHdm05TTNZelhSNnN3QQ?oc=5",
@@ -142,6 +233,28 @@
    "ai": {
     "r": 2,
     "impact": "Un retour des WTA Finals en Europe pourrait réduire le poids de l'Arabie saoudite dans le calendrier et modifier la visibilité du tennis en France.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "bbe807d31c96",
+   "title": "WTA Finals: Le Masters féminin pourrait faire son retour en Europe",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVpBRkZPdi1NTXJDZnhDZV9GWUFDQXdmNkE4VUU3YW40YXhUSnNyU0dMQVBNYnZsN3dNR1FuQWVWMHNnRGlTQ3E2NHpXOF91dVZnQ2V5bm03UnF3U1VNZU04MjNBdk02ZTY1NmlNT0p3VllibFhUdHI2UXRQbWlpNU1uV29pWjJYM0tDaGoyT3lMMUh6d19ULW13LXhWSWVaVmRPWTI3NFktR1FEMGfSAa4BQVVfeXFMTTQ1V1V0dnM3eTJZWXJoV1RfYmppOVBOWDZxTlNmY010N2kyeHFlM1BoMkNybVVzN00tNmZVRzBDZ1BrRkpHUWZWTTE5cnFNbVpJbm9BaUw2NEx4V0w4aExyQ2tOYXhJbFl2bUVfZUFqbEY2cUdIUWJOUFlyRnIwanZNWWJoU0hzV011eXl3QlZKR1E3ZEdMU05Xc3ViTlhLVm04Skd4WU1STmptUTJ3?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-10T09:43:00Z",
+   "first_seen": "2026-12-11T23:31:19Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Un retour possible des WTA Finals en Europe modifierait calendrier et audience du tennis féminin, avec effets potentiels sur la demande locale.",
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
@@ -283,6 +396,29 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "9b35a2df6ca9",
+   "title": "Tennis : Djokovic inscrit à l'Open d'Australie, vers un record de 22 participations",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeS1oNHNNajFSa3FUc1RrRUI5OFJXX2haUjVWWUhFdmJRV3NfOVctOFd3cU5nNTNubWZBMi1kMDI4MmFJYThtd1ZOb3VyRjBXYmxMb0lab3ozR2RXSURiODB0RDNsdnBRSnVaRlVnbWtOSDRSMGh3UGV2aHJDcEtzbFVJZW53eDA0a2FyUXluc3BRdW1uakFWT0FJWUR0eHUxMVVaZDA2TndNY2RYbE5fdmVPdw?oc=5",
+   "source": "RFI",
+   "domain": "rfi.fr",
+   "date": "2026-12-09T07:19:43Z",
+   "first_seen": "2026-12-11T23:31:19Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Inscription de Djokovic à l'Open d'Australie : sujet de performance hors écosystème Nike, impact direct limité pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "b3cd43add2e4",
@@ -2267,6 +2403,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E2"
+  },
+  {
+   "id": "5702ef8b6f3c",
+   "title": "« Le meilleur match de ma carrière en Coupe Davis » : Musetti donne l’avantage à l’Italie en finale",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNTEU4ekdiRC1aOXBLS0dFaXFnUkFCeTlDVlBxc0FyU3NSbXZtTjlzZFdSZ2lFRnN3TXhDWHJfaFVMaXlpRkMzNlZ4QjM5NjdYZTBnMWJuVUFsV1pMTHpydUs4ckNUMFIyT0VBc2NQclhLajRlSlpOajROMzBBS2cwQm90WUhLRHhibmhTNXo2bUdodFZ5NFEyNndRbTktVS1tMnVUR2txR25SaGpvXy1MTUJLMFJVRjdwbEZpZ005MkV3T09lSUI0XzJrNGtLSnlIXzBYdWE3SXU1NllpUk9nbXNRbE5ZZ3BmNUduZ2pJdEp2RVE0YjlNM3VnSmtiQ2hoZUFtS3ItMXREajM0YUZqZVJLM3pRUmc?oc=5",
+   "source": "Tennis Majors",
+   "domain": "tennismajors.com",
+   "date": "2026-11-29T17:36:43Z",
+   "first_seen": "2026-12-11T23:31:19Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Finale de Coupe Davis en cours avec l'Italie : moment de visibilité tennis, effet direct sur Tie Break peu probable sans lien Nike avéré.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "46b0539a549f",
@@ -29038,5 +29196,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-11T05:57:28Z"
+ "ai_updated": "2026-12-11T23:36:01Z"
 }
