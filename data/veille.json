@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:31:19Z",
+ "updated": "2026-12-12T14:48:22Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,58 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 7,
-  "feed_errors_last_run": 0,
-  "rejected_last_run": 420
+  "added_last_run": 9,
+  "feed_errors_last_run": 5,
+  "rejected_last_run": 372
  },
  "items": [
+  {
+   "id": "5bb0056ba1fa",
+   "title": "Tariffs, tensions and trade: India's T&A industry fights back",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmt0YmlWeGhCRER2M0U3T1RiWWFiTFdQSklWY004ZXpyWkp5MURDR1djVmFXVHJyZC1uUjFZc0M0dkpERWdUTllOeFR3Q0NPVnpnOXpjdkk1azk4UmZ0OTZLTTVEbzhsRGRQbG5tcTltSUhQemUyRWJrRjVBODB3bTY5UGxhVk9Zb2FJdDNKX3h4Y1kwMUdCQXUyeVRzRlVrU2kya1lFT1ZpaWJwenpBTEpvYnRtUjB6QkVOdGtnWVY2dUNIVDh1eUpB?oc=5",
+   "source": "Fibre2Fashion",
+   "domain": "fibre2fashion.com",
+   "date": "2026-12-12T09:29:05Z",
+   "first_seen": "2026-12-12T14:48:22Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Contexte lointain : droits de douane et tensions commerciales touchant l'industrie textile indienne, sans lien direct avec les approvisionnements Nike de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "8c8a336ffd4c",
+   "title": "Agenda des résultats de la semaine : Oracle, Micron et Nike avant Noël",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWZHdVV4OE1WZ29USUNuRkxveWI2V01HVWVUcm1SQWthYWx2UEgyOTBDdkVXT2JQV0FzQlktazdJTF9taW13eS1sOXFsb2ljZ1lfT0ZxNUdfM0RDaGlJWEdHN0laUnRvQ3VwbWx6SUhQWHNUYlg3SGduWkpXRDlhTFV4YTdzQTctck16SVlFMUVWREdYRVFHVXlpTTRCOE1BNzg4Rl81UHRIOFJTYjQ1bS1LMWxrUzZOUUY1cV9mU3dEVllxcWc?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-12T05:15:33Z",
+   "first_seen": "2026-12-12T14:48:22Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike résultats trimestriels",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Publication des résultats Nike annoncée cette semaine : indicateurs à suivre sur le wholesale et les collections, utiles pour anticiper la stratégie de distribution de Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "5578ec213331",
    "title": "La stratégie de Nike dans le basketball avec Karie Conner",
@@ -149,6 +196,29 @@
    }
   },
   {
+   "id": "a4773504d01c",
+   "title": "Tennis : Moïse Kouame secoué pour son deuxième match au Masters NextGen",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWnJSQTBVRjdUeTN4bjJwS1oxQk9ScjlqMUhEOUdDLXZXdkVHWVQ2VDRScjA2Si1GdFZHa0k5WGdLQUh0X0VPUGV3czd3VEtoSmlqQ2lqRGNFZjdBTnBfSFZKRVpHZFhvbGtoanRDZy1NOXN3eV9SS19tQzk2YlpTLUZ0Zl9PQWhISWdnR25VVTh2a1V3SnpfNnRCRm02ZWM0UHdUdTNiUDFXU3ZZWVVxbGVEUFJtcnM?oc=5",
+   "source": "Le Figaro",
+   "domain": "lefigaro.fr",
+   "date": "2026-12-10T16:01:05Z",
+   "first_seen": "2026-12-12T14:48:22Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Titre sans lien Nike établi : intérêt limité pour Tie Break, sauf si ce joueur français est équipé Nike et suscite une demande en magasin.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "e1539af4cab9",
    "title": "Tennis. Moïse Kouamé balayé pour son deuxième match au Masters NextGen",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQclEzcm9kT3M3SXB5a1luemhiSWlyTjlHWXRGY2g1ZlMtazNXRlVkRllRUG53TDhrWG9xMndiQmVMdkNyc2VRYjVFVE5mbTBITmJQVkc0S2UxVkNqSUVwemdXcC1qSS1pY1ZLLS10SFhFR0N1OXo4N3BlbWlRZjdpaU05LWVIa0hvY2V6X0lZVm5xQkh6aHRlQ3lkMUJ4andKTGl0Vk9ZU1JHNFcwZGRXck9DU1ZfYlZ1bURJOE1hUGk5akhJajlDLVBrMVZxUjluYTlFbVdpQzhQWUhoazNVd1BZMW1kaF9ZeldNTFN4ZFVsdw?oc=5",
@@ -260,6 +330,29 @@
    }
   },
   {
+   "id": "2e170ecb6d6b",
+   "title": "WTA Finals: Le Masters féminin pourrait faire son comeback en Europe",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2RyWjVMbGFTZkFQbTVYbVV4eWJGSFFIRUU3M1FxVmZ4c29MUkF2N3VIc3NQekRXemtxNmlYNWtqQ0RmeEtOcEtMLVFOemViM1hXejVpUFBVMk92ZWR0aG9PY0ljRTVLQnB2MDI1R0lRdmZxSXJ4WjFsVmJSMHlibTNWY3dmQVduQTlNTjhtRU4yMFZHbENsdUlaQTQwd2VWcUowdUY0ampUdlJCSU4zatIBsAFBVV95cUxOeEhrOHdFYm4zQWxKc1drY245UF9yZ1RPWEk0STNaZnFlekxPV0pBNTdNMGRCeFFyaTNBMDlFTXVoSnFzS181TXcxVDcyYkp3WV8wUHpleG1NNWk2cEFpWlJJRUNkclpYZkg5UzIwUjd0TGczWmdFS3VCWGNla3lIdmVRWG9VUVVWT0I4TWZQTnliZmlnaTREOFNBOHczR0tYMEE1dzlLYkxEOXdTSHFVTw?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-10T09:43:00Z",
+   "first_seen": "2026-12-12T14:48:22Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Un possible retour des WTA Finals en Europe pourrait modifier le calendrier et la visibilité du tennis féminin en France, effet indirect sur la demande.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "08eb0737e1a8",
    "title": "Next Gen ATP Finals: Programme, résultats, classements, règles et diffusion TV",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYS1VbzN2WjNSazZhN3FIcDdRdExCVmtpR3FHbUhHcGdtb2VSRDVfeUoxa0ZROXNvb0xKVUt2SFdBbXBGWk9CeVUtUVRTUmlBanp0ZHRJa0VNUkp5SEQwbk9JUnp2eXgxemdMNHpPaGkxTFRyWkJiX1JxQkQ1LWw4c1lTX1EwT19vdFZFVFJiY3RidEcyRUlwanlIX2MzNlpRdUJrZmtSZG9TYlZyVC01dDg1Vjl2WVZLZ0HSAboBQVVfeXFMTWEtVW8zdlozUms2YTdxSHA3UXRMQlZraUdxR21IR3BnbW9lUkQ1X3lKMWtGUTlzb29MSlVLdkhXQW1wRlpPQnlVLVFUU1JpQWp6dGR0SWtFTVJKeUhEMG5PSVJ6dnl4MXpnTDR6T2hpMUxUclpCYl9ScUJENS1sOHNZU19RME9fb3RWRVRSYmN0YnRHMkVJcGp5SF9jMzZaUXVCa2ZrUmRvU2JWclQtNXQ4NVY5dllWS2dB?oc=5",
@@ -328,6 +421,29 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "c20c04834f3e",
+   "title": "Tennis : huit balles de match sauvées et une première victoire au Masters NextGen pour Moïse Kouame",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSGFtV1FpQno3SnNNdU1LUzRZaEFkcEVITjJSSWJzbGFEVUFOZDBSSVBWUmNYXzR1SkpUa2ttNVBGTzJha3Y4UjZ3UGcydUlWaU1kVWpIM3hYd083WjBOeEx3Vl9wdGRsX3VMRWlrUzlRNWxjWUNRMk0zdm1zSlpQaWltVWFtcUJyWFZ4YzZ1SU96dHhiMHhTVndCM0pFZS1wN050UHpVQTBDRWhOWVV4WEJpU0dTaWdQZlJxMHhtU2VxWV80aTVOSWlrbXV3WHdmVHN1eTNKRkpLT2ln?oc=5",
+   "source": "Le Figaro",
+   "domain": "lefigaro.fr",
+   "date": "2026-12-09T16:29:01Z",
+   "first_seen": "2026-12-12T14:48:22Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Titre sans lien Nike établi : intérêt limité pour Tie Break, sauf si ce joueur français est équipé Nike et suscite une demande en magasin.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "a346a39003aa",
@@ -442,6 +558,30 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "7d3992b72f3d",
+   "title": "The Suez shortcut that will strand shipping’s empty containers",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHpQSGpnZjVWbUtRVHNVdVZQdUc4dURFSGlTWktWVzRoY051REdOOGlMVE84M0dwdjNJQlBjd3VybTRSZ1Jvd1IxNXJ3Z3VYdFA3S0pOSGFhR3JKMTI0SER1cllZSk5tdTh4WmhSTzZtZTJjMUdTQlZkQ1RWWmpuTlpiQ1ByYS1WM1p2Rw?oc=5",
+   "source": "Splash247",
+   "domain": "splash247.com",
+   "date": "2026-12-08T20:20:59Z",
+   "first_seen": "2026-12-12T14:48:22Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "suez"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Des conteneurs vides bloqués après un raccourci par Suez pourraient tendre le fret Asie-Europe et retarder les livraisons Nike vers Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "f8a48547a7c1",
@@ -2820,6 +2960,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E1"
+  },
+  {
+   "id": "72b29cca3d8e",
+   "title": "Sabalenka, Sinner et Rybakina dans le viseur d'une exhibition en Russie pour 2027",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWDU4eEhDMVhiRklFS3UyTUdjbmNrVGtEQ0xlYk13SU5iOU01V0E5MUJIb0RyWlBCcVB4YTFZOThTbFhidlFsdlp6V3dYVDhBNDJxVDlNQy0ta0JVay10dFFETm40NFRWME1KV1g0VDJjanJHNG00LWpYOFFjSFBIQ2ltNWgtckdOVTdoX3RRYw?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-11-28T19:16:34Z",
+   "first_seen": "2026-12-12T14:48:22Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Une exhibition en Russie visant des joueurs Nike comme Sinner ou Sabalenka pourrait poser à Tie Break des questions d'image et de positionnement.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "9e6858c5665e",
@@ -5249,6 +5411,28 @@
    "axis_original": "E3"
   },
   {
+   "id": "344a05ebdf79",
+   "title": "« Les courts me manquent énormément » : Jannik Sinner opéré du genou droit après des mois de douleur",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQSGNZUEhkbTlWdzJkaklHaDJZQUxra3h4MFJucnZlZW5PZmJDVG5LQjUzanktMDNmRjEzZVlvSW1wMGFRM3ZvcXI1Mm1zQW9kZnlrelFERGw1S2pBZ21rTEpMT0hJbW1pM05LQTYyZW1Ra1RUU2FDUzZqQWdUU3lGcVRiTExGc25aSWx4N2NJVWZVSUo1bW80ck9aUjB1OXB6OW9zNU8zMkRDdXdLMFdPYXA2V2MweHVhN1NEWGdFQW02TnJ4eDNfNDM4TW01VFdiUVQtQXp1SDlmcHBfZkVkMVJvdkkxa25jb3JzdWZQT0l1VXAtQ1pVRjR1a3htdzVmaTdZdXNMMA?oc=5",
+   "source": "Le Parisien",
+   "domain": "leparisien.fr",
+   "date": "2026-11-24T08:00:00Z",
+   "first_seen": "2026-12-12T14:48:22Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Opération du genou de Sinner, joueur Nike, réduit sa présence sur les courts ; à anticiper pour le calendrier de vente et les messages en magasin.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "9b36bc113844",
    "title": "Tennis. « Un déséquilibre au niveau du bassin et de la hanche » : d’où vient la blessure de Jannik Sinner ?",
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOZHUtZTlIQ0VrcXF0UXJSMlVldVBPdWt1Z2U5Nm52QzJsVzNRbWZldHhzZnF1bXIzcTYwU21nbEt3WVoxMGRsTV9aSHBVa2RhRENaaU54cFp6VlVJYk0xU1dPeGpaNDczY0lMQlRjMFktcDVCWkRndjVvRlg0dmFsOG1nTWY0VWk2YlZkazJUeFBFLUJkUXhzckFHNndJM3hSRXczQlozR2tmNjMzT25rRnhNTzZyYXJqNUp6Qm0ycWFqYjE0dDZudFlyRFNaY3JqMlNCQXJYdDZrd3ZhUmc5NUpsWmtONlZHQTd4THJRTHhTRjEyQnNaUmxlX1dqaEU3TGwtSjQ1N0Uta3hJdmtVejFZb1M3am51?oc=5",
@@ -7013,6 +7197,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E1"
+  },
+  {
+   "id": "725c22964261",
+   "title": "ATP Finals: Carlos Alcaraz diminué ? «Je pense que vous spéculez déjà tous...»",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb01udUxGNHRyZzMzTjFXbVNwQU9pNS1JLUV6ZUVzRW1hYmNhVEVaR2JxVldVMUtPSGdDNlVGS29VWFJnejRZUWt4dHZmMkRVOThMb2lOVXRGV28wZmdoWmR6N3V4MGFZWlFGbjJGZlVrRU03ZmR1ajVUMUFiMFo5dzBGSE10NFFUdWNaRVdsOGhKOG90MVAtSzRtMlg3WjlBZ3VEYTZWSlRORG54ajFNSlVZSGfSAbQBQVVfeXFMTndrWjhqS2tKWHNxSTd4Zmx5N1d2U2haeTVsS09XcDJ6YzJKMFV3cWRRM080RTFxUElXXzZ3Z3Q2TUc4WFNicXF0NlZHLUxoTlZpZkRKcmkxdURjc2R0azcyWmVaUnJQUmRrY2djNnE2SDY1S05kZkNTcnJnSnd4ZW9OUWdueXNPc1NTUExWZk02OVpBMF9Mb2FNcXM2ajRkcGxmMU1XWVMweWdlNU9HcjR1U2Nl?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-11-20T08:00:00Z",
+   "first_seen": "2026-12-12T14:48:22Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Interrogations sur la forme d'Alcaraz, joueur Nike, avant les ATP Finals ; à surveiller pour la visibilité de la marque en fin de saison.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "64cb68901a94",
@@ -29196,5 +29402,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-11T23:36:01Z"
+ "ai_updated": "2026-12-12T14:53:54Z"
 }
