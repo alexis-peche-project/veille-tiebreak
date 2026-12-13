@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:48:22Z",
+ "updated": "2026-12-13T06:25:48Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,102 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 9,
-  "feed_errors_last_run": 5,
-  "rejected_last_run": 372
+  "added_last_run": 13,
+  "feed_errors_last_run": 3,
+  "rejected_last_run": 362
  },
  "items": [
+  {
+   "id": "fcc5b20609bd",
+   "title": "India-Canada trade deal: What gets cheaper, which sectors benefit and what stays protected",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQeXpUY3lUNm5pOHhvTnlaVEVpdmRrd2VaRWY2Ny1JekZURGNmZldJWjZCcFFtZXVtQnJOeHh3WS1JSTZWYTFoSWYwVkN0VXNzMTRSX0stb0F5Xy1OajdNVVF6TU9ZSkQwLUowUGlkUVhqcGltTE82ZGFoNVZLSlpPUG1xTXROcUtLbmpURTZoT1plRGhKUWxlMGxVZWcydjBvanJub0VBQmlWR3k5RnUxNjQxVzJ6c2dBa19hZVJsbWZFeGllUEdSX29CUUJMcXgtZmpEQWdJa2N0aXhfOTNKa192azZ3WGxwd0c0Wm1YQXpaOGtLZDRjUVlYQlNHaWpZOVZXVtIBigJBVV95cUxNaWR2bkZXQWF1R3BmTkhrUHpwRmtFaXpWOE9KbUlZQjhKUzQ1TGFkS21BcElTTmI3UC03U1RNUlhtSVRQdU5pbm9lMWlVeHE2XzJBUThNV1JodW91T3QzVXdKNTNObEtkT1hnbkFlZ2p6NjAxYU1ldFI3RnJzRzVnQ3htRjZMb0MxcGFrQmhXWkpjakQ3VkdfMTZmaW1ycFVhRUJHbXVSVVhUVWQ1cnpfcklkVGV0Q2Exa1hMR2ZuN2xTM3RuMlluT0RYRnl0N2FSeUp4WGhWWUJyWjh1S09PUy1veFVtaDVXSjA0c1lhdnUzbi1KeFk4VnJrbXdIcmEtcEpNbVlKRUZOQQ?oc=5",
+   "source": "The Times of India",
+   "domain": "timesofindia.indiatimes.com",
+   "date": "2026-12-13T00:39:00Z",
+   "first_seen": "2026-12-13T06:25:48Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "8c4e2dae254c",
+   "title": "« 2027 sera une belle année » : Carlos Alcaraz assure que ses blessures sont derrière lui",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPOWhrUTd3a3VpUE9fMXdNdk5lU3FFUDg0Y2JkdTR1YUl0eUZOY3VCTkxaSFFYTTR0VFdsdDNJcGZMd1JtTkVVc1l3ZXphZGxYLWVHa21ZbVk3RmhZYVl6ZzA0RGpqNUo0WFpuRi1acWxqajUwTFNVSTAySVJPYlN4WjYtNXh2b2k0LVNkY1NIbXJMYmF3SUtoMVBDU2ViVm82UW5kVGRMT0l5Tlo4OE5ZT2pEdHllRUx3UXdiZHIxT0pPMlo4YVRQX05YR1ljSFhxRHBHLTc2SHc5WnBkd3AzLWMyUWJSY2VYaXBSekdGOU5UZlhid2ZYRg?oc=5",
+   "source": "Le Parisien",
+   "domain": "leparisien.fr",
+   "date": "2026-12-12T20:36:07Z",
+   "first_seen": "2026-12-13T06:25:48Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Alcaraz, athlète Nike, affirme ses blessures derrière lui : un retour en forme renforcerait la visibilité de la marque, sans effet direct sur les commandes de Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "780ea8a7aba8",
+   "title": "\"Je suis prêt\" : Alcaraz a faim pour 2027",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT3h0TjUtSHNlWE96aW9CY0I5MFBKVktJdWduOHA3UjV5SnVLcDZCNG5Jay1CbGNsbTV5LWpLSnB3eDB0VkRwNjhQdnVmcVdQR1FZSmJVVXJ3WXN3NGRNd0F4QTBvNTU2QXRpMmd0LVppXzhYWTZRWkh1cjZxcXd6WVJBVDBMSGRWVmdNd3otcGlpU1U4eWVXWS1oNkZFdG1VWjEwM05xNVh0enhQVzF2bzNLSFRfVDVycHUxR2dnSVdPbVU2X01rOWJkTm1jUEtaaEVLbjJaaEQ3WmNiN0pr?oc=5",
+   "source": "Eurosport",
+   "domain": "eurosport.fr",
+   "date": "2026-12-12T19:50:00Z",
+   "first_seen": "2026-12-13T06:25:48Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Alcaraz se dit prêt pour 2027 : une saison forte soutiendrait la demande en produits Nike, mais la déclaration reste une intention, non un résultat.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "ce18da38fc0d",
+   "title": "Alcaraz joue au tennis avec Ronaldo avant son exhibition au Brésil",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdWNleU00aEdSV19Zc21seENkNUo1Q2puUnBWcW92QklvQWZQRVVReVptQ0JSSDlXR3VObnhUZEtTRkgtOEo0Yk9rYTd6M1Bjckt1dTAtNXJpWHM0Y3BkRlI2UFBDMklxUE9vWFpTWll0UHVvYTR2cmU5VHNwenRUZXoxbFBsblBRX1dQYzNQMjV2bm5kYW9mWkg3RmhmNUY4ZEpUV1c4SnFJRkhLMVE?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-12-12T17:03:00Z",
+   "first_seen": "2026-12-13T06:25:48Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Exhibition d'Alcaraz au Brésil avec Ronaldo : opération de visibilité grand public, à surveiller pour l'image de la marque, sans lien direct avec le magasin.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
   {
    "id": "5bb0056ba1fa",
    "title": "Tariffs, tensions and trade: India's T&A industry fights back",
@@ -286,6 +377,29 @@
    }
   },
   {
+   "id": "a4be239a0b9d",
+   "title": "Vidéo – Djokovic lance sa préparation sur les courts d'Athènes en vue de 2027",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQjlLeXZHZE4xWEwzWnYzM3kxZ2lvNjYzWjNLNHZRR1RrZ2xSOFI5ZlgwSHJ2VmFkNVd0SjFIYmZnOVRCWG9ZUnlMaWh1OTNFVk5DUGUyYXh3NXM4Tkh4NDNUTy1NNjJuWFY1cGtXSEJWbGk2d1RQS3BRamhUT1FZdloyVXdJekpYa290Q2pwRnRqWDA?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-10T12:15:13Z",
+   "first_seen": "2026-12-13T06:25:48Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Préparation de Djokovic à Athènes en vue de 2027 : information sur un joueur hors écurie Nike, à retenir seulement pour le contexte du circuit.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "278705c6fc42",
    "title": "WTA Finals: Le Masters féminin pourrait enfin faire son retour en Europe",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbmVCNVBqWnNJS2FLWDBMV2xidUZDVTU2ZVdJX2VYOWJLSmM5YVFfeUxQeUlodk5Rem1pOEhZaV9vTlIxR3paNEFQR1pOcUZ0U0ZhWEo1Wjd3VXN4TUNsczdWcXpCSkRuaTliR0UxOWlTb0o0cGRvMS1zdXQ4VGg5TjFzMkdTWGFJbXFGT0F3Ml9OZUF1MHgzRURtMDhJRWVHUjdRTXF0bjBkTWp2dFJsR3hRUWVfZ9IBtgFBVV95cUxPOHh3ZEdxQ0pncG9GSFBfcHRvZ2Fqc1VoOFI4NU1LTW9UM0phdmFSRGdsTmdLRndqcjRwSlAyT09wc1BNYzFWczlld3FZa0dUU3NLS0M4MWFGRkJpU09mdWhQRWZSckpwZWY1QnpMMUtQcnR0VlpJYm5ZSXBGWlRKLXRuclZiVEUzY3ZZSS1mT2RndHdNeGxRRXltdUZtT2VORnRld2lyX3FHdm05TTNZelhSNnN3QQ?oc=5",
@@ -423,6 +537,28 @@
    }
   },
   {
+   "id": "73b16dcab36d",
+   "title": "L’Égypte inaugure le port agrandi d’Ain Sokhna pour attirer les géants du transport maritime",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdGMtbV9vb3pMTFhzYXRPZDVJQkJRQVF6bzhRV25zWVZxaWV4RHV4cFNRdWQ1M25tcFptbEhhUW1lMWRfMjlhQjgtRF9sank1ZDQ5dUQtTkJfaXk3OVFBWFVVTV9Qb1JmU3kyaGxmV1k3NDFFTnZMaTBmczFWQmR3c3Nfc0pGRTM5cVVEWng3ZUNfV2xMdU1PcDdnT1NUbnBNcjdZMjZlcW5fUVBhSmNwaW9VQUlyMVBPaDlZMjJnRHRGOHc?oc=5",
+   "source": "Euronews.com",
+   "domain": "fr.euronews.com",
+   "date": "2026-12-09T19:01:17Z",
+   "first_seen": "2026-12-13T06:25:48Z",
+   "axis": "E2",
+   "lang": "fr",
+   "query": "mer Rouge conteneurs Suez",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Agrandissement du port d'Ain Sokhna sur la route de Suez : capacité accrue potentielle sur l'axe Asie-Europe, pouvant influer à terme sur les délais de livraison Nike.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "c20c04834f3e",
    "title": "Tennis : huit balles de match sauvées et une première victoire au Masters NextGen pour Moïse Kouame",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSGFtV1FpQno3SnNNdU1LUzRZaEFkcEVITjJSSWJzbGFEVUFOZDBSSVBWUmNYXzR1SkpUa2ttNVBGTzJha3Y4UjZ3UGcydUlWaU1kVWpIM3hYd083WjBOeEx3Vl9wdGRsX3VMRWlrUzlRNWxjWUNRMk0zdm1zSlpQaWltVWFtcUJyWFZ4YzZ1SU96dHhiMHhTVndCM0pFZS1wN050UHpVQTBDRWhOWVV4WEJpU0dTaWdQZlJxMHhtU2VxWV80aTVOSWlrbXV3WHdmVHN1eTNKRkpLT2ln?oc=5",
@@ -492,6 +628,28 @@
    "axis_original": "E2"
   },
   {
+   "id": "94625eded81a",
+   "title": "Nike, Inc. : Opinion positive de JPMorgan Chase",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdExTbmk5TVFoeGZwZU8yN2V1alBCUl93Zi04MU5rYlAtRm1PdnhOVi16VmktQ1JtbGM2NXV0Y0x1Y0k3LVdtcUFaZDh2R0c0WExlQ2JRX1hxX09COURxalhXQThSR0dKS25aVFRuTHgyN0V5MXg0ZFo2UzFoV2Zvd3o2T2hZcHhkR1NHYWw5ZEJJclBGUlgtLXpiTHNhTUFUZTQ4a05R?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-09T12:10:08Z",
+   "first_seen": "2026-12-13T06:25:48Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Avis positif de JPMorgan sur Nike : indicateur de sentiment boursier, sans conséquence directe sur les approvisionnements ou les ventes de Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "4b25efcec820",
    "title": "Nike, Inc. : Berenberg toujours vendeur",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGdDYzFjMk5YYUdndXI2SlhTNHZveE5maElhbm1aXy1DMXFXMzljajBuVlBWRFV6VWhkU3FJLWlOUDFfel9Ga05kbFF2SnZYSG5zbXhaczF0bVE5RElFM1diZFpqSl9uQVdSNkJkRWFZMm5WLUwyemVZOUdlVmQ0a3F4eDdwSUJUck8tSGhyX19qWHJQclRFNWRnYw?oc=5",
@@ -558,6 +716,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "7d0e3de75c0e",
+   "title": "Lululemon says it will exit footwear category, reports declining sales",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OMWtvZU1rUnRGTEZBQjNuOWVwYkpzOU50eFFCeUtDcVBJT0hReV9KZUV3X3F6eTR3X20yQTcwZG5qRmItdms4ejc2cHc2Q0Y3MjhON0NXbm5UcGMxM21wbFZjU3BERHFIa1dLUzVPZFVkYV82LVlZ0gF8QVVfeXFMTlRMSnZia3NoZm5RbHJSMk4xZkVBWXFRLXJ6eU13YW1FRndMYWlqQVdZSXh5RnMtRkFwa292cG0xQXlGQy0xeUN4ZjZUS2lRZ1kwVUxXa05XSGk5OTRSSGFzZXJwa3RfR29BYmVndU9Kdm9Na083RWl3cWk3Mw?oc=5",
+   "source": "CNBC",
+   "domain": "cnbc.com",
+   "date": "2026-12-08T21:36:51Z",
+   "first_seen": "2026-12-13T06:25:48Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike earnings guidance",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Lululemon quitte la chaussure et annonce des ventes en baisse : signe de fragilité de la demande sur le segment chaussures, catégorie clé de Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "7d3992b72f3d",
@@ -943,6 +1123,28 @@
    "ai": {
     "r": 3,
     "impact": "Sinner, athlète Nike, opéré et visible avec des béquilles. Blessure pouvant peser sur la visibilité et les ventes des produits Nike liés à sa figure.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "0d3da3ca4834",
+   "title": "PIF launches Global Ports and Logistics Co. in $13.2bn push",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQjBURWszYXU2aVdlaG1SOTV6VFpXZzROd1pKUzdVNVF3VUVHcDZWYmNVZW1IR2xlQ0F2cEZSN1hSbFdUdzJ6Vl9SRkJBTzVSUUpmWVdZMFUzOGJHa1RZeElZcWprRW16MzhXRHZwVEJrR2U1b0lSYjZSdU9XazVWMUllSHZpOEpPSmNTLUVTRXR6Q3NIVDRmcEZuc2thY2s?oc=5",
+   "source": "Arab News",
+   "domain": "arabnews.com",
+   "date": "2026-12-07T12:21:18Z",
+   "first_seen": "2026-12-13T06:25:48Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Le PIF lance une société mondiale de ports et logistique (13,2 Md$) : renforce l'influence saoudienne sur les routes commerciales et sur le sport financé par le fonds.",
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
@@ -3095,6 +3297,29 @@
    }
   },
   {
+   "id": "0006bc90a22b",
+   "title": "Boris Becker mise sur Tien, Mensik et Fonseca pour 2027",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdk12WXRWakpIb1cyV2l6THZQUG1WRWpqd2QyMUJ1VlJPWlhnb2FRUW5xZElhTzNBbHphSXRmNU80a2k2NFhxT0NnU0dqanNBRDBKbWVoUlF2Qy1FS0I0dWFfcUNJaWZnMUFKQjBFNGdlZE42dEkyUUtXcmVJUnhkbHZES0lkc0ViVHlQakczTnE?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-11-28T11:01:23Z",
+   "first_seen": "2026-12-13T06:25:48Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Pronostics de Boris Becker sur Tien, Mensik et Fonseca pour 2027 : opinion d'expert, utile seulement pour suivre les joueurs du circuit.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "0cb0f00b1f3b",
    "title": "A quelle heure et sur quelle chaîne voir les qualifications du Grand Prix du Qatar en Formule 1 ?",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNanJPOTZEWDRPNnhtNXpiT09zQ3FyLUJGSFRDaUVHcXhINmlpTTZJQ2pKWGNEVzVjeUxmMXhwV3ZLVnB4YVdJaVFFZEFkUFc0d0YzN3RBX01mc2NFN3BNZXZVOHZkS1N0ejgwdEhTb0xVaG1heVJZRWEteFJqdXIzMEFRWTgtZ2hua252MUw5eFVNanpVbmtQZlVYNE5qQm5CT3BQM3pBTGU3WjdTQXJQdlBZTmNaLW1Hckd5U1Z0bDBKbTI5a2NPcmtLcVAydnlvTC1YM1E5MjAybDBEUjVCeg?oc=5",
@@ -3613,6 +3838,28 @@
     "r": 2,
     "impact": "Escalade douanière Chine-États-Unis pouvant renchérir les coûts Nike et perturber les flux d'approvisionnement asiatiques, donc les prix et délais en France.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "3fe2a085ec4f",
+   "title": "Saint-Pierre-la-Cour. Un invité de marque au tournoi de tennis de table ce week-end",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQOHc5WnFDM0l6dlB4ei1NWElDcmFleW1nVG55OWx4dEt1X001d2luWGhaQlQwcldQQU9ZalNfaWs2TnpkSVpYYXVaNmhQa2hPc3lsVlZNWHJoX3NGbVl0R0FVTWVSS25MRGF0MUw1b3VRVjJsQjQzbWFFS1ZaaDEwM1J3Z1BiOTNJX2lhMmlaMERqeERUYkpjOWZZZzFGczhqX1dKR2w2WDZqVDE1Z25YTFdCcDBDY2pCUHBnaVpOTklCQTJHbzJYQU42bml3Tl92QkZSY0FWQTR2dU5XYVpoNGh5YlpRVi03X0wtSjE0M0tublNKOUwwZFFadUlvNGotN2FyX3hScE1ZMVB2NmpIbHVwUDY4ZkVFNmFB?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-11-26T08:00:00Z",
+   "first_seen": "2026-12-13T06:25:48Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -5429,6 +5676,31 @@
     "r": 3,
     "impact": "Opération du genou de Sinner, joueur Nike, réduit sa présence sur les courts ; à anticiper pour le calendrier de vente et les messages en magasin.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "fe0587578cef",
+   "title": "US Readies Tariff Hike on China, EU Goods as Soon as Tuesday",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb3RsSGwydkRvZkItUUlRQUxrS1RfZ3dJNV85NnJIYl9yclIxQXdxMElGNmQwVW56TENkU3duY3lnaXAyV0Q0elhEZXdVQlJsZTg0czUyM0Q3RHJUbjdyUjhBcmNyRW1La1RPVU1PemkzNFh0X1FrTC05M1RPRk1lWm9ja3ZiaUFQVUV5MmwzOHRGenNDNjdHUmtiMFlfNUZIOEM0OE05V0V4aDRKZGdZ?oc=5",
+   "source": "Bloomberg.com",
+   "domain": "bloomberg.com",
+   "date": "2026-11-24T08:00:00Z",
+   "first_seen": "2026-12-13T06:25:48Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 6,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Hausse de droits américains annoncée sur des biens chinois et européens : tensions transatlantiques pouvant peser sur l'image américaine de Nike, à confirmer.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -7690,6 +7962,28 @@
     "r": 0,
     "impact": "",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "8edd838046ed",
+   "title": "IRM, entraînement annulé… Le doute plane sur l’état de forme de Carlos Alcaraz au Masters",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOU2JyaGxZUTNmaENXQWtGWms4eHBvdk1DYy1WWlNoSGdvYm1MRUZxb2J1amFlamg5ZldIYVJ1Mzg4eE03SVBTb0VqTEs3SmJqYW4zM0hpaUxsM3VFS0k4cWw0a1J2UGFwMVd2aVVqX2p5dU9YTEdXYzJyUGx1X2tlaHJYeVJBejRNanR2VVJrdXd0X0NucDBtZUEtU2l4c1BQcWx4Mkxqamx6SVFsODVmX2NMU3plcHNkek14WW5TU29TeEtYVDctanBtUnRwd0RTeGxpUUxKaV8yMVdld2dudk5MS3g5ZlZRdW5OSTJ0MmFXd1N5OER0VkpCZnI?oc=5",
+   "source": "Le Parisien",
+   "domain": "leparisien.fr",
+   "date": "2026-11-19T08:00:00Z",
+   "first_seen": "2026-12-13T06:25:48Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Doute sur la forme d'Alcaraz après examen IRM et entraînement annulé : risque de blessure pour l'athlète phare de Nike, à suivre avant le calendrier 2027.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -29402,5 +29696,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-12T14:53:54Z"
+ "ai_updated": "2026-12-13T06:31:03Z"
 }
