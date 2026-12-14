@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:48:05Z",
+ "updated": "2026-12-14T14:05:51Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,55 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 14,
-  "feed_errors_last_run": 3,
-  "rejected_last_run": 351
+  "added_last_run": 8,
+  "feed_errors_last_run": 4,
+  "rejected_last_run": 355
  },
  "items": [
+  {
+   "id": "4dfcf5fb2394",
+   "title": "Saudi Arabia’s Sports Strategy Is Evolving. How Does Man United Fit?",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVWh6d1JJbE44bUlaREJ6NEsxZGJKbG05cHp6OG5WSjV3ZjUySTJ3ZFZxdHFQY2hCOHcwNkZXazVGS3U5X09ob1lRdVVkWEVFTWFCYm9mbEdseW1nVS1BSlctSjU3dExUT3FrVzRSVkdoZ1ZVZzFPdkhaQUN2ajZUbEpTZUFJeDBIX2U3QlJselc4UWJHam9LaE1XSXUyVW1Vd0NpaUdEVE9OWS01UmtEZnVsQ2VPUQ?oc=5",
+   "source": "Sportico.com",
+   "domain": "sportico.com",
+   "date": "2026-12-14T13:23:17Z",
+   "first_seen": "2026-12-14T14:05:51Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Contexte lointain : la stratégie sportive saoudienne touche surtout le football, peu le tennis de Tie Break. Aucun effet direct attendu sur l'assortiment ou les ventes.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "cac7c3468a6c",
+   "title": "Next Gen ATP Finals: Angelo Binaghi assume : «Je suis le principal responsable...»",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNjlFWk1KMWdJRG5kenB6WXY3Zlh5aVoteGItQ2hFVzhUX2l5ZjIwcUpSSEZKMGtxM0h5UU9ZeEhTaWZMa3VOZXRxZDdzSnVfZlRFdFkxVl9qWDlMNEdLcGdwZFlVSnpYaTI0QS1TWFlTWFdfVWZaYmlKOTBHN3lub0YwUDFaVklGWHRZOFEzUG5UX2hjMjltamlYNk9MdkdFd1N1WFAzTEVydEF4MENZLVlpOFFnZHMzOEHSAboBQVVfeXFMTWVuenFVeDJwak56WUF4aW1OQ1dCVEY2THpRdXZ4WXFHbGRKd1V6Ry0xZEpiclBxVlowc0l2UE15Y0dPVldQSWw3V1dWVmMyOGxYT2M4dmRhNTlvSkZzd2xwMGpZX0preVlJZ1d4ajRSb3NLazNZWXlLOEJJNVBXWDlnVVBRdTN6c3AxaGQtUGM2a2xPNS1sRkpJTGNDNEJJS05PVGlHZ0MwajlzdWZVbWVNY2dzcFMyaEJn?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-14T10:47:00Z",
+   "first_seen": "2026-12-14T14:05:51Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Controverse sur l'organisation des Next Gen ATP Finals : peut peser sur la gouvernance et la visibilité du circuit juniors, sans effet direct sur Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "e7a8f84fa3fe",
    "title": "Jewellery, garment exporters big gainers from Canada deal",
@@ -58,6 +102,30 @@
    }
   },
   {
+   "id": "fcb05e330d93",
+   "title": "Global Trade Chases AI Demand With Suez Transits Nearing Normal",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORVRnNzhSUzd3S3VKQUNMZVNpbG5OZEhubXI1OEQ4ZW45VjBjdU5SOGxKeGFIRXRFOHZvbkphdnhUYVVKclRDVExfVENBQUV6c1V3RkI0NmZMR2kzME1LYmVfUTdkanBoSThEd3RlWVJPdHgxQnRIYjgyR19sVzlNb1FBTjZNUmRVaUFUd3l3?oc=5",
+   "source": "gCaptain",
+   "domain": "gcaptain.com",
+   "date": "2026-12-13T15:51:25Z",
+   "first_seen": "2026-12-14T14:05:51Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "suez"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Retour progressif du trafic au Suez pourrait raccourcir les délais d'approvisionnement Asie-Europe et réduire les retards de livraison Nike subis par Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "42917d9949c2",
    "title": "Carlos Alcaraz : ses chaussures pour l'Open d'Australie 2027 commencent à se dévoiler",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNW1JdWpZbmYyOXBkM3p3NXZMU0hjMlkwcnhCY1Q4eDlnMWF4NzVLV1VFMzFMbmdTeVhmT0ZzSXdTekxqTTMwa29rNUtqaXp5b0VsVUpOU3VHRmFSYnVHMmtGMkFFeE40elVFLWVJa296VG1NUmxTS1VIdHc5YnhUeUEzTkRMdw?oc=5",
@@ -76,6 +144,50 @@
     "r": 2,
     "impact": "Dévoilement anticipé des chaussures d'Alcaraz pour l'Open d'Australie 2027 : levier de communication en magasin et signal pour préparer les commandes chaussures Nike.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "936207bd07f7",
+   "title": "Carlos Alcaraz's 2027 Australian Open shoes begin to surface",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSVZMTk11cnhPWVMwaEhkNkZRVWs3NGtic1dJNF9PSEdLM003NTJGNjNESjNXU0E4eEhOSkRiT0Z4aW1ERnUwSXVTZ2V0ZkJ6OHd5NTFycW9aZFc5ODMtMjgxeEJaVzkyQ0MxTHdoRzRCT081dndsSks4c0c5LWRLcHU3QjhFeERHenA1VEtHMkY?oc=5",
+   "source": "TennisTemple",
+   "domain": "en.tennistemple.com",
+   "date": "2026-12-13T14:36:33Z",
+   "first_seen": "2026-12-14T14:05:51Z",
+   "axis": "T4",
+   "lang": "en",
+   "query": "Alcaraz Nike outfit",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Des visuels de chaussures d'Alcaraz pour l'Open d'Australie 2027 pourraient anticiper une demande client et influencer le calendrier de commande Nike de Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "0643a71fe3de",
+   "title": "Trade deal with Canada: How will India benefit from free trade agreement? Explained",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNaEFPekVWdFpQbVZnNHAzU09QLXZrUmtuRjJRQkctaVNRazA4UHN2VWpZbXYzR2NMUmxIcm1zcWF3b2hNZWk3TVFWUV9KNmlrS3NlcDFFN1pRMnhiSXREZTNLenhEdkhkdXdaaXZUM3l1REIyWm5TeXVQU3ExRzc0bTgxMlk0MVZ6N3RuM1pYRk1SdkxsRWw2a3lncXRqNmFmRE9SX0pXaUN6d3VwamdKdV9qdlQ3SFJBMHRwbUhTcGFOVjdDTUpyRWxxQjJoVzVjdnZpeEgwQ3ctWUdvdDhqRGwyS3BkZHZMNUxpQ0dScnVEX0t6V3hBR1BKRQ?oc=5",
+   "source": "The Times of India",
+   "domain": "timesofindia.indiatimes.com",
+   "date": "2026-12-13T13:23:00Z",
+   "first_seen": "2026-12-14T14:05:51Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Accord commercial Inde-Canada : contexte de politique commerciale hors Etats-Unis/UE, sans lien direct avec l'approvisionnement Nike de Tie Break.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -736,6 +848,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "07c29bba7636",
+   "title": "WTA Finals: Le Masters féminin pourrait revenir en Europe",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeVN5amJqbThjZFpnUHozR2VrR3hERkR1YjZ4V3NuWVNrY3J1SGtCWEZEc1ZibFBPaVlITEVfMWdsbWZUSTdyVWlhVWFIamliTDlyelpLZmFCZkZta2dTdXRGRXFuY19lSEhWYlhGcG5RSTRaMmVVbC1QYjN4dzJrcnZqZlVMeFJvWEJmOFFkRUprRlNad1RTSldTcnhhSldEcVHSAaIBQVVfeXFMUENEajdEQm9fSXNkRG80QWRLTndnTTRtNkxTTFBxQjdtTnZVeVZXSlNDRmxNLVctbWYxWUYtNjFkVWdDblg0UTRSUXluSXEtZE04bHdXZHMzMjRrSVdQTkVNX2w0UFJobEJkS1JfZ3loQ25SX2hIMjlfdDBWNm90VUVMSmZ1VUotQkJ2N0VLYVB2WWtueDB1czZLQ252OTJscUtB?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-10T09:43:00Z",
+   "first_seen": "2026-12-14T14:05:51Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Retour possible des WTA Finals en Europe : mouvement de calendrier et de gouvernance du circuit féminin, à effet indirect sur la clientèle niçoise.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "08eb0737e1a8",
@@ -1490,6 +1624,28 @@
    }
   },
   {
+   "id": "f268430afefe",
+   "title": "Wimbledon: Jannik Sinner a obtenu des réponses positives après ses examens",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU21NOVdULUFwVUZBTnNzTEZTMFFDNThYYnFFMmdsN3FnVno5SmdzZ1pYd0J5VHkxX2RzYlhJWGtzb2ZYSG9lc0kyZE9FZDZ6YWw5RnllV2JMZ3E3QmM3N05VR1Q1aVdTaFE0c25mQW5STU1GWHV1WG53MVJrekJfYUotRGdBbnJDbEMyd1FMWXB3MFZmYmgzaWgxRUNnSlBuc05Yb1JVTk1aekZya1NxZUJhTy1SRUh40gG4AUFVX3lxTE04eTdhb05jcHpRNmNGMVlfNkotWnYzSzltOUdmR3JOX3ZKejRjV2hOY1FGWldIVkNsRkpVTXJqbWg0VmVYdFdfWExfV0RuX0dHZHN6RnduSVAwYmRNbFl1Sl93VHJxZWhyTExZekdldUNmbFY1ZEZhVlU0VVVtc3lOUXBNUDNicUplLTEzcWw5R05fODAwVjNMU05BRy04ZklicTlPenFySnVnNU9UNkowRzdHX21KaFI?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-06T20:36:00Z",
+   "first_seen": "2026-12-14T14:05:51Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Bons résultats d'examens médicaux pour Sinner : une reprise sereine soutiendrait l'image de l'athlète Nike et la demande en textile et chaussures à Nice.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "ba280a8dce76",
    "title": "Arabie saoudite : une tour emblématique de Riyad frappée après des menaces houthies",
    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMVc1bE9pLUtTemo2ajVRcFlPSXgyR2o0TGhfbXFQQ1FycnoyUTNqTlVPd3VoTE9WbmdINHpZQWZ2bVNOdkh4MEY0MC13UHoydExnSENPUjNSdzRYdUJqQ3lkWmZINGVSd0h0OEJkMzZWa1RScFV1QXRHQ1dzRjhZbFdMOC1CbW4wcGd3RnlkLTdsR3Y4NlZNVkcxejl6NmJoalRYcnhxZ3lYU2t6dGdHbVFDOUpJZmN3Z0V4Sm9tU0FDcmtDUXpVYWNxMzBSbGFtam9VRjNtMG9GRjU0ZjdfRlR2SXpmVE9EX0FaM2lNTWNBQzNtNEt1eHNJWQ?oc=5",
@@ -2131,6 +2287,28 @@
    "axis": "E3",
    "lang": "fr",
    "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "67598ef2547e",
+   "title": "Saint-Pierre-la-Cour. Le tournoi de tennis de table a rencontré un franc succès",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZ0hfdld3R2hkN3czenBkU0toRE1hSF8yb1JUYTdUSllxSWNKRC05TVFfWmZSUzVLeWsybnM3bmp6dzQ3ZEROUmkwdG9xNGR0RXA4LU1qenlMOE0yYkw5NW5DOEZBSDUyNGdVZ0d5R3NGUVVndVQyajJGZ21CM0Fub0RsN2Y3NjJ3VzlnNFFaTmxxSTBHckFibU9ScUhUQW50TDZIZ1E4d092VHQ1T2RRNkRvejkzUk92MnJHOTRDN1M2TG1jVzdidF8wLWFCYjk0Vk9yOGFPUmdpR0pPZzh0d0U4VG9hTkFLc2drU2lkQTBhTEVYVWtIeVBFdUVfUlE3U1lPQmlWN3R6aVRPdVYxUEZKWGw3dw?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-03T08:00:00Z",
+   "first_seen": "2026-12-14T14:05:51Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
    "origin": "Google Actualités",
    "reliability": "B",
    "score": 2,
@@ -30011,5 +30189,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-13T23:53:08Z"
+ "ai_updated": "2026-12-14T14:11:48Z"
 }
