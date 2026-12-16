@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:26:48Z",
+ "updated": "2026-12-16T05:57:06Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,79 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 32,
+  "added_last_run": 15,
   "feed_errors_last_run": 4,
-  "rejected_last_run": 340
+  "rejected_last_run": 403
  },
  "items": [
+  {
+   "id": "eab72d32265f",
+   "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmZvWjZjaTVZMXRkcVdzZW9pUHdEQTZIZ0hrbWhKTURxZGtyR2Vqc3BYVEtvQ3REd1JIZk5JWldxeXZ0djlYVVlqRmlmcmktSDFOMHd3MWxvNThNekFxWDJZVDlQSzMzejN4NGtLaV9KZFhOMlRpMU1uclN4OVBncDAwckltdzg4NDNIZ3JyNDh1OTN1bzJLTVpHOUd3aVpUNk91UTl2aFRwWW5vOWhhX1l5UUZhRlHSAbwBQVVfeXFMTWRwNTNJdmQzSV82TnUxc3dsdWFMTFpjYmNkNW5GMXc3dnVxV2s3cU9qNmtRZU1FamF2Y0V6dU9qelIzT0dHVDZPVHBUc3hvWU5vQ3lwMFBfZlNKZ3NqOWZBdnNzMDAxVTMxVW1wUHl6VGlXZHN1ckV5U0hBLTRhRmNVb292NXhVZWVGRTBnQ3E3T1UxdWJnM0tQYmw5WFV6WUlYNVpNWThCb01Yal9mMGFYUjNPenU4T01NODM?oc=5",
+   "source": "Al Jazeera",
+   "domain": "aljazeera.com",
+   "date": "2026-12-16T05:17:18Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Accord commercial UE-Inde en préparation pouvant modifier droits de douane et flux textiles, contexte lointain pour les approvisionnements Nike de Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "eeedc4b13a7a",
+   "title": "Six Kings Slam : Alcaraz attend le vainqueur de Zverev-Fritz, Djokovic celui de Medvedev-De Minaur, le programme dévoilé",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaHIzYUNMdy1FcnFJdWRBU1lhX1dTYURGRVNIRXRjS29YWlRDdDlqLWVIckFTSU1rY2ZwODcycmR4emV4cW1PUHlqR1NuWlVUNlZLTmxvMWlsdXBfWl9wVzFKZDRaZV9ETFFUOGRUZkxYdFFyTEZIcklRSy1HQVRqc2ZqWklzZnhYcVJqRw?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-16T00:49:01Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Exhibition de fin d'année avec Alcaraz et Djokovic, sans effet direct sur les ventes ou l'approvisionnement de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "0ade134e22c9",
+   "title": "ATP - Barcelone: Carlos Alcaraz va retourner sur les lieux de sa blessure",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXF3c2ZpM0toNWJYS1FDV3dRajRDYld6RG9zUlAtM0xsWG9hdmpwOHlOOXlJS0Z6NDVRX2lSR0x3OHZGTUZmaHU4UWh6a0JLeDFrRHVuMDlqcGtDbXFEVGpnOGcwNzY4TFliQjJVeXNLbTJHbllTSUpKV3VVaEd4OFlFZFktUElya0tJbVJob3BJT1BuS08teWh4aGtuY2VFUHVYRnlPMm0zazFUcjVueEpSVFPSAbQBQVVfeXFMTVZMNFc1bkNlbUotb2g3TGcxV0s5cDJ6eDNMVXU1bEFIVTMzQl9KaExMVF9hb1hqaHZuY3RDaWZNZS05OVhrem9lYlN4aHpTeF8zcHp2QUd6ZWhTd1VJRTBnZXdoQU5ReVBqX25MbW1HMUR6RUNpZVZTenItNWVKdHB2VktLUnNIYTVVaUQ5aVpsZnliMEhhN2RTdXItbndtYTRDYnpvWVZIQmM3cnZqeFBLSWJB?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-15T14:46:00Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Retour d'Alcaraz, athlète Nike, sur le lieu de sa blessure : récit de reprise exploitable en vitrine pour la marque.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "930f15901eff",
    "title": "India-US agree to trade deal, targeting $500 bln trade by 2030",
@@ -102,6 +170,28 @@
    }
   },
   {
+   "id": "2fd48bda377e",
+   "title": "Jewellery, textiles, aircraft & chips: What India will export and import under US trade deal",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPUXAwMnFmRFRFazN1Z3dLZTh4Y3Q4Q29YTjFmaEd6d3lQY3JVa2puRm9pOW1DMWJjWnllSi1YOTQ4LUJCVWk0cGhGMGpTM0pPTzNUeFdjeXJZbE5LN2hsSWhlUVZRRWlNcWFyY3NMNEF6UkpEb1ljeGhfLXlWM3JNVkhaVzJkTkpfYnhRUzAxNjkzZ0wyc0FzejcwVktLSHFyVHZSc0lTTGxNN3VIU2lNaU9yVVVDb2V5TUNrUHRZZzYxNXd2M3Uzb2hXVWNMMkI4cFpDYzQ0Q3VJNWFDdFl3VFk2TzVvMER1UGlqbjVwdHZDRUhxbEctVXczY1BWd2pBQ2RkaEdmX0haSVkxQnV6MngwengyM03SAZwCQVVfeXFMTTlkXzl5VzJxSjI1Z3N2aWk4bVh6TGtoNGM5UExQSkdFMEktbGNNUGpmYjVsMTlPZHZTMFlPRkRoZXBxMDJYMVRwOGpMaklzSGt2a2ZaWlhXOGIxRTVNSnd6V1g2d1JpMlUxbUp3TTJkZUJFWGlnbXA3OVk4WUxaRHU3LWZHM09YTjI4NWZQQ3hiYnJfakkxSGdLUHp0TGFDZHJvT3VWUDA4cWVaOGlHMU5RU0FmZl81SWZvaEVrSk9seDE2eEN5YVJtSFVrZFI0VE03eWpqVTNyRTNIYWlPSnJYX0t5VTRmRmdEMjd0WWNUZHZBTmhOeUFIZTNBZTVVYTc4dnVtWUxWT0E2TzRJRVBQbHo1NFBTczhvdnM?oc=5",
+   "source": "The Times of India",
+   "domain": "timesofindia.indiatimes.com",
+   "date": "2026-12-15T02:22:00Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Accord commercial États-Unis-Inde listant textiles et biens exportés ; contexte lointain sur les droits de douane textiles.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "09107ceaa57b",
    "title": "Où regarder le tennis en 2027 ? Le guide complet des chaînes TV et plateformes de streaming",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM2xYRGQzb2xvbDY4Y1YwaF84RUU5UExuSTlKLUtxaVZOS3RCRXJNTmFoRVVVdzcwS1NzeEFzUm9Sd0pudTNoYURiWGpVWVV6Z2NXdTlELXI1X0FsUEZGVGV1bVB2S1VLOXdUendFM0EwMlBoYWRXMzlIVkdTdk8yZzNhTXAxNDdzd3huRDZ3cmRIc1JmeTJ3U0YtYzJRdm5SMmtpb0dia2JpNU5ucXBEemt3NDdJTVFENnNiaEltQk1aMjhYa3Q5SU5hMA?oc=5",
@@ -145,6 +235,28 @@
    "ai": {
     "r": 1,
     "impact": "Accord intérimaire Inde-États-Unis à 17 % de droits de douane : contexte tarifaire, sans conséquence directe établie pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "9ccd2efea92e",
+   "title": "Tennis de table. Le Thorigné-Fouillard TT vient à bout d’Angers et est toujours invaincu à domicile en Pro A",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPNGhZMVhfeEVXWVVINHFEM0xlRWhhaXcyYjZsOU5vN2J5cHBzUWJ1SEFIRnZBRFNsdjNla0x2aW1PNG5tQ3lXdnJyazRleGc4QmVRR3J0R05WLUdFQUd0VWpzMUZoTGE1d3RtSGg4VkE2dnpjd0t3VUdZM0ZCMmVMamxYOTFITXYxdjdTUXlvM19FT0t5ZGMyZHJNRDVsaWVaV2pkLUNZZXktZ1NsdkhCYUJCYU0wWExPVGZtb0l4bUhVU185Z3BwQmVlYUcwM0FMa0VkZk10c1B6ZUl0THc2dm5pTFBhdzkzRDdHNUVjVXFUUmgxN3hlbHBhSkdUcmI1WEtXZDZMRVhmeks4MWRKQURnbGNmRzRzUW1jS1czUEFZZ0U3YmppLWotUUlWVW13cEZYampNSXVhTk0?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-14T22:49:40Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -234,6 +346,28 @@
     "r": 1,
     "impact": "Controverse sur l'organisation des Next Gen ATP Finals : peut peser sur la gouvernance et la visibilité du circuit juniors, sans effet direct sur Tie Break.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "fd366fcb8dd8",
+   "title": "Next Gen ATP Finals: Angelo Binaghi assume une erreur : «Je suis le responsable»",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWnliMmFoNGNfQ3c1ck9OT0kzemREdWRQYjJmOXF1NkJQckZXbFI5c2thQUdNU2dmVy1nNm9TUWVuLXJSenRBU2F6bmNwdE5PSExjeE5UZlE4YVUxQTQybkVsYXlRT3JEUi1vN0RKdklzQUZ3NTFLNXZOZkphbWxiQy1qQXFJMVVXNzdDSDlSTGV0WVNOZmZfTUs2OXZkaHhVMGZocGNDS080RmRNQ0ljblJCTWZrLVpXb3hB0gG7AUFVX3lxTE1KOEN3SjhmMzAwMzhTd25QSkQ1QkpOZEJMSUJnY25WNEtpbm9ibzNSWHFNWnNTLTFQNUhvb1YwWFhZSC15VnFSRTBIeHpqWmwyQzFRRy1HZi1KS293NTRXd1RxeTN2djBSa3diWThUT0xGWDdNYThHM0pJRjA2WDhuUGVneldEd192MjVmeW1rX3QxN09rSUdKSmFORnJxbUpPa3pUNXItMGJkVkhWR3FhS1lpYWx6SXJnMUE?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-14T10:47:00Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Aveu d'erreur d'un responsable fédéral sur les Next Gen ATP Finals : gouvernance du tennis, lien indirect avec Tie Break.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -2189,6 +2323,28 @@
    "axis_original": "E3"
   },
   {
+   "id": "5fe2348d5af4",
+   "title": "Sainte-Jamme-sur-Sarthe. Le succès du ping en familledu dimanche",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTFdBQ08yU1ZwSEFzTUVtRnJ2enRiOFRLeEp5T3NSRG92dWZZYXQ4b2pPNGxJUFFLSTQ3WHJtUUt3c1lzakRxUjV0ZFd6S1k2WVp6NVJScHVRYlhzRkQ0QTlnc3VRYl82R3VzQWExalZ4cWU0Uno5dW00MGpOa3cydU1zNDZsdUU0RzE2aEtXbGdfVnJTOXBER2hBelhmNXV0aUxQZHBDaWloTlJDMXZfY2RubWEzdDEtM2JsT2lBVG5jX1hHbEV4TGcyTHNIQ3VIakVOUXRENk8tMklXS2R0M1dsM1llOGVYcEZoWkQwN0VTUFAyOE13WTF2cjhKZkFHV3FnSDhB?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-05T05:17:55Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "a368eacd7b4b",
    "title": "Saint-Pavace. Tennis : un bilan annuel solide",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYWgteUlzM0c0SGlhUWNGckYzRUtSd2VqazktUjc4SkdPVkdvYkpkX1Y5ZTFRYUJ2XzNSbjJ6b25UdlVPNlJuUFRQc3AzV0tBNUs5LXZjWmFxYk1LSmFHZmVXMl9QVVdneGRQdVBpQ1FOM1JCUU1XYm5oT2tTSGVVS1FiR1NkTVZKVTJoVDV3VFdJTmFJUGM4WHR3VndQc1V1cUVHWVY3QVdTei03SG5WOVc3dG9Kc1Y3S2dIRnFTQXcwOGc2MW80MEdUdEd3M1FuZUtRR2o0c3phWlE?oc=5",
@@ -2959,6 +3115,28 @@
    }
   },
   {
+   "id": "afb9c98ffcfc",
+   "title": "ATP > Greg Rusedski sur Jannik Sinner : \"Je n’ai jamais vu un joueur aussi fort que lui dans ce domaine\"",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN0c4MWdoNWZmRWZ5SUhjUDl0T3pacDFqRFJ0d3pibDlBaXU0a2FNQWlZcmtZUzlpUXhURGhOZDdfTGNyYVVEVGU0M1BsNVVlNHVUdzF1bkNBT0JtUHA2SmRjTk1fck5DUzZQQXc1dEw0UWU1MnNsMHRxQllEZkREam1UNElhSm9Ud3ZSTkEtUDRyQ3dUNVFDa2NfY3NlNmNQWHQ2U2dmLTFjQ2lKN3ltdHFrdHZTRWtsUlhhU0ZLOHY1eFU?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-01T08:00:00Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Éloge de Sinner, athlète Nike, par un ancien joueur : argument d'image positif pour les gammes Nike en magasin.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "1112d5dab138",
    "title": "Shein May Have Sold Chinese Cotton as American, FTC Says",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMzZiWHBRMlp6dFhRY1pLa0JkRGEzcVlVc005dG0yY3V1eDhONGtSUzkwUng3RjhEV1RIcFFnRVpXSHhMT2tNX0R6Rm1WWUxHV2FEa2xSdzhiOG5FbmhVdk1XWTh5ODdmQnpDUHpfRG9JUW8ydlFQTEh0TEtiZHBfX0dVQUVXeE9ldHFVaXctS1lLU3o2b2h3OUdYWmxBeWd4bkZnY01XOWl0N3VQR2c?oc=5",
@@ -3374,6 +3552,28 @@
    "axis_original": "T5"
   },
   {
+   "id": "d4340e164121",
+   "title": "Une semaine en bleu : Domenc brille, les finales de Pro A sont connues",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdmZlaFB3VjlzQjRPbG9ONUJsYXFac19wbXFlZy15eUdLMzVHX3M0ejNaZVNkX3hpZl9XN1J5NElBRzgxcEdBdWlMS0ZvS0UxcHFWcHdoUVhVaDF2elFiLU9oSVdkM3NKOXIxeGlhSW1pbUdxZlFGaVRSMFNMVUpwaVpxYkVTbFlmeWJvSUxuaVlfYzBOT3hPTV8yYW9NZXB1ZjI2UUhJVEZRME9UaDFPMzJiZUU1TEU?oc=5",
+   "source": "Fédération Française de Tennis",
+   "domain": "fft.fr",
+   "date": "2026-11-30T08:37:28Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "A",
+   "score": 3,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Titre ambigu (Pro A possiblement tennis de table) ; sans lien direct avec les ventes Nike ou l'approvisionnement de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "45b77710f43e",
    "title": "Alcaraz finds Davis Cup in the same place almost every year ‘a little bit weird’",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQng0T3NsUE9OLUkyelRFMzROQ3VkSTF1QTA4WDF6WlJIZ0lUcXZUblh1YUhjcWxSTDFMeU1DN1lTell3TFFuN3N0UkZweHI3aEp6Q01MajNwLXJBZ0trYy05MTdiTnp5cjRwWFdZSzUwTE5GUm91bmZMSzVNQWsyWGFJN25nT3RYdDdkejBSbXUxVlIxd3VueF8tQy1GajkxRXVlR0J0cENGRUc0LUxJWFh3ME15UGRXdkI0dndmNnBMelJMazJlSExMdnlGdWlIR19lYU9KUkt6VUtpczc4?oc=5",
@@ -3391,6 +3591,29 @@
    "ai": {
     "r": 1,
     "impact": "Calendrier de la Coupe Davis et Alcaraz : contexte de visibilité du joueur Nike, sans effet direct identifié pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "d91c6432471b",
+   "title": "Carlos Alcaraz : vacances, exhibitions et préparation, son programme avant l’Open d’Australie 2027",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTDk5UEg5aU9CSzhmLW1OSjlNZE5VSjBZMWUwblVWN0owS2NtakJTZ3RaWFpqOV9BdXNnZUxhaTFlcHNkeDl5dG9jR1dDYUJCeVA2RDdOSTR1MUFrUmExVEJXSEVTeUdnWlZfYzJ5NkJlUXBSVzYwNjNELWdIMzV2c2NZcjNheENNRUszODgzUDVNcDlVTHU2MEZEaFFKQzJXbU1ZUktVQVR0ME9SZzU1SFBjNjBTNWJ6S05fMk9RcXJhS3FTMnc2amJ6OTh4cXc?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-11-30T08:00:00Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Programme de vacances, exhibitions et préparation d'Alcaraz avant l'Open d'Australie 2027 : calendrier de visibilité de la marque.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    },
@@ -4438,6 +4661,28 @@
    }
   },
   {
+   "id": "d96855b3de05",
+   "title": "Coupe du monde mixte 2026 : Comment fonctionne l'épreuve par équipes mixtes qui fera ses débuts olympiques à LA28 ? · Tennis de table",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZnB6UlJtNVY2eGlDOXBHRmswV1VkUFdRQ3hiWlJtcUNKNnNxLWtxRnZvODVQYWZEZE04SzRSR2J3bkxQdVU2MGl5cnJPbUdJNnoxRGw2UEpwbXUtUGVNaWtjTGpINnJKUFYyZllYYl9BZXFwVGUyd3YwS2NqdjdsdmdtaEc2SENJSXNsdXFnUHFFaXF1dDJXYU95SUNoeVFvZklMaTZNT3o4Z2hUc0J2TV9uS3hhU2luZnZn?oc=5",
+   "source": "Olympics",
+   "domain": "olympics.com",
+   "date": "2026-11-27T08:00:00Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "A",
+   "score": 3,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "3006b9f3a443",
    "title": "Red Sea Brief - 26 November 2026",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNnNiS3ZSM2ZQaFZkWGJDd0ozcExlMWZkYnh2N1MtaG1LYkhFR2p3ZTJ3NDBzQ0tvWURocC0zZENwMU5JZ3lOd1dBRzdCd2pQUDBqcmhPei04Ync1SXd2Q1lXWHdSWWRmVmxCRWRJMmVDWC1XTVZ2MWxEaHd0NkVhZ1FWczZST3I0bDRqc05HVQ?oc=5",
@@ -4692,6 +4937,30 @@
     "r": 2,
     "impact": "Nouveaux droits de douane américains : risque de hausse des coûts ou de tensions sur les produits Nike importés, à suivre pour les prix.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "ec9f908ba429",
+   "title": "Tennis : Jannik Sinner forfait pour l’Open d’Australie après son opération du genou",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdzBmVUFvanhGSHZWRGZOTFo2dUJyTk1YVFEzVDh5X2g1M1lrZXhTdHFGMDdDNURjZUdZNjlTejFoZmdPbFRJNWRIZDlsQ1hWaVdJWUdxMjFSLS1VbktKUF9lMUl6UmdxVS04RlFOSnZzZ2p1Q1NuQ002WGptTHFUUU1vbF9xcndjd0pidUdqOGZSemFCZWZvWVJQSWxlOVdUaVRUVEhrYl9WQ2tjUDVQbGRON0ltNllBWFFPclZyWnh5ZC1Ya1g0TUZQZw?oc=5",
+   "source": "Sud Ouest",
+   "domain": "sudouest.fr",
+   "date": "2026-11-26T08:00:00Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "forfait"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Forfait de Sinner, athlète Nike, pour l'Open d'Australie 2027 après opération du genou : visibilité de début de saison réduite.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -9063,6 +9332,74 @@
    "ai": {
     "r": 2,
     "impact": "Une nouvelle décision de Jannik Sinner, joueur Nike, est jugée inquiétante, sans précision dans le titre : à vérifier avant tout discours commercial.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "352f2b4bf739",
+   "title": "Newcastle chairman Yasir Al-Rumayyan to attend first match of the season - The Athletic",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVFdsZXczdFp0NlJpcXRNRHFrcmloZHU1NFFsUFozSnRKUTJTMDNsZy1CN21oWXltMURwb3RoejJ4Y3VyUlVrNk1ocjZfZUhwbVRXWDk0S0NjNGhKUUR5b3BlS2dCcTdlU1ZmYklYTlFuY0VOdnN5dnU3d3dGcHZJS0RZTkdsQUozUU12RWRORzhJUQ?oc=5",
+   "source": "The New York Times",
+   "domain": "nytimes.com",
+   "date": "2026-11-19T08:00:00Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Présence d'un dirigeant saoudien au premier match de Newcastle (football) : illustre l'emprise du capital saoudien, sans lien tennis direct.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "bec6a6d045da",
+   "title": "ATP - Finals > La magnifique déclaration de Carlos Alcaraz : \"Ma blessure m’a fait prendre conscience de ce qui est vraiment important. Et ce n’est pas la victoire, ce n'est pas de gagner ou de perdre des finales de tournois. C'est simplement de pouvoir jouer a",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOeDJrSUxlUUFDclk1NU9xeEV1SC1HSnk3Z2FaQkt0X2Rici1sNXF2bXdTYWVPVkZPMldZMmhOVVNGYmdEcmtvTUpTZ2xKRktMV3Z6MV9sbzJFZFBjZG5ZYjBGOXVqT25WNmE4LThTal80U3BZdFV5MGpZTDJxeUQ3aWtOU2laYUpnZFdzNl95NmNMc2xHWUdMeTgxNkxjSHlkM2otd3dRU2FFaFNuSFRVeUpUTjQ5NnhRZUNjY1R4akVvdV96VXNKeHdaejN0dHVCYjJWdElZb25yN3QyMkhuaS1pMkJJOG5UaTBYR0RKRmtKbkh0bkNabnhXMkRDUmpNZWpMcUtUVTQ1SDNQWnJ5X05vR0RJWkVFbGF1UkJqZFV0enFNZENOb1Y3SDV0Mm1JR01STV80LUVsbnJIWWc?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-11-19T08:00:00Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Déclaration d'Alcaraz sur la blessure et les priorités : matière pour un discours de marque en magasin, sans effet commercial direct.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "3b55a837db81",
+   "title": "ATP Finals: Carlos Alcaraz rassuré après son IRM, il devrait se tester ce vendredi",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3hTeEVaWTZadzBYY2o2OUJFaFJnVU90Nlh0QlhjS21ncnJFVkpXbDV1NUwyQkp2SXVpVlNFWHF3NHhFZzdMNmF0dlFwWTZXOVlsX0xGUExUZzdyRmhzNjFwV1daN2daVFVULURGb3oyUDlRUXo3MW5qY0t6WURfTFJvVzBYUnkxc3VtVS1LS3VmWVhiV3hEOXBUczdnTHctZzBDSDk3OERERlNVN05tTGhjNGZHSFpMOHNWVlM3UDd0UdIBwgFBVV95cUxQQU9PNG5lQkFsLUJfcV9DMUR0Rk9jLU5BY1N1NmNNOHd5amNlMTIxaFp0Qkd4WGpwa3o5ajVqTlNPMzJEWXBtUGYwTmlSQmtsQndmQkpoaHlGU1hvTUhQZ3NBNFpQdXkzdWJHaTQtaWtJSEJwalB6OWtNbzM2dUFSZDZURU5hSGhkN0hQaU5kUks2blpjLTQwTDV4VVhZVjZrOE1xV1FYVGRLNVNqejBuaWk0Q3RSdWt4ZHJHd2wzSUhNQQ?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-11-19T08:00:00Z",
+   "first_seen": "2026-12-16T05:57:06Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "IRM rassurante pour Alcaraz avec test prévu : condition physique à confirmer, point de vigilance pour la visibilité Nike.",
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
@@ -30911,5 +31248,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-15T11:33:11Z"
+ "ai_updated": "2026-12-16T06:03:46Z"
 }
