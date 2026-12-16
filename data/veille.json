@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:57:06Z",
+ "updated": "2026-12-16T17:14:29Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,123 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 15,
+  "added_last_run": 12,
   "feed_errors_last_run": 4,
-  "rejected_last_run": 403
+  "rejected_last_run": 359
  },
  "items": [
+  {
+   "id": "47a3d196b674",
+   "title": "Alexander Zverev Sr. élu entraîneur de l'année 2026 aux ATP Awards",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONjVKMzM3dllJenR3QnFacXJ1YVl0cktfZmQ5MzhyODZEZm05Um16WUF0WTZ2b3IzdDFScUJ2T0ZDT1dnZnNaZ201elZwYlB1ZE9HVHM1dWRUQXZhVWc1enpneEhObEhja1pMaFh3Q3ZDRnpsdjBvZjNkQ2ZvRFZSYWlpUU5BcGxEeTF5NGlQeEowQQ?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-16T15:59:07Z",
+   "first_seen": "2026-12-16T17:14:29Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "70e003e533c6",
+   "title": "Vu d’Inde. Ottawa, Miami, Bruxelles : la folle tournée du VRP de luxe Narendra Modi",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcE5TRGk3YU9ocU84NVRJS0dhNGN1a0N6ZnppSVYyOW9lRjZReWl5aWlSWjB1UTQzMTNwb3M0dFdQLTVTLWExbmlxT3JOMXdNZVdmeF9yY0tNRFg0bEswOXFTU1JBMXJfYzlDLXRsOW5jUTI0b05ReUpiRnRRQS00SXE2NlEzVjAyTDJzaVFsUERkbks5c3l6czY3d2taMFdQdHBQOWRwMk51RmxBSkVyWDZtU2kwM3FPbkt6SFJSakhXZi1UTHYzWTJiQQ?oc=5",
+   "source": "Courrier international",
+   "domain": "courrierinternational.com",
+   "date": "2026-12-16T15:13:13Z",
+   "first_seen": "2026-12-16T17:14:29Z",
+   "axis": "E1",
+   "lang": "fr",
+   "query": "guerre commerciale États-Unis Union européenne textile",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Tournée diplomatique et commerciale indienne sans lien identifié avec Nike ni avec l'approvisionnement de Tie Break à court terme.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "c719285e88ec",
+   "title": "Saudi Arabia's PIF to merge EA with Savvy to create video gaming major",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT0Qyem5yMHlPblhzc3VNNUFFbldTSjVFRHlHMlFMNWJvT3Azd051MnFOb0lsRko4TEJBOXBtaDF3T0lhRzhUdUlnU1Bnbld6a2NDS2Y1X2NVOWlEQ19Nc3VGell0b2Nxa2MyYllnemtjMEtvWjlzMUpuWmh0dVh6bmVHdU9Tem0zaUN4NERSczFFV0JkSFVfOVBSNTBjeGV6MlNJOVdQeFo0bnV4X1k3MkM0LW11eWVmWGJYWGpBNA?oc=5",
+   "source": "The National",
+   "domain": "thenationalnews.com",
+   "date": "2026-12-16T14:55:51Z",
+   "first_seen": "2026-12-16T17:14:29Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Fusion annoncée entre EA et Savvy, fonds saoudien : signe de l'influence du PIF dans le sport-spectacle, effet direct sur Tie Break limité.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "243fb082043f",
+   "title": "Le défi ultime selon Wawrinka ? Affronter Nadal à Roland-Garros",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQalRJZ0JQMkZvM2ZqTThDdVM5OVoxTUMtWC05UUdTdW1HekF0VlNKTlJ3NVp6M0NlUHlUQ19PWmVoMkd4ZWVMZVE3eVFYamVtNl9IZUFnaS1lMWY4a3g2WFlrT21SVVdfamZuelktbHpMdVhDTUlYR0FBeWV6Ymg1OTYtUmFPRjM2ME12Mi13cw?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-16T08:55:04Z",
+   "first_seen": "2026-12-16T17:14:29Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "42af5eb5672d",
+   "title": "Marché de Noël, spectacles et feu d’artifice : voici le programme des activités à faire pendant les vacances sur l’Île de Bréhat",
+   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNOTR6SmlXQXF4Rkk4VXFFbVhJc3U0LXRoZHF5WmF2dEF5VE5xd21zSTlTbU55ejNKMXZ3QmRMcFY5dzI1b2hUMHhJVlBDcjBOM29rUmdidl9DZUJPaTBNOWhmNkdybGZ0Ml8weWkwOXdZT1l4R09aQzBLZklDYnllYm1nUW1sU2ZmeGNpYVZxSFNrZzNoU2hZUFF1c1Zuc2Y5NWhrUWV5U041S0Y0dEZwU3F1NGNWanBqSm52TlBXNi1Kd3JIRjBmLWhLTF9LSk0yeVpXS21qTlRJSDZmS19oZ2pyOUFfYk1lallTeXlZd0pCRTBhcXdJWGtjYzV2QW9rM2xSUTZqSElVWF9JN2Q0by1IQmJPekJ4bTc2aWpZUVR0eE1iY1hhSEViendwVnhtZFVRYktabDNhZmk2NkE?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-16T07:30:20Z",
+   "first_seen": "2026-12-16T17:14:29Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "eab72d32265f",
    "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
@@ -56,6 +168,31 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "4b670e2a6094",
+   "title": "EU tightens trade perks for poor countries from January, with faster withdrawal for grave rights abuses",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTmtFSl93Zi1fWVg4TnVxdUNYdlBOWUVES3ZoNlgyV21xeHNoeTBXWndtd3BBeHJmR1V2c0RFa3oxSm9fbmUxT1BLVktESnJ1SlUtc0E2NnBCWlVYaHRnQTVJQTE2RlhEbHI3RTZ2RXFaN1RIZzRxWEU2X3pYRVo5QW1GSHpBeUVYRFHSAYoBQVVfeXFMT2JkS2lhbHQxQjd4Q2l0eHNyb0FGN1A1RzNNVHNKUC1HV3J3eFl0NmFLRmQ2bHBQdVgwTUtjdHFyNUpqUGVwMUJ0dUtiT04wMUdDMlFVYlF3Z0FoY2tiTmdFcG4za3RLWlNYQ2JIUWZSMVEtTnA4MWFPbml5VUJCRW5uNDktVzRYSklB?oc=5",
+   "source": "DW.com",
+   "domain": "dw.com",
+   "date": "2026-12-15T16:00:51Z",
+   "first_seen": "2026-12-16T17:14:29Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "withdraw"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Conditionnement du SPG européen au respect des droits du travail pourrait renchérir ou ralentir les textiles importés d'Asie dès janvier.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
   },
   {
    "id": "0ade134e22c9",
@@ -284,6 +421,28 @@
    }
   },
   {
+   "id": "caec2b1e54f2",
+   "title": "India, US agree to trade deal, targeting $500 billion in trade by 2030",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "date": "2026-12-14T16:06:00Z",
+   "first_seen": "2026-12-16T17:14:29Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Accord commercial États-Unis–Inde sans lien direct identifié avec la chaîne d'approvisionnement Nike de Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "4dfcf5fb2394",
    "title": "Saudi Arabia’s Sports Strategy Is Evolving. How Does Man United Fit?",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVWh6d1JJbE44bUlaREJ6NEsxZGJKbG05cHp6OG5WSjV3ZjUySTJ3ZFZxdHFQY2hCOHcwNkZXazVGS3U5X09ob1lRdVVkWEVFTWFCYm9mbEdseW1nVS1BSlctSjU3dExUT3FrVzRSVkdoZ1ZVZzFPdkhaQUN2ajZUbEpTZUFJeDBIX2U3QlJselc4UWJHam9LaE1XSXUyVW1Vd0NpaUdEVE9OWS01UmtEZnVsQ2VPUQ?oc=5",
@@ -389,6 +548,28 @@
    "ai": {
     "r": 1,
     "impact": "Accord commercial Inde-Canada sans lien direct avec Nike ou le tennis ; aucune incidence visible pour Tie Break à court terme.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "8be71e3e03dc",
+   "title": "Football (U18 féminines, 32e de finale de la Coupe Nike). Les Montalbanaises peuvent nourrir des regrets face aux Niçoises",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPSDlHampIQ2o5N1JXeHBNaER0djVnRUFxRVBJeHlVSnpPSnVzNE5zTTFIQVlKdUVPVmgtTExkZnpWUGtGMDZxUWdaTi1XLVc2OXNaaEpOZDlHOWdpUEFHQzlTd0dLU2hDdTF0UlNESXlEWlBlaC1oOWl4S2txOE0zWl8teU1OTTlzeEtnU1Vtc0EwMmZGM25NYU1WMW5WTklNQktiM0UzblNOSzV0dGJWOV9sNG13SlllOXF2SmxUcjRpTEFZZjMya1VXNHU1cTg3VWVyeTd2WnRqYmNDNk1iQ3hhckw2Zm4xYUZBWWZZZmpvdFpIQmdzRmhXSQ?oc=5",
+   "source": "ladepeche.fr",
+   "domain": "ladepeche.fr",
+   "date": "2026-12-13T18:48:00Z",
+   "first_seen": "2026-12-16T17:14:29Z",
+   "axis": "E1",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -7428,6 +7609,28 @@
    }
   },
   {
+   "id": "ed013f4b5716",
+   "title": "Les vendeurs à découvert bousculés par le rebond de l'action Nvidia",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd2ZFczBEWk1oTjNCSXF5LW91VzItWnUzdDd5TW41SmR6N255ejV2MFUwMFNVRkUxWlNjRWpvckttUE1XMXlaRTk3S0FUUWI0QnlHVlJOZFRqOEF4cnZiV1dWLUkzV0NpcE9kaUQtTHBlQ2x3UFZ2MmtWV0JKTnV2VGlNblR0QmM2YjdmTGZ1aElweEQzTERNTHFNX29IQzZXSjVuaDJIdDAzWk5WdHB0NndzcnZrQk93TTUxbWlLLWlKNWNlalpB?oc=5",
+   "source": "Zonebourse",
+   "domain": "zonebourse.com",
+   "date": "2026-11-23T08:00:00Z",
+   "first_seen": "2026-12-16T17:14:29Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "911f4f47371c",
    "title": "ATP - Finals > Alexander Zverev, après sa défaite en finale contre Carlos Alcaraz : \"J’ai en quelque sorte joué sans ma plus grande arme car j'avais très mal à la cheville\"",
    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQRnNQdHJCR04zenFnY1JfVkxIbzJtUkY5bldTSzBMaE16R0VnZC1VN3ItUF9nQktQTWhvTUhyRXVYWi1PeGItRi0wa2pIVGRhNWNuOHVGRUxHYm5TSUdhZzRzY0NGMThPNlpTSUFTNUtNZ2toalNxOF95UjlhS2NIOGxyeGtISlNTRmZ3QTltdHVVME1UdWNwUWVRUWFXZTdkVEg4c3QwT2MxM2RaZDREVWdiTDcwaEp5M2hvU0VNNnh2bHo0T0hFc0NWalhTNDhlVUVOaUVrVWFUS2IwbTUtMXpsaDhNX3JDTVF5Z3FGZ3dIS2prY0hkRnlJZkk4QkdkRk5IbUJsWXc1WWJ5MjcxQmJJQTJCdjZxYnJFYkp3?oc=5",
@@ -8339,6 +8542,29 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "f6f4cf86080e",
+   "title": "Alcaraz a déjà choisi son sparring pour la pré-saison",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN1ZqY24tRGJQeHB5Tk9vZnFtLXpoaVhQQ2VnYjAtSjI2QnJaLUZ0bFUteVptNWozNHVEeHBUbFBrbzZ5UHo0VDZfQkFvN2JpVmVrV3BmNEVYbEh0WUh2b3ZVZ1NZRExNUWNpS2VfR0tWS1lINTl2Y3F6d1NnZWNsZGY1Ymp2R1Q0SnU3clcyUGhwdTd1QVE?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-11-21T08:00:00Z",
+   "first_seen": "2026-12-16T17:14:29Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Préparation d'Alcaraz, joueur Nike ; intérêt commercial indirect pour la visibilité des produits en magasin, sans effet chiffrable.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "211131909041",
@@ -9403,6 +9629,55 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "423bc3c8be58",
+   "title": "Tariff Refunds Appear to Fund Price Cuts at Target, Walmart, But No Direct Payouts to Customers",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQllxOWJabmROZkFhVXZadDA4UVg2LVoxMWxjNnZLWEdRTU5mUGN0SmVSVURkcENiSHJHOXBCMnhKODMwbzdZYWpkT2lhZGtwVjdaVGRqTWtiS0VzRHJmU0JDR3hCSXhzZ3hZeU14cGRwSTlNNGNQWlRsTVlQM1JvNFNqMEJQWHlWMEQybEt3OWRaUDNQR2JQZ0NsMEZ3bUt6dmpfWkpsSGJWcEl3WDMzV2M1UXA0MDNNa2xzOFNFeS1uT00zbjVrTg?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-11-19T08:00:00Z",
+   "first_seen": "2026-12-16T17:14:29Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "Nike tariffs",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Remboursements de droits de douane américains financant des baisses de prix chez les grands distributeurs : pression concurrentielle sur les prix du détail.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
+  },
+  {
+   "id": "d0591bd7eaf5",
+   "title": "Sur quelle chaîne TV et à quelle heure voir Zverev-Arthur Fils",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOFRrYWM4UWpsdmlVdTdNbnY0X0JLRThJWFhYMkJNZDhtRkVVQ3V3ZUpETEpnSlRhQ1JUWVBxWWs4NkNqMW84RVp4dHczTEtLVWhKZ0RSU0x5MXNoVU5qNzlBV2pvRDhnZmxyVTNxNTg4Z0M3R3RuVlU4RV9xdlRTNld1YXJrYW5uekNybmVnMmJoeUt5cUtpZ0x4WThVdVFwZWdCc3FQMDR2UDJyRHRXM2Q3ZkJWV0V6YjZDazByU1o3ckgyR2ZvZlc2d0JsZw?oc=5",
+   "source": "20 Minutes",
+   "domain": "20minutes.fr",
+   "date": "2026-11-19T08:00:00Z",
+   "first_seen": "2026-12-16T17:14:29Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "52a8640b7bf8",
@@ -31248,5 +31523,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-16T06:03:46Z"
+ "ai_updated": "2026-12-16T17:20:02Z"
 }
