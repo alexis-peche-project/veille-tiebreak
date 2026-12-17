@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:52:25Z",
+ "updated": "2026-12-17T13:05:31Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,145 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 5,
-  "feed_errors_last_run": 3,
+  "added_last_run": 11,
+  "feed_errors_last_run": 1,
   "rejected_last_run": 374
  },
  "items": [
+  {
+   "id": "1b5a7bd6001d",
+   "title": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTNQRlJOV2ZrQzZ1YXFuSXQzUWFCX0VLdUZqN2dwS1U5TzA3LWhRYmYxVE9OaUZsQWVPY3ZmSHVhSzJXTndic2JpZWN4WjRVaFIyRXAtNmxzbTM3YkFwbXVwSEQ5cEtFSjQyTHptM1NZLUlXZU9zTkdMa3RMeWFwSnpuUWVBXzBnWUZRbWRsOE9jSVRyNjNkZUN4dmY4OEdpS0hyaGc4aVhXcW5Uc25WMlJlUWZCekk?oc=5",
+   "source": "Lloyd's List",
+   "domain": "lloydslist.com",
+   "date": "2026-12-17T11:46:43Z",
+   "first_seen": "2026-12-17T13:05:31Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "red sea"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Une attaque en mer Rouge fait remonter les contrats de fret conteneurs, mais la surcapacité annoncée pour 2027 reste incertaine. Coûts et délais d'approvisionnement Asie-Europe restent volatils.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "65200481dfd1",
+   "title": "Nike doit prouver ce soir que le creux est proche",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb3ZicDBGWE9pTUM4bVN5cVlwMGZmRGM5LUhJVkFEQkVEZnlpMjVlSFFvR2V3NWpLNURBWi1ZOF91Q0xnb0tMellhc3BKdU1idkFtSWZzeU5OdlgtdE9qZzc1REJSVFFCY3NhdFZpb1RHbHJxT1ZnWVhVd3Zld2tvVnR5T0pROXdvTmtTYWt1cDVhU19qWGhQalFRUXFlangwamVSbmFXVUVoTDZrMVE?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-17T11:07:18Z",
+   "first_seen": "2026-12-17T13:05:31Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Nike est attendu sur un signe de redressement de sa croissance. Ses résultats pourraient influencer sa stratégie wholesale, donc les volumes et collections alloués aux revendeurs comme Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "c7051a27ff79",
+   "title": "Saudi PIF invests $49bn abroad in 2026, Al-Rumayyan says",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFFMaWFRX3BGcUhmN2dtUGowcGloeVVhelNCYzczQzhqX3V1aGo3ZHZrTDJfLWRzZnlDYVNyRHpScWpxbXE2M2puRjJtb1JiM01sSXA5Q2ViOVVVcjJVVlpaOElOSlJXWDZrUVdEZUZ5ei1DQ3NZNFU4OHdEUjhhNTN6XzVoM0JVZi1rZ0RWckxyMHlNemt4eXFuQUw?oc=5",
+   "source": "Arab News",
+   "domain": "arabnews.com",
+   "date": "2026-12-17T08:41:52Z",
+   "first_seen": "2026-12-17T13:05:31Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Le PIF, principal financeur du tennis saoudien, annonce 49 milliards de dollars d'investissements à l'étranger. Sa capacité à soutenir le sport-spectacle reste élevée.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "92e20fb72d5a",
+   "title": "ATP - Stockholm: Le tournoi a refusé une offre estimée à 13 millions d'euros",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0Rld3l1YVhzRmw4OGJLckhTRUhNejd1TUViMEM4X2xQQmRLQjMxUnVpMVZ1aG1kcEVQTzFhSmJPWlRGUmlybHpOTU1mNHk0dDlJQXZIRXZPZ2E2Ri1nZGFBOFI0V3BrbXFueHgzV2VxRkRyR3FGdy16bkxlcERmSklvUzA5SVUwNGptNEQ3Q191TDA3M204WWFmUXJlRGx0aElBNlNDYVpERUNlSXhEYTJ0djRRT20t0gG4AUFVX3lxTE1PVng1Z3ZKWnBvOGpnUWVNM1I4d0dIbzZxQzhqcWExdE1HcS0yNkNHVU04bm9hejM1Q3FDTnk0aGJfRmhuRFRzS1FOaEpRUTlLVDFpd09tOURlOHNZQTlyaUEwR0hXUHBraXh2VENwbWhhWVBFZnRxS3g5d2FjRkZ4N2tIamJUUlduaHpIdWRUSkFreVg3NG5KNXdHMlBOaUhfRnN5NHdmdks1QWhYTkVnR1E1QjZwdjQ?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-17T08:33:00Z",
+   "first_seen": "2026-12-17T13:05:31Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Le tournoi de Stockholm refuse une offre estimée à 13 M€, signe de pressions financières sur le calendrier ATP. Une évolution de ces tournois modifierait les rendez-vous commerciaux du tennis.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "ba5cddd4e48f",
+   "title": "India-EU trade deal: What the 'mother of all deals' means",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZmMxTkhOb3E5RXZzNDg0VkhsbXh4VEh5dlNNTzNLRFJXUjY3eGpjclpGMndUSVUtaXNZazJkeDNkYzk0WGZxT1daRmFoYlQ4czJJbVpaeXpvUkk?oc=5",
+   "source": "BBC",
+   "domain": "bbc.com",
+   "date": "2026-12-17T06:22:05Z",
+   "first_seen": "2026-12-17T13:05:31Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "L'accord commercial UE-Inde concerne les échanges entre deux blocs. Effet indirect et à long terme sur les coûts d'importation de textile et chaussures.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "3341ea39c39c",
+   "title": "| EU Ecodesign: Can brands secure scarce textile-recycled polyester?",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSWVDQ3M3WWZUa3VrSmFVbFhFM3JFOHlTVC1TS1VHTEE2eWRuV3dMYndBU0wzU2tRSEdDRUxFRjZqaFBJdUdIR29zbEpReFkzVWNDQlZPSGJJOHVMcDBwTnJRZFkwNUF3S3l3dlFMR0dfeFNoQl9PblhZTmVSa0dBdzliSW9KVkI0ZmgxMW1LeXR6ejhoTzZhNExuM19vNDhkNlRQUzlCNkpOWVhqa2l2d0JjQS1KNlBXSDlzNEY2Rm1SSm5od0VGbVQzRjBCcVhYbGdaTHVJcERtbEYyQmZzUUhnQUp5R0w5TTcxUkFB?oc=5",
+   "source": "Fibre2Fashion",
+   "domain": "fibre2fashion.com",
+   "date": "2026-12-16T16:59:12Z",
+   "first_seen": "2026-12-17T13:05:31Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Nike sustainability",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "L'écoconception européenne exigera davantage de matières recyclées dans le textile. Les marques peinent à sécuriser ces matières, ce qui peut peser sur les coûts et délais des gammes Nike.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "47a3d196b674",
    "title": "Alexander Zverev Sr. élu entraîneur de l'année 2026 aux ATP Awards",
@@ -122,6 +256,29 @@
    "ai": {
     "r": 0,
     "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "513cb72988aa",
+   "title": "Rune cash sur Alcaraz : « J'étais meilleur que lui chez les juniors »",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObzhIMWR3cXJBcWFDODJPa0dGcHBKUjJLZ3pIeU83VzNDOUpPX1VWYUtkMHdJV2s4U3NFVHdGWDNTenZlRFBRalpJaFhRcFBaLVUxWHJCT0FIZ2FwTWlUV0lVUFNZUGJqUm9oc0FmbFp2dE9waXNlU1BtTEh1amw1SzZRTW1LNFNNdWhXRy1iV1RNSlU?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-16T07:35:53Z",
+   "first_seen": "2026-12-17T13:05:31Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Polémique entre joueurs de premier plan sur leur niveau junior. Effet commercial limité, mais utile pour animer le discours en magasin autour des joueurs Nike.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    },
@@ -1688,6 +1845,29 @@
    }
   },
   {
+   "id": "a9c2821a0a57",
+   "title": "Tennis : Next Gen ATP Finals mercredi 09 décembre 2026 sur Eurosport 2 : résumé et diffusions",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaVhCTnJ3NGxIdVNtTkhvNDZTN0hEVXVmd002OTFJMGhKUXM3aUQxVm1ha2t3OGZoaGJiUnVTQV9kU1QxVmp6azNwWDRFZ3lta2xLTUpvUHRuR2wxcjBjN0lDY1lnbDZ5V2RLcEFpY1R5SnZvNm0zd2pCdi1IOGNjbkJFbFlHUVJydXg0N05HYjlTTjl5QjNWUTMwUHFHM1ZoNW9NNmdadmdKQXhpSFc0V1dYSjU3YVJ2d0lkektPVlVFVHM?oc=5",
+   "source": "Programme TV Ouest-France",
+   "domain": "programmetv.ouest-france.fr",
+   "date": "2026-12-09T08:00:00Z",
+   "first_seen": "2026-12-17T13:05:31Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Simple programme de diffusion de la Next Gen ATP Finals. Visibilité des jeunes joueurs, sans effet direct identifiable pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "9b35a2df6ca9",
    "title": "Tennis : Djokovic inscrit à l'Open d'Australie, vers un record de 22 participations",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeS1oNHNNajFSa3FUc1RrRUI5OFJXX2haUjVWWUhFdmJRV3NfOVctOFd3cU5nNTNubWZBMi1kMDI4MmFJYThtd1ZOb3VyRjBXYmxMb0lab3ozR2RXSURiODB0RDNsdnBRSnVaRlVnbWtOSDRSMGh3UGV2aHJDcEtzbFVJZW53eDA0a2FyUXluc3BRdW1uakFWT0FJWUR0eHUxMVVaZDA2TndNY2RYbE5fdmVPdw?oc=5",
@@ -2091,6 +2271,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E1"
+  },
+  {
+   "id": "cc05d10804ab",
+   "title": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b0ZlazM2clkzY3NTRWQ5T2xEejU3NzhfNEFfRS1VRUNjN2ppWlBpeXIyZjlMel9HQlVaVmhONVA1QlNQcmJIeElzYlZjMXF0a1lIa0swY1g1VEFqOE11U2VGYm53WjVlTV9EQXVhckdJT0w2T2pSdEg?oc=5",
+   "source": "Financial Times",
+   "domain": "ft.com",
+   "date": "2026-12-08T05:01:05Z",
+   "first_seen": "2026-12-17T13:05:31Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Les importations chinoises inondent le marché textile européen, selon le FT. Cela peut accentuer la pression sur les prix et la concurrence sur le textile vendu en magasin.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "e70b2eaff701",
@@ -5287,6 +5489,28 @@
    }
   },
   {
+   "id": "e4ed4026f125",
+   "title": "Ocean rates still double last year as congestion idles 3.6 million TEUs",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWDl3LWVhMlh6eTFnUjZHNHZhNEJ0WW9rU2JfVEZOS0d6QUZvX3pDaUl3S0tjZUZUc29rUFhaQWQxQXBnQUxSdGlhUlZNSjNOWlpDZURaRlZ4eFFxVFBSRWVSMjJSLUl4QlRxQW1LdGdMbmZnTUNZN25BMnZJcTF6VTJYZm5mWHB1QWplYWJZaWJvR0tmVF9MVDhteUhuV2pLdExMN1JRR1I?oc=5",
+   "source": "FreightWaves",
+   "domain": "freightwaves.com",
+   "date": "2026-11-26T08:00:00Z",
+   "first_seen": "2026-12-17T13:05:31Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Les taux de fret maritime ont doublé en un an et la congestion immobilise 3,6 millions de EVP. Ces hausses de coûts et retards peuvent aggraver les livraisons Nike déjà en retard.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "856279802670",
    "title": "Trump's new tariffs aim to prise global trade from China's grip",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaUdXQjZTRVJvNzVESnNzMlpfZmxhTEgweFZsUHRZRTVLa29xcENmUjJaUUNjWExsaVNTREJqNlNwSFZzNXFuRUFqSlpRam4tZkZHWXEwZXQ5VlhPVFJzcmNnZEw5a3N2ZVBndnpnNzhiN1Y1NkRtU1M5WE05UmRFcGMzUVk0NXYyRTVpM05MOUhISDhmb3BPTERXcmNHWE9zc2dR?oc=5",
@@ -6429,6 +6653,30 @@
     "r": 0,
     "impact": "",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "33925fe46e28",
+   "title": "L’antidopage confirme enquêter sur Arthur Rinderknech, « je serai innocenté » assure le Français",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR281aUFJMVhGVm9reXktTFdSbXl1VWRmNTBNYnFMV2lITXJzLXJKRFNRYktRMHgxVjZfc0FHbFprdDkxY1Fvb2JJd0k1dkthTFZocjBNYUZ1OVVITERHalRkWWRidG9jTkFMRDY3ZGFSS0hBajlERzh5SUFGWVFfY2g4TVNqR09BZTBGMkI3cUFaN0cyQXpKS3dOQm9DWDZJN2x2ODRtd0ZtRG5uZTFZOG1la1pndVZNajV1ZVNuR0dHeEp0a3NtYlBKY2F2VmNuLUR1N2x0TkJFSTZzenYyd0JR?oc=5",
+   "source": "Sud Ouest",
+   "domain": "sudouest.fr",
+   "date": "2026-11-25T08:00:00Z",
+   "first_seen": "2026-12-17T13:05:31Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "dopage"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "L'antidopage enquête sur un joueur français qui nie les faits. Risque d'image pour le tennis et ses partenaires, sans lien avec Nike établi dans le titre.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -31796,5 +32044,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-17T05:57:35Z"
+ "ai_updated": "2026-12-17T13:10:54Z"
 }
