@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:00:11Z",
+ "updated": "2026-12-17T23:38:13Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,276 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 8,
-  "feed_errors_last_run": 0,
-  "rejected_last_run": 370
+  "added_last_run": 14,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 377
  },
  "items": [
+  {
+   "id": "530cf5d5467c",
+   "title": "La WTA en difficulté ? Plombée par la fin de son contrat avec l'Arabie saoudite, l'instance en charge du tennis féminin supprime des emplois",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaUt0Mk9YMFhJLW5oeHVUajRPbVlTUjM2RlhhdDN6Z19YWmxGZ2drcnc3bkk4ZWpkTHo1U09GbGlENDJrcFNxbk1BYW9rVm5BNTVLZmVRNTJTbnZPWmViOTFKTHQ2MzA1S3JJb0h6WDBzekhDeWZrRnE3ZWd6RG1RcFB3LWpCNFhoVWkxa19PN0lFa244cE5SQ2tSbEw1cmo1VFNJTG1xLV80bENKZjZyX3N3S3Z2RThwY1JjakNCZ2dDNkNWUDBmUzlvR3lvRGJiaUlGQkZRbE8yczRBeGQzVWc1ZkdYTG5OZUJCUHpjQllGeEhaVmpPSDhIVkVuNkVPRnBtRTFPM0p3cy1LREpxank1Vm0?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-12-17T23:34:14Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "La fin du contrat saoudien fragilise le tennis féminin et ses suppressions d'emplois pourraient réduire la visibilité des tournois WTA, avec un effet indirect sur la demande.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "aa7544661ee1",
+   "title": "Nike n'atteint pas les estimations de chiffre d'affaires, le ralentissement en Chine assombrit le redressement",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOVldHUXB2Tks4dTZZNGhuQ2dDSXVFR2h1UWlkbWZBOVRRR0FWbUJGYTZLX3h4b2FTU0tTeHZTeklQVnZCNEc5R0NFaW5XSzRfbWw1RDhzcHRqN21DOHNialp4cGQ0RFNYTkIwZzRscjdoWUFyQ015ZlZMR0NXRHdPN1F6XzJfVDdjV19oa0dOMHZVMEpUVF9Ra05sQmtKMkpPNXJ4ZXJQd0dPaHVoSmVhSE9MaFRfeENsV1pZWlRfN245VzM4dGZLTUtYWVc2TFpXdE1rMnVucnEyeXlqbDM4b0M2bmpyWTZveWVNcS1tWkxaUVkxNDZ1NmdTbXFNVTl4RGZqRE9tbGxXRjdYOXJ0SFJsNThzaUt5SDVVSFlmZUVndFpaMHpRODljVUdjcGlNVTYzddIBtAJBVV95cUxOVldHUXB2Tks4dTZZNGhuQ2dDSXVFR2h1UWlkbWZBOVRRR0FWbUJGYTZLX3h4b2FTU0tTeHZTeklQVnZCNEc5R0NFaW5XSzRfbWw1RDhzcHRqN21DOHNialp4cGQ0RFNYTkIwZzRscjdoWUFyQ015ZlZMR0NXRHdPN1F6XzJfVDdjV19oa0dOMHZVMEpUVF9Ra05sQmtKMkpPNXJ4ZXJQd0dPaHVoSmVhSE9MaFRfeENsV1pZWlRfN245VzM4dGZLTUtYWVc2TFpXdE1rMnVucnEyeXlqbDM4b0M2bmpyWTZveWVNcS1tWkxaUVkxNDZ1NmdTbXFNVTl4RGZqRE9tbGxXRjdYOXJ0SFJsNThzaUt5SDVVSFlmZUVndFpaMHpRODljVUdjcGlNVTYzdQ?oc=5",
+   "source": "Boursorama",
+   "domain": "boursorama.com",
+   "date": "2026-12-17T22:50:00Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike résultats trimestriels",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Le manque à gagner de Nike et le ralentissement chinois prolongent le redressement, ce qui renforce le risque d'irrégularité des livraisons et collections pour Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "ab23dc44274d",
+   "title": "Nike : les résultats du 2e trimestre inférieurs aux attentes mais les prévisions annuelles sont confirmées",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUW1Hbi1KRlBGQm9MbUNxRWdLRmVTRzhTdmVMQmY5TjdlT3FuNTBXaHA3ejlLN3R3RFlaU194MHdRYUhiUDg2dDN0UWI3LWxFT3VObDB0bkpaTDVtTnFCY1JvSko4aFU3cnNWbEtjbTcyS1d1MlFTWW9qVG5TUVc4ajVrVm5IcGxiWlBJeWd6QlV0dkE3NUVoczB0RWJfazlnRTNQZ0ZNb2IzcXJ0ZGEzZXlOdVU1WmZYQVFmSWVfMlFXX2R2N01QcUJuTndaN1pvLXRnWnpxelJwNEdHZG93NQ?oc=5",
+   "source": "Le Figaro",
+   "domain": "lefigaro.fr",
+   "date": "2026-12-17T22:24:12Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Nike maintient ses prévisions annuelles malgré un trimestre décevant : pas de rupture immédiate, mais un redressement qui reste lent pour les revendeurs.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "4d17ece5f268",
+   "title": "Nike Narrowly Misses Q2 Expectations as Multi-year Turnaround Persists",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMXpjNGduM19LTXFMM1MzWWJVOXRVR3FoMFAxZXpWelpMRVVQcWR5R2F6MHJrYXRXNHkycU9vckNGWTUzUEpOVUVlYTZIWmJMZEFrUE9BWnBpZHR3T2tSeXFHTWw4MmhUeDU0bzczbjJfeDNCNGlEelNDM1VVeTJPc19ETmhraDRCQ2YzbWNFX2FjbjJYcE92dDFZalpfTkt2UUxPb1ZB?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-12-17T22:00:43Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike earnings guidance",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Le redressement pluriannuel de Nike reste incomplet, ce qui confirme la prudence à adopter sur le niveau de dépendance commerciale de Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "8fbd0a18d070",
+   "title": "Nike misses quarterly revenue estimates as China slump clouds turnaround",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJ2cms3SUc0REhHNlZsX0Q1OEswTGtXOURJa3M0dUI3YUFpYXcxMjhuUHUxSjRRVXBIdHpvTVpSbUw1dkFFWlB4c1plYzJhY0UwWkJkQ196bFN2RVl3ZjFIYVF4NXpEWTVkMkRaWV9rd0I0ZEtub3AyV1c0bjgxeVdONjR5U3VSX0pTLVhhSjRKSW5yR3VETThLRklYM3lNZ1R0Zlgzd3BjOTNWTFhHSHV5NXY2UzVmUjAwMU5jSnhKZENoZFUtRG1VVkk?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "date": "2026-12-17T21:49:59Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike wholesale partners",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "La baisse du chiffre d'affaires trimestriel liée à la Chine fragilise le calendrier de redressement, avec un impact possible sur les approvisionnements et les collections de Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "6efb897f6f86",
+   "title": "Nike n'atteint pas ses prévisions de chiffre d'affaires trimestriel, le ralentissement en Chine venant assombr",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQYUs0cmR5OHpBRzBxbEVHcWluZzZDNVVaTGlnOHNsY1owMlpzVHBETXg4NTJ0NVNteXVwRzNHRWlnbTJuTFhLV0Vua0NKOHl6NUNmdV82SUczRmdlVXgwLVo3NV9xcXRpUDBEdG5qeUM4TU1hd1ZhelJvV3MtRUdvaENrVUk1eTd2ZEdxQTQzWG5LWnFOc1o0X0Z6T1VFR3I0OW5pc01LelY3ZzhseHFsTWs5Ym4zMWdMWlZSaHo4V28tSzJaZ0UteTZnNzhxSEVMbXZPV280VzJwNnNmRHdjbllTZGpHRTNBYmZHU1BNVlVZX1R0eTFKYm42UUVPZThxMHl0WU9HYmp2V3hOeUN1clNDbUlJTjdiSE1WVkhla2xHV1dkQWdaMFRzNkZJQ2PSAbQCQVVfeXFMTlZXR1Fwdk5LOHU2WTRobkNnQ0l1RUdodVFpZG1mQTlUUUdBVm1CRmE2S194eG9hU1NLU3h2U3pJUFZ2QjRHOUdDRWluV0s0X21sNUQ4c3B0ajdtQzhzYmpaeHBkNERTWE5CMGc0bHI3aFlBckNNeWZWTEdDV0R3TzdRel8yX1Q3Y1dfaGtHTjB2VTBKVFRfUWtObEJrSjJKTzVyeGVyUHdHT2h1aEplYUhPTGhUX3hDbFdaWVpUXzduOVczOHRmS01LWFlXNkxaV3RNazJ1bnJxMnl5amwzOG9DNm5qclk2b3llTXEtbVpMWlFZMTQ2dTZnU21xTVU5eERmakRPbWxsV0Y3WDlydEhSbDU4c2lLeUg1VUhZZmVFZ3RaWjB6UTg5Y1VHY3BpTVU2M3U?oc=5",
+   "source": "Boursorama",
+   "domain": "boursorama.com",
+   "date": "2026-12-17T21:49:14Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Le chiffre d'affaires trimestriel de Nike sous les prévisions, lié à la Chine, pèse sur la confiance dans le calendrier de reprise des collections.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "6aaa2acabd13",
+   "title": "Nike publie un chiffre d’affaires de 11,02 milliards de dollars au T2, inférieur au consensus de 11,09 milliards de dollars, et un bénéfice par action de 0,37 dollar, tout en confirmant ses prévisions pour l’exercice 2027",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd0tjdmNoS0s1VS1sS2NEbVlESnprWldsR2hOVVNraTFpTGdFWnlEbWpjVnh3Nkp1cU9wdWxZY2Zib2J6SThuV0FQYTUyS1ozOXp0bk9PYWlGSGpJU3JMOTNkZ2FlbnZYUTFuaUxaUmlOUDdyNm9jMnNiSXRndEltN2NvQ1V3Y0pxZWdqQVc5cjNSM1paRkw4aDhiczhzcmdWckFKUEZNU05YcVlxcGV0akxkZWh2bkpDMkg1aEJuSm1FTS0weDUzdE5Sc1d1Z1dNWk5NRUxjOTQ4Mm5zNC1Od19GZ25reUVXVFhoOVdhTQ?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-17T21:24:05Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Chiffre d'affaires de 11,02 Md$ sous le consensus, bénéfice par action de 0,37 $, prévisions 2027 confirmées : fragilité financière limitée à court terme.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "83d49cd7169f",
+   "title": "Nike n'atteint pas ses prévisions de chiffre d'affaires trimestriel, la faiblesse en Chine freinant son redres",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTFJLejl3NUhQcTM2cS1SU19vTzNyMWo1eEZfMW0yaEtFUTdhTDh1dTVmZGwzMkhGRmY4SVNwTTBzLTZyU2sxbEdtQVhoMndyNW15blNjRkJPLUhPTDFQSE9pYXNuWkVuMmVQajREeXg1OURrRkJwZnMwZXJSZXJtUGQ1QTFmREZCYnZzSmRPYkpXYU1Ha1YxNWk2NER5RDludGw5S0dEbEV0SHp3aU5Sb0JNQ2ktcy1MVFNKTVoxS1BSOEJ5OUxkMzVCM0tzQTc3c0NDSzY3c2dZMU12dl9ydUFhTXBLekhCNGRvUmhQQ0FMUjM5M1FmR0o1blZOdFlnLVh4bzRLVUFnMWF6MmloNzIzVkItbDFqNXFFWUlB0gGjAkFVX3lxTE02VW01RFNZVVVjdS1RVUx5aDM3NmpuUjhoY0NPYUdkZzdGQzBRLVVDamVlR3lMNlFvYUk0YUFTRXZQa0g5Ui13emtIc1N0T0Yzd2JGWDVWNGtIOUxzQktWZ1I5Y3lIcTEzYWZuZGNZZW0xbTRlSU5kU2tRU1hET0FhcWFHX0RPTWxKR3NlZmRXc1JJRFl2d3Z1N1JzbVFZN1RPV1oyRTl5U28yd0NmbTVPMWZzUmw1VWtGQUlkbENkUFhvLThTZS1uZi1QTHdET3RSaHNFanR3M1J0Vjg1bDFYcXUzbThSRkpROU1nd1Bvd291Sm5DaVZIemtxLWJXQkFNaDBjZ3QtX0ZwSTlzdTdlTTdDNFlIMVM4YUdSYk9GODdfSQ?oc=5",
+   "source": "Boursorama",
+   "domain": "boursorama.com",
+   "date": "2026-12-17T21:23:26Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Le raté de chiffre d'affaires trimestriel de Nike, lié à la faiblesse chinoise, freine le redressement et peut retarder les priorités de distribution vers les revendeurs.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "9d2658ceef0c",
+   "title": "Nike manque les estimations de chiffre d’affaires trimestriel, la chute en Chine assombrissant son redressement",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZVVaVVRXSC1mYk5GT2lFMkEyNVl3RHNiN1BtYkhsUmdTelNOUko0RHpYd3VPc09IcUktMS1kaGVJckdzWmx5NkpZRnU5MURnQjhQTkpQZS1kU3hja1FkaW1HQ05IbXVrV1BnR1dOaHhHU1dDQ1NZRTZFQjNsWlMyVnFJaC1yYTZEUDg2aUVFV1BWdmxWZ09vRndzcWt3dnNkT09scS0tZ3lEUk1JOGItSUFQbVlDSU5uMXBIUFNhYmNrVVBGS1lWY2JVN3dnSzcyVE1xV205am9HNExWMWE2eWh4TGRTUTNoR0NZN2p2dw?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-17T21:16:16Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "La chute en Chine qui assombrit le redressement de Nike signale une pression sur les volumes, susceptible de modifier les allocations de produits aux revendeurs.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "20b250d39f4c",
+   "title": "Nike manque les prévisions de chiffre d’affaires trimestriel, la faiblesse en Chine pesant sur son redressement",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVzdUTlo3eDZzYXE4RS1CR2pzSjk4OXpsdWUyZEJHWWhtZ2EzcXhGaWE0dTdzbEIydnQ0a3BpUjF2R1J1QXZVd0JsaTRvaVZ6SXQ1eWZSbE84NmhVWnl4azlUTFBFdm5mbmM4MDZsWVc4T0E2eHpOODBMb0xOcm1HOFpUSUpYQS1KeFctSjZHZHFCN1lpTGF4ZGtnV1M3RjZtTTdRaV85dXVOSTNFSVlYRDFFZVBRbFhhMXRmb0ZXUzRBRjgyQkx4LVE0dmlDeVk4SjFVZ0hIcmRUcVBuTEtOYXh6SGpyakVaVVZlNzBOV3A?oc=5",
+   "source": "Zonebourse",
+   "domain": "zonebourse.com",
+   "date": "2026-12-17T21:16:16Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "La faiblesse chinoise pèse sur le redressement de Nike ; cela peut influencer les volumes et la priorité accordée aux revendeurs européens comme Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "12618cb66986",
+   "title": "Nike n'atteint pas les attentes de chiffre d'affaires trimestriel, la faiblesse en Chine freinant son redresse",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQLTcta1JzYU5QSnV0LWZtUkFkb0F0UUpRQkZFZ2lfa2VNeFg2cUM1WHhnbGNIMU1ocTdyeWhOellYRHZPMEdpUVBybWhPM05tbXoxNTAwcHBEMkpRQmxMM2pPR0VYWU5URXo0MlhtN2F4d05DVWNyZ0RmRkpPWktuWjRqUkdIMW94ZjRKMnQ2WjBOMDd4SFBlMExnUjNWSXllV0VaSEkteHBRbzkzdnZWaWhuVjdLMTQ1N0JEREplVnZaVDFFQTN1dDZHeHJSUldjVFJkdmYyRUkxOHhLSGpXUy01UmZtaDRGV3JyRERJaC1VWWlSU01QRVduRmhBcnFMSEcxM2FfQnRRTlBrUlB1TzhheXlCZENMakxN0gGgAkFVX3lxTE1kQWJoZ1NuWlpNMzlFZ1NzODY4Q1J3Tkd6SHU1Vy1PN3dBRldpZXh3NFdRZzBzb25qeDVNRjA0a0IxcTMtM0taUTZSdzdwM2hrOEV2Wi1QWVFmODJGY2J1N2N1c3AxYjNXMlVkNUoxOWQyd3FXTmRSQ3V0YTZPQ0VlUVlUOGUxdWp4WldkbXRNNEtPTllhVUJoV1BaMmhNRkl4ZVNySHEtdDVYRTJKeEtocC0wNTFZVmt4eTgzVlJEWV9GMWFaOVluMUNabnF0SVpaUmJyQjlpR0kwcGVHY2czNW5TNUlhVjZHLW4xc183U3RpTjJJNWM1MlZyc1dORFQ3ZFFCMEhRaDNTaTdoWk9MLU5TbXRObXVhUGRsanhZSQ?oc=5",
+   "source": "Boursorama",
+   "domain": "boursorama.com",
+   "date": "2026-12-17T21:15:25Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Le chiffre d'affaires trimestriel inférieur aux attentes, dans un contexte de redressement freiné par la Chine, rappelle la fragilité de la chaîne d'approvisionnement Nike.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "ae8d29730258",
+   "title": "NIKE, Inc. Reports Fiscal 2027 Second Quarter Results —",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkl1UDRWQVgzc1p2X0cwcnZKQ0o3cHc4SDVnSm5Ra3dwZHJZdFpQX3ZmQzB6ZF8zRHJxbFNYMENHY19CSkRMVzhiTEh5VlV2dGV0RHhnbUR5NTVhQlZwUjZ6dzg5OG05cXJEcERScFpYbGNTaTE3ODludzVqTnZlbVAtMnpnN3hvbmo4ZW9ESXJiZEU0SGVCQjM1QQ?oc=5",
+   "source": "About Nike",
+   "domain": "about.nike.com",
+   "date": "2026-12-17T21:15:00Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike tariffs",
+   "origin": "Google Actualités",
+   "reliability": "A",
+   "score": 3,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Communiqué officiel des résultats du T2 fiscal 2027 : source de référence pour vérifier les chiffres et anticiper l'évolution de la stratégie de distribution.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
+  },
   {
    "id": "760d1e3d2537",
    "title": "Beach tennis : avec l'équipe de France, la Toulousaine Lola Barrau monte sur le podium de la Coupe du monde avec la médaille d'argent",
@@ -2030,6 +2295,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "03c67fc99fe6",
+   "title": "Saudi PIF-backed GPLC to expand partnerships across 8 business areas",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0Rsd1lSeGxNSnVZUC1uMG8xd2V2MVZGaW9pWWR0TXQ0Y3ZwOS1sU1NUVWttVm1BWmF0YjFSNWN0alJyaW9DTVIzQ3hESVFqNFk0T3dodk9OdjJ1QTZXYjQydDJaMUNrVlpsTXNNamFRbklNQjNjeHZxanVTbXRjM05MdV9JMWprMkRVWTYweHAxLUltdzJ3N0lyX3ZvVEdIM0YtLTQ3dl9CeFNMaWJz?oc=5",
+   "source": "Arab News",
+   "domain": "arabnews.com",
+   "date": "2026-12-09T08:00:00Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Expansion d'une entité soutenue par le fonds saoudien PIF, sans lien direct avec le tennis ni Nike ; contexte de l'influence saoudienne dans le sport.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "9b35a2df6ca9",
@@ -8777,6 +9064,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "e0bbf8ede5fb",
+   "title": "Tennis : Alcaraz retrouve Zverev pour un choc final au Masters de Turin",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQ0J6ZUMwWGJEOUh3US1RNnFBNFd0d3hMWHQxVzFINHlRRE92SkNPOEp2MXZZSGh6elpQSFg3MDBzdlFnOF9YOHZaQ2x3T3RRUlZYN3Jod0xDY2FvSUp5eUhUUVU0cDhZYmdNYmxDQTdZY3owaXJVclJTYTJKdTBOX2p3SDdrN2pXUExocHBlcE5FOGFNdEt0Zkg5cGhESjFBRER2UzVvVVlLaXUySmZnYkVvTk0yN2c?oc=5",
+   "source": "Le Figaro",
+   "domain": "lefigaro.fr",
+   "date": "2026-11-22T08:00:00Z",
+   "first_seen": "2026-12-17T23:38:13Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Alcaraz, athlète Nike, dispute la finale de Turin : une performance de fin de saison peut soutenir la visibilité de la marque et la demande en tenues.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "15c622aae3d0",
@@ -32231,5 +32540,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-17T19:07:10Z"
+ "ai_updated": "2026-12-17T23:43:15Z"
 }
