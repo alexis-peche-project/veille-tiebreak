@@ -1,25 +1,25 @@
 {
- "synthese": "Sur les 14 derniers jours, le signal dominant est la fragilité financière de Nike : Moody's abaisse sa note de A2 à A3 avec perspective négative, en citant un redressement prolongé et une faible trésorerie [ad455f2eb579, 406aebe1d281]. Le titre a perdu près de la moitié de sa valeur en 2026 [f8a48547a7c1], et les résultats trimestriels sont annoncés pour cette semaine [8c8a336ffd4c, 6f7cb8e24258]. Les articles ne disent rien du passage de la distribution à ACE ni d'Amazon, mais cette fragilité s'ajoute à l'incertitude de ce changement d'interlocuteur, et la date limite de commande du 6 décembre est déjà passée. Côté logistique, le retour des armateurs vers Suez se confirme (environ 80 % selon [b0e73c457a96]). C'est une bonne nouvelle pour les délais, mais aucun article ne relie les retards de Nike à ce facteur, et la menace houthie persiste [72c330290454]. Sur le terrain sportif, l'opération de Sinner [db9ae40ff999] pèse sur la visibilité Nike, tandis qu'Alcaraz annonce un retour en forme [8c4e2dae254c]. Pour Tie Break, avec 70 % du chiffre d'affaires et 100 % du textile et des chaussures chez Nike, il faut sécuriser les conditions ACE et préparer un rééquilibrage progressif de l'assortiment et du discours.",
+ "synthese": "Sur la période, le signal dominant est financier : Moody's abaisse la note de Nike de A2 à A3 avec perspective négative, en citant un redressement prolongé et une faible génération de trésorerie [ad455f2eb579][f53132022935][406aebe1d281]. Plusieurs sources C évoquent aussi une chute des ventes en Chine [9e1d95d14528][12b17d0813c4]. Les résultats trimestriels sont publiés ce soir, et aucun article fourni n'en donne encore le contenu [d9ec8238fa9c]. Sur le plan opérationnel, le retour vers Suez progresse mais reste fragile, car une attaque en mer Rouge a de nouveau tendu les contrats de fret [b0e73c457a96][1b5a7bd6001d]. Côté joueurs, la dépendance à deux figures Nike augmente : Sinner a été opéré et Alcaraz se dit rétabli [5e8cf62b3daa][8c4e2dae254c]. Aucun article de cette période ne traite d'ACE ni d'Amazon, et les axes E1 et E3 ne montrent pas de fait nouveau touchant directement Nike. Pour Tie Break, cela renforce l'idée que 70 % du CA et 100 % du textile et des chaussures sur une seule marque forment une exposition à réduire, d'abord par le discours en magasin et l'assortiment complémentaire.",
  "axes": [
   {
    "axe": "E1",
-   "tendance": "stable",
-   "resume": "Peu de matière directe cette période : aucun article ne traite d'un boycott ou d'une prise de position de Nike. Les seuls signaux sont des tensions tarifaires générales sur l'habillement et les distributeurs, et une reprise de discussions UE/États-Unis/Chine. Le lien avec Tie Break reste une hypothèse.",
+   "tendance": "calme",
+   "resume": "Aucun article de la période ne traite des appels au boycott de Nike, de ses prises de position politiques ou de droits de douane le visant. Seuls apparaissent des signaux sectoriels : des pressions tarifaires sur l'habillement aux États-Unis et un afflux d'importations chinoises sur le marché textile européen. Le lien avec Nike ou Tie Break reste indirect.",
    "faits": [
     {
-     "texte": "Le 3 décembre 2026, le SCMP indique que l'UE et les États-Unis relancent des discussions sur la Chine, avec des rôles inversés sous Trump (titre seul, contenu non détaillé ; source B).",
+     "texte": "Le Financial Times (8 déc.) décrit une « crise silencieuse » de l'industrie européenne de l'habillement face à l'afflux d'importations chinoises.",
      "ids": [
-      "b09e41762294"
+      "cc05d10804ab"
      ]
     },
     {
-     "texte": "Le 7 décembre, WWD (source C) signale que de nouveaux droits de douane menacent les estimations de résultats des distributeurs ; l'article ne cite pas Nike.",
+     "texte": "WWD (7 déc.) indique que les nouveaux droits de douane menacent les estimations de résultats des distributeurs ; l'article ne cite pas Nike.",
      "ids": [
       "3c0419dc5d5f"
      ]
     },
     {
-     "texte": "Le 4 décembre, Retail Dive (source C) évoque de nouvelles pressions tarifaires sur l'habillement, sans mention de Nike.",
+     "texte": "Retail Dive (4 déc.) signale de nouvelles pressions tarifaires sur l'habillement, sans mention de Nike.",
      "ids": [
       "c16bda107186"
      ]
@@ -27,122 +27,135 @@
    ],
    "signaux_faibles": [
     {
-     "texte": "Deux sources C convergent sur un durcissement tarifaire textile, mais sans lien établi avec les prix ou l'approvisionnement de Nike en Europe. Interprétation à ne pas présenter comme un fait.",
+     "texte": "Les deux articles tarifaires sont de fiabilité C et portent sur le marché américain ; leur transposition à la distribution française de Nike n'est pas démontrée.",
      "ids": [
       "3c0419dc5d5f",
       "c16bda107186"
      ]
     }
    ],
-   "risque": "Une hausse des coûts d'importation pourrait se répercuter sur les prix de gros du textile et renchérir les collections, sans qu'aucun article ne le confirme pour Nike en Europe.",
-   "opportunite": "Le calme sur le boycott permet de continuer à vendre Nike sans arbitrage d'image immédiat, le temps de préparer une offre plus diversifiée."
+   "risque": "Une pression sur les prix textile en Europe pourrait réduire la valeur perçue des tenues Nike face à des offres moins chères, sans qu'un lien direct soit établi.",
+   "opportunite": "Dans un marché textile concurrentiel, un discours centré sur le conseil, l'ajustement et la qualité d'usage peut différencier Tie Break des sites web et des grandes surfaces."
   },
   {
    "axe": "E2",
-   "tendance": "baisse",
-   "resume": "La pression logistique semble diminuer : plusieurs sources convergent sur le retour des porte-conteneurs vers Suez, avec des réserves (menace houthie, ports saturés, conteneurs vides). Sur la RSE, les articles sont indirects : un durcissement du SPG européen et un cas de coton chinois interdit dans un autre secteur. Rien sur Nike, le Xinjiang, la CSRD ou le devoir de vigilance.",
+   "tendance": "stable",
+   "resume": "Le retour des armateurs vers Suez avance (routage proche de 80 % selon Lloyd's List), mais une attaque en mer Rouge a fait remonter les contrats de fret conteneurs, et la menace houthie persiste. Sur le plan normatif, l'UE durcit le SPG dès janvier et prépare des exigences d'écoconception sur les matières recyclées. Aucun article ne traite de Nike précisément (travail forcé, Xinjiang, CSRD, devoir de vigilance), donc l'exposition de Nike reste à vérifier.",
    "faits": [
     {
-     "texte": "Le 7 décembre, Lloyd's List (B) indique que le routage par Suez approche 80 % ; le Journal of Commerce (C) parle d'une phase finale du retour des armateurs.",
+     "texte": "Le routage par Suez approche 80 % selon Lloyd's List (7 déc., fiabilité B) ; le Journal of Commerce (8 déc.) parle d'une « dernière ligne droite » du retour et gCaptain (13 déc.) de transits proches de la normale (sources C).",
      "ids": [
       "b0e73c457a96",
-      "a2465587e020"
-     ]
-    },
-    {
-     "texte": "Le 3 décembre, Le Marin (B) rapporte que la plupart des porte-conteneurs réemploient Suez, ce qui met les ports sous pression ; le 13 décembre, gCaptain (C) évoque des transits proches de la normale.",
-     "ids": [
-      "2a70c341f557",
+      "a2465587e020",
       "fcb05e330d93"
      ]
     },
     {
-     "texte": "Le 2 décembre, WWD (C) annonce un retour complet de Hapag-Lloyd par Suez au T1 2027.",
+     "texte": "Le 17 déc., Lloyd's List rapporte qu'une attaque en mer Rouge fait remonter les contrats de fret conteneurs, tandis que la surcapacité attendue en 2027 laisse les perspectives incertaines.",
      "ids": [
-      "a62e1e94de08"
+      "1b5a7bd6001d"
      ]
     },
     {
-     "texte": "Le 5 décembre, Al Jazeera (B) rappelle que la menace houthie à Bab al-Mandeb persiste malgré le passage des navires.",
+     "texte": "Al Jazeera (5 déc.) rappelle que la menace houthie à Bab al-Mandeb persiste ; Le Monde (8 déc.) décrit Djibouti comme grand bénéficiaire de l'insécurité en mer Rouge.",
      "ids": [
-      "72c330290454"
+      "72c330290454",
+      "e70b2eaff701"
      ]
     },
     {
-     "texte": "Le 15 décembre, DW (B) rapporte que l'UE durcit à partir de janvier les préférences commerciales (SPG) pour les pays pauvres, avec un retrait plus rapide en cas de violations graves des droits.",
-     "ids": [
-      "4b670e2a6094"
-     ]
-    },
-    {
-     "texte": "Le 11 décembre, WWD (C) indique que les marques de chaussures s'inquiètent de la rapidité de mise sur le marché après deux ans de bouleversements tarifaires.",
-     "ids": [
-      "efedba5b1b3a"
-     ]
-    }
-   ],
-   "signaux_faibles": [
-    {
-     "texte": "Splash247 (C) évoque des conteneurs vides bloqués à cause du raccourci par Suez, et Le Marin des ports sous pression : la normalisation pourrait créer des goulets en Europe, hypothèse non démontrée.",
-     "ids": [
-      "7d3992b72f3d",
-      "2a70c341f557"
-     ]
-    },
-    {
-     "texte": "L'agrandissement du port d'Aïn Sokhna (Égypte, B) est un signal de capacité à long terme, sans effet démontré sur les livraisons Nike.",
+     "texte": "L'Égypte a inauguré le port agrandi d'Ain Sokhna le 9 déc. pour attirer les armateurs.",
      "ids": [
       "73b16dcab36d",
       "48c590f597b7"
      ]
     },
     {
-     "texte": "Du coton chinois interdit a été détecté dans des cotons-tiges aux États-Unis (Bloomberg, B) : cas hors textile sportif, mais il illustre les difficultés de traçabilité.",
+     "texte": "Selon DW (15 déc., B), l'UE durcit à partir de janvier les avantages commerciaux accordés aux pays pauvres, avec un retrait plus rapide en cas de violations graves des droits.",
      "ids": [
-      "7aa7d3fe70d5"
-     ]
-    }
-   ],
-   "risque": "Les retards de collections pourraient persister si leur cause se situe dans la planification et l'allocation plutôt que dans le fret ; aucun article ne les relie à la mer Rouge.",
-   "opportunite": "Si le retour à Suez raccourcit effectivement les délais Asie-Europe, Tie Break pourrait obtenir de son nouveau distributeur des calendriers de livraison plus fiables à négocier."
-  },
-  {
-   "axe": "E3",
-   "tendance": "calme",
-   "resume": "Aucune actualité sur la gouvernance (ATP/WTA/ITF, ITIA, TAS, PTPA) cette période. Deux signaux indirects : une possible relocalisation des WTA Finals en Europe et le lancement d'une société de ports et logistique par le PIF. Le lien avec Tie Break est faible.",
-   "faits": [
-    {
-     "texte": "Le 10 décembre, Tennis Actu (C) écrit que les WTA Finals « pourraient » revenir en Europe : c'est une possibilité, non une décision.",
-     "ids": [
-      "278705c6fc42",
-      "bbe807d31c96"
+      "4b670e2a6094"
      ]
     },
     {
-     "texte": "Le 7 décembre, Arab News (C) annonce que le PIF lance Global Ports and Logistics Co. (13,2 Md$).",
+     "texte": "Fibre2Fashion (16 déc., C) indique que l'écoconception européenne pose la question de l'accès au polyester recyclé, matière rare.",
      "ids": [
-      "0d3da3ca4834"
+      "3341ea39c39c"
      ]
     }
    ],
    "signaux_faibles": [
     {
-     "texte": "Le PIF apparaît à la fois dans le sport et la logistique maritime : l'interprétation relève de la diversification économique et de l'influence, sans lien établi avec le tennis dans ces articles.",
+     "texte": "Splash247 et The Loadstar (sources C) évoquent des effets secondaires du retour à Suez : conteneurs vides bloqués et menace sur le fret aérien. Les délais pourraient donc rester irréguliers.",
      "ids": [
-      "0d3da3ca4834"
+      "7d3992b72f3d",
+      "0bc77662853c"
+     ]
+    },
+    {
+     "texte": "WWD (11 déc., C) relève que les marques de chaussures s'inquiètent de la rapidité de mise sur le marché après deux ans de bouleversements tarifaires.",
+     "ids": [
+      "efedba5b1b3a"
+     ]
+    },
+    {
+     "texte": "L'article Bloomberg sur du coton chinois interdit dans des cotons-tiges américains concerne un autre secteur ; il illustre seulement le risque de traçabilité des matières.",
+     "ids": [
+      "7aa7d3fe70d5"
      ]
     }
    ],
-   "risque": "Une dépendance du calendrier tennis à des financements du Golfe pourrait affecter la visibilité en Europe, mais aucun article ne le montre cette période.",
-   "opportunite": "Un éventuel retour des WTA Finals en Europe renforcerait l'intérêt du public européen pour le tennis féminin, à confirmer."
+   "risque": "Le fret reste volatil, et les nouvelles règles UE peuvent renchérir ou ralentir certaines gammes ; les retards Nike peuvent en outre venir de la planification et des allocations, ce que les articles ne permettent pas d'écarter.",
+   "opportunite": "Si Suez se normalise, des délais Asie-Europe plus courts pourraient améliorer le calendrier de réception des collections, à condition qu'ACE le confirme."
+  },
+  {
+   "axe": "E3",
+   "tendance": "stable",
+   "resume": "Les signaux restent de second plan pour Tie Break : une polémique française sur l'influence saoudienne dans l'arbitrage, des annonces d'investissement du PIF et une pression financière sur le calendrier ATP (Stockholm). Un éventuel retour des WTA Finals en Europe est évoqué au conditionnel. Aucun fait de la période ne relie ces éléments à Nike ou aux ventes de Tie Break.",
+   "faits": [
+    {
+     "texte": "Sud Ouest (15 déc., B) publie un décryptage d'une polémique visant deux cadres de l'arbitrage français, avec la question de l'influence saoudienne ; le détail des accusations n'est pas dans les éléments fournis.",
+     "ids": [
+      "e2465c38f32c"
+     ]
+    },
+    {
+     "texte": "Selon Arab News (17 déc., C), le PIF a investi 49 Md$ à l'étranger en 2026, d'après son dirigeant Al-Rumayyan.",
+     "ids": [
+      "c7051a27ff79"
+     ]
+    },
+    {
+     "texte": "Le PIF a lancé le 7 déc. une société mondiale de ports et logistique dotée de 13,2 Md$ (Arab News, C).",
+     "ids": [
+      "0d3da3ca4834"
+     ]
+    },
+    {
+     "texte": "Le tournoi ATP de Stockholm a refusé une offre estimée à 13 M€ (Tennis Actu, 17 déc., C, source unique) ; l'origine de l'offre n'est pas précisée dans le titre.",
+     "ids": [
+      "92e20fb72d5a"
+     ]
+    }
+   ],
+   "signaux_faibles": [
+    {
+     "texte": "Tennis Actu (C) indique que les WTA Finals pourraient revenir en Europe, ce qui reste une hypothèse non confirmée.",
+     "ids": [
+      "278705c6fc42",
+      "bbe807d31c96"
+     ]
+    }
+   ],
+   "risque": "Une polémique de gouvernance prolongée pourrait ternir l'image du circuit, sans effet démontré à ce stade sur la demande locale.",
+   "opportunite": "Le sport vendu en magasin reste porté par les clubs, la compétition et les joueurs locaux, ce qui limite l'exposition aux débats de gouvernance mondiale."
   },
   {
    "axe": "T4",
    "tendance": "hausse",
-   "resume": "L'actualité est dominée par la blessure et l'opération de Sinner, dont le calendrier de retour reste incertain, et par les déclarations d'Alcaraz sur sa saison 2027. Les articles les plus factuels (B) concernent Alcaraz ; ceux sur Sinner sont des sources C, souvent des avis de commentateurs.",
+   "resume": "Le fait nouveau est l'opération de Sinner (béquilles, nouvelles données après dix jours), avec un calendrier de retour encore incertain. Alcaraz affirme que ses blessures sont derrière lui, et ses chaussures pour l'Open d'Australie 2027 commencent à circuler. La dépendance aux deux figures porte surtout sur la visibilité de la marque, pas sur les commandes de Tie Break.",
    "faits": [
     {
-     "texte": "Sinner a été opéré et aperçu avec des béquilles le 7 décembre (Tennis Actu, C) ; le 4 décembre, We Love Tennis (C) rapportait qu'il donnait des nouvelles dix jours après l'opération.",
+     "texte": "Sinner a été aperçu avec des béquilles après son opération (7 déc., Tennis Actu) et a donné des nouvelles dix jours après l'opération (We Love Tennis, 4 déc.) ; sources C, nature exacte de la blessure non précisée dans les titres.",
      "ids": [
       "5e8cf62b3daa",
       "e9f0f7f55d0c",
@@ -150,219 +163,215 @@
      ]
     },
     {
-     "texte": "Le 12 décembre, Le Parisien et Eurosport (B) rapportent qu'Alcaraz assure que ses blessures sont derrière lui et se dit prêt pour 2027 : c'est une déclaration d'intention, non un résultat.",
+     "texte": "Alcaraz affirme que ses blessures sont derrière lui et se dit « prêt » pour 2027 (Le Parisien, Eurosport, 12 déc., B) ; il s'agit d'une déclaration, pas d'un résultat.",
      "ids": [
       "8c4e2dae254c",
       "780ea8a7aba8"
      ]
     },
     {
-     "texte": "Le 13 décembre, TennisTemple (C) indique que les chaussures d'Alcaraz pour l'Open d'Australie 2027 commencent à apparaître.",
+     "texte": "Les visuels des chaussures d'Alcaraz pour l'Open d'Australie 2027 commencent à apparaître (TennisTemple, 13 déc., C).",
      "ids": [
       "42917d9949c2",
       "936207bd07f7"
      ]
-    }
-   ],
-   "signaux_faibles": [
-    {
-     "texte": "Des commentateurs (We Love Tennis, C) parlent d'un « fléau » de blessures chez les stars, et un pronostic d'ancien joueur (Bertolucci) annonce un retour de Sinner lors d'un tournoi non précisé. Ce sont des opinions, non des faits.",
-     "ids": [
-      "d10af538b2b5",
-      "00d81322be09"
-     ]
     },
     {
-     "texte": "Alcaraz figure dans le classement des 65 personnalités les plus stylées du NYT (sources C) : argument d'image, mais le lien avec le textile Nike est à vérifier.",
+     "texte": "Le New York Times a classé Alcaraz parmi les 65 personnalités les plus stylées de 2026 (relayé par Tennis World USA, C).",
      "ids": [
       "bcccd0fba14b",
       "1b5926abd63a"
      ]
     }
    ],
-   "risque": "Une absence prolongée de Sinner ou une rechute d'Alcaraz réduirait la visibilité des produits associés à ces joueurs, au moment où Tie Break est très dépendant de Nike.",
-   "opportunite": "Le lancement des chaussures d'Alcaraz pour l'Open d'Australie et son retour affiché offrent un récit exploitable en magasin, à condition d'avoir les produits en stock à temps."
+   "signaux_faibles": [
+    {
+     "texte": "Un expert cité par We Love Tennis juge les blessures d'Alcaraz et de Sinner préoccupantes pour le sport ; c'est un avis, pas un fait.",
+     "ids": [
+      "d10af538b2b5"
+     ]
+    },
+    {
+     "texte": "Pronostics de retour de Sinner (Bertolucci) et titre évoquant des examens médicaux positifs : aucune date de retour confirmée dans les éléments fournis, et ce titre cite Wimbledon de façon peu claire.",
+     "ids": [
+      "00d81322be09",
+      "f268430afefe"
+     ]
+    }
+   ],
+   "risque": "Une absence prolongée de Sinner combinée à une rechute d'Alcaraz réduirait la visibilité Nike en début de saison 2027, au moment où Tie Break dépend déjà de collections tardives.",
+   "opportunite": "Les chaussures d'Alcaraz pour l'Open d'Australie et son retour peuvent servir de support de conversation en magasin, sans promettre de disponibilité tant que le calendrier n'est pas confirmé."
   },
   {
    "axe": "T5",
    "tendance": "hausse",
-   "resume": "Moody's dégrade Nike à A3 avec perspective négative, ce qui s'ajoute à une chute du cours de près de moitié en 2026 et à une pression sur la direction. Les analystes sont partagés et les premiers résultats post-Investor Day sont attendus cette semaine. Le marché de la chaussure montre des signes mitigés (hausse des prix, Lululemon quitte la catégorie).",
+   "resume": "La pression financière sur Nike s'accentue : dégradation Moody's à A3 avec perspective négative, cours en forte baisse en 2026 et résultats attendus ce soir. Les analystes sont partagés, et les publications du jour ne figurent pas encore dans les articles fournis. Pour Tie Break, l'enjeu est de savoir si la stratégie wholesale, désormais portée par ACE, se confirme.",
    "faits": [
     {
-     "texte": "Autour du 3-4 décembre, Moody's abaisse la note de Nike de A2 à A3, avec perspective négative, en citant un redressement prolongé et une faible génération de trésorerie (CNBC en B ; Zonebourse, Boursorama en C reprennent l'information).",
+     "texte": "Moody's a abaissé la note de Nike de A2 à A3 avec perspective négative, anticipant un redressement prolongé et une faible génération de trésorerie (3-4 déc. ; CNBC fiabilité B, plusieurs relais C).",
      "ids": [
-      "ad455f2eb579",
       "406aebe1d281",
+      "ad455f2eb579",
       "f53132022935",
       "32c242bc2dc8"
      ]
     },
     {
-     "texte": "Zonebourse et Boursorama (C) rattachent aussi la dégradation à l'effondrement des ventes en Chine et à la pression sur le directeur général Hill.",
+     "texte": "Les titres de Zonebourse et Boursorama associent cette dégradation à des ventes en Chine qui « s'effondrent » et à une pression sur le directeur général Hill (sources C).",
      "ids": [
-      "12b17d0813c4",
-      "9e1d95d14528"
+      "9e1d95d14528",
+      "12b17d0813c4"
      ]
     },
     {
-     "texte": "Le 8 décembre, CNBC (B, article d'opinion d'un acheteur du titre) indique que Nike a perdu près de la moitié de sa valeur cette année.",
+     "texte": "CNBC (8 déc.) écrit que Nike a perdu près de la moitié de sa valeur cette année ; l'article est un texte d'opinion favorable à l'achat.",
      "ids": [
       "f8a48547a7c1"
      ]
     },
     {
-     "texte": "Les résultats trimestriels de Nike sont annoncés pour la semaine du 12 décembre (sources C) ; UBS juge qu'ils changeront peu la perception du titre après l'Investor Day.",
+     "texte": "Nike publie ses résultats après la clôture le 17 déc. ; les attentes portent sur la Chine et le redressement, et il s'agit de la première publication après l'Investor Day (CNBC B ; BoF, Boursorama, C).",
      "ids": [
-      "8c8a336ffd4c",
-      "6f7cb8e24258",
-      "77b5aea81953"
+      "d9ec8238fa9c",
+      "10e57bd3b5e1",
+      "6f7cb8e24258"
      ]
     },
     {
-     "texte": "Les avis d'analystes divergent : Bernstein à l'achat, JPMorgan positif, UBS neutre, Berenberg vendeur (sources C).",
+     "texte": "Les avis d'analystes divergent : Bernstein à l'achat, JPMorgan positif, UBS neutre, Berenberg vendeur (Zonebourse Suisse, C) ; UBS estime que le rapport du trimestre changera peu la perception du titre.",
      "ids": [
       "01162ab9a6d5",
       "94625eded81a",
       "c8c635398a22",
-      "4b25efcec820"
-     ]
-    },
-    {
-     "texte": "Le 8 décembre, CNBC (B) annonce que Lululemon quittera la chaussure et que ses ventes baissent ; le 10 décembre, WWD (C) indique que les prix des chaussures au détail progressent le plus vite depuis les années 1980.",
-     "ids": [
-      "7d0e3de75c0e",
-      "f7b2f63ddb39"
+      "4b25efcec820",
+      "77b5aea81953"
      ]
     }
    ],
    "signaux_faibles": [
     {
-     "texte": "Répétition de l'information Moody's par une dizaine de reprises : cela renforce la fiabilité de l'événement, pas son impact sur le wholesale. Aucun article de la période ne traite d'ACE, d'Amazon ou de la remise de réassort.",
+     "texte": "Lululemon annonce quitter la chaussure et fait état de ventes en baisse (CNBC, B) ; cela peut signaler une fragilité du segment, sans lien démontré avec le tennis.",
      "ids": [
-      "ad455f2eb579",
-      "406aebe1d281"
+      "7d0e3de75c0e"
      ]
     },
     {
-     "texte": "La hausse des prix des chaussures et le retrait de Lululemon pourraient indiquer une demande plus sensible au prix sur la chaussure ; interprétation, sources C et B sur des marchés non spécifiques à Tie Break.",
+     "texte": "WWD (10 déc., C) évoque la hausse la plus rapide des prix des chaussures au détail depuis les années 1980 ; le périmètre géographique n'est pas précisé dans les éléments fournis.",
      "ids": [
-      "f7b2f63ddb39",
-      "7d0e3de75c0e"
+      "f7b2f63ddb39"
      ]
     }
    ],
-   "risque": "La détérioration financière de Nike, combinée au changement de distributeur, accroît l'incertitude sur les allocations, les délais et les conditions de réassort, alors que Nike représente 70 % du chiffre d'affaires de Tie Break.",
-   "opportunite": "La remise de réassort passant de 2,6 % à 5 % chez ACE, si elle est confirmée, améliorerait la marge, et l'autorisation Amazon ouvre un canal d'écoulement supplémentaire à tester avec prudence."
+   "risque": "Un redressement long et une trésorerie faible peuvent resserrer les allocations et les conditions faites aux revendeurs, alors que la distribution passe à ACE.",
+   "opportunite": "Les remises de réassort plus élevées prévues avec ACE (5 % au lieu de 2,6 %) peuvent améliorer la marge, si les livraisons suivent."
   }
  ],
  "priorites": [
   {
-   "sujet": "Fragilité financière de Nike (note A3, perspective négative, cours en forte baisse)",
+   "sujet": "Fragilité financière de Nike (note A3, perspective négative) et lecture des résultats du 17 déc.",
    "axe": "T5",
    "probabilite": 3,
    "impact": 3,
-   "justification": "Plusieurs sources concordent sur la dégradation, et Nike pèse 70 % du chiffre d'affaires de Tie Break."
+   "justification": "La dégradation est confirmée par plusieurs sources et les résultats du jour peuvent infléchir la stratégie wholesale dont dépend 70 % du CA."
   },
   {
-   "sujet": "Transition vers ACE : délais, allocations, calendrier de commande (échéance du 6 décembre passée)",
+   "sujet": "Transition vers ACE : conditions d'allocation, calendrier et délais pour l'automne 2027",
    "axe": "T5",
    "probabilite": 2,
    "impact": 3,
-   "justification": "Aucun article de la période ne l'éclaire, mais la dépendance à un nouvel interlocuteur est le point critique opérationnel."
+   "justification": "Aucun article de la période ne documente ACE alors que la commande automne 2027 devait être passée avant le 6 déc. ; le risque est mal couvert par la veille."
   },
   {
-   "sujet": "Convalescence de Sinner et visibilité des joueurs Nike",
-   "axe": "T4",
-   "probabilite": 3,
-   "impact": 2,
-   "justification": "Opération confirmée par plusieurs sources C ; la date de retour reste inconnue."
-  },
-  {
-   "sujet": "Normalisation du fret par Suez et risques résiduels (houthis, congestion portuaire)",
+   "sujet": "Volatilité du fret mer Rouge/Suez malgré le retour des armateurs",
    "axe": "E2",
    "probabilite": 2,
    "impact": 2,
-   "justification": "Tendance favorable bien documentée (B), mais sans lien démontré avec les retards Nike."
+   "justification": "Le retour approche 80 %, mais une attaque a fait remonter les contrats et les retards de livraison ont des causes qui ne sont pas toutes logistiques."
   },
   {
-   "sujet": "Pression tarifaire sur le textile et les chaussures importés",
+   "sujet": "Dépendance de la visibilité Nike à Sinner et Alcaraz (blessures)",
+   "axe": "T4",
+   "probabilite": 2,
+   "impact": 2,
+   "justification": "Sinner est en convalescence sans date de retour confirmée et Alcaraz promet un retour sans garantie, avec un effet indirect sur la demande."
+  },
+  {
+   "sujet": "Durcissement du SPG et exigences d'écoconception de l'UE",
+   "axe": "E2",
+   "probabilite": 2,
+   "impact": 2,
+   "justification": "Ces règles peuvent renchérir ou retarder des gammes textiles, mais l'exposition de Nike n'est pas établie dans les sources."
+  },
+  {
+   "sujet": "Pression prix et concurrence textile (importations chinoises, hausse des prix chaussures)",
    "axe": "E1",
    "probabilite": 2,
    "impact": 2,
-   "justification": "Signaux de sources C, sans mention de Nike ni de l'Europe."
+   "justification": "Les signaux sont sectoriels et de fiabilité B ou C, avec un effet incertain sur les ventes de Tie Break."
   },
   {
-   "sujet": "Sensibilité des clients aux prix des chaussures",
-   "axe": "T5",
-   "probabilite": 2,
-   "impact": 2,
-   "justification": "Hausse des prix détail aux États-Unis (WWD, C), transposition à Nice à vérifier."
-  },
-  {
-   "sujet": "Durcissement du SPG européen et traçabilité des matières",
-   "axe": "E2",
-   "probabilite": 1,
-   "impact": 2,
-   "justification": "Effet sur le textile sportif non démontré, mais la direction réglementaire est claire."
-  },
-  {
-   "sujet": "Relocalisation éventuelle des WTA Finals et poids du PIF",
+   "sujet": "Polémique de gouvernance saoudienne dans l'arbitrage et financement du circuit",
    "axe": "E3",
    "probabilite": 1,
    "impact": 1,
-   "justification": "Simple possibilité rapportée par des sources C, effet commercial indirect et lointain."
+   "justification": "Le risque réputationnel est indirect et aucun lien n'est établi avec les ventes ou Nike."
   }
  ],
  "recommandations": [
   {
-   "action": "Faire le point par écrit avec ACE sur le statut de la commande automne 2027 (échéance du 6 décembre dépassée), la confirmation de la remise de réassort à 5 %, les délais de livraison et les modalités en cas de retard ou de collections incomplètes.",
+   "action": "Obtenir d'ACE par écrit : confirmation de la commande automne 2027 passée avant le 6 déc., dates de livraison par collection au regard du calendrier des Grands Chelems, et conditions de réassort à 5 %.",
    "axe": "T5",
    "horizon": "immediat",
    "destinataire": "gerant"
   },
   {
-   "action": "Lancer un test de diversification : réserver une part limitée de l'assortiment textile et chaussures à une ou deux marques non Nike, avec un objectif chiffré de réduction de la part Nike dans le chiffre d'affaires à 12 mois.",
+   "action": "Relire dès demain les communiqués et commentaires des résultats Nike du 17 déc. (Chine, wholesale, collections) et noter dans le dossier les éléments qui confirment ou infirment l'absence de croissance avant l'exercice 2029.",
    "axe": "T5",
-   "horizon": "3 mois",
+   "horizon": "immediat",
    "destinataire": "gerant"
   },
   {
-   "action": "Faire évoluer le discours en magasin : mettre en avant le conseil, l'essayage et le choix multi-marques plutôt que la seule exclusivité Nike, et n'utiliser les arguments Alcaraz ou Sinner (chaussures Open d'Australie, retour) que sur des produits réellement en stock.",
+   "action": "Fixer un objectif chiffré de réduction de la part de Nike dans le CA et tester sur une saison une ou deux marques alternatives de textile ou de chaussures tennis, avec un budget limité et un suivi des ventes par référence.",
+   "axe": "T5",
+   "horizon": "12 mois",
+   "destinataire": "gerant"
+  },
+  {
+   "action": "Adapter le discours en magasin : parler de coupe, de matière et d'usage plutôt que du seul nom du joueur, utiliser les chaussures d'Alcaraz comme support de conversation sans promettre de date, et annoncer honnêtement les délais de collection.",
    "axe": "T4",
-   "horizon": "immediat",
+   "horizon": "3 mois",
    "destinataire": "vendeur"
   },
   {
-   "action": "Pour le site e-commerce, tester l'autorisation Amazon sur quelques références Nike seulement, après calcul de la marge nette (commissions, retours), et construire le catalogue en équilibrant Nike et autres marques.",
+   "action": "Construire le site e-commerce autour des raquettes, cordages et accessoires multimarques (Wilson, Yonex, Babolat, Dunlop) et du conseil, et ne tester la vente de produits Nike sur Amazon que sur quelques références après vérification de la marge et des règles de prix.",
    "axe": "T5",
    "horizon": "3 mois",
    "destinataire": "e-commerce"
-  },
-  {
-   "action": "Mettre en place un suivi trimestriel simple : délais réels de livraison par rapport aux délais annoncés, résultats Nike, évolution du fret Suez et exigences européennes de traçabilité, et demander aux fournisseurs non Nike leurs informations sur l'origine des produits.",
-   "axe": "E2",
-   "horizon": "12 mois",
-   "destinataire": "gerant"
   }
  ],
  "a_verifier": [
-  "Statut exact de l'échéance du 6 décembre 2026 pour la commande automne 2027 auprès d'ACE : date passée au jour de l'analyse, aucune source de la période ne la traite.",
-  "Date de publication et contenu des résultats trimestriels de Nike annoncés pour la semaine du 12 décembre : position sur le wholesale, l'Europe et les collections (sources C uniquement).",
-  "Rapport de Moody's en source primaire : raisons exactes de la dégradation et part de la Chine, car les articles C et B mettent des causes en avant différemment.",
-  "Conditions précises de l'autorisation Amazon et de la remise de réassort à 5 % (documents ACE ou Nike), non couvertes par les articles.",
-  "Nature de l'opération de Sinner, durée de convalescence et tournoi de retour : le pronostic de Bertolucci est une opinion.",
-  "Statut contractuel Nike de Alcaraz et Osaka pour l'argument 'classement du New York Times' (sources C).",
-  "Lien réel entre les retards de collections Nike et le fret (Suez/mer Rouge) : aucun article ne l'établit ; la cause peut être l'allocation ou la planification.",
-  "Chiffre de 80 % de routage par Suez (Lloyd's List) et définitions différentes selon les sources (Le Marin, gCaptain, Hapag-Lloyd).",
-  "Pays de production de Nike concernés par le durcissement du SPG de janvier 2027 (DW) : l'article ne traite pas du textile sportif.",
-  "Contenu de l'article du SCMP sur les discussions UE/États-Unis/Chine et ses effets éventuels sur les droits de douane applicables aux produits Nike en Europe.",
-  "L'article CNBC 'Why I'm buying the stock now' est un texte d'opinion : ne pas l'utiliser comme fait pour le cours."
+  "Contenu réel des résultats Nike publiés le 17 déc. : aucun article fourni ne les rapporte encore, seulement des attentes.",
+  "Que la commande automne 2027 a bien été passée à ACE avant le 6 déc. 2026, et les conditions exactes (délais, allocations, remise à 5 %) : aucun article de la période ne traite d'ACE ni d'Amazon.",
+  "Ventes en Chine qui « s'effondrent » : formulation issue de titres de sources C (Boursorama, Zonebourse) ; chercher les chiffres chez Moody's ou Nike.",
+  "Le « presque la moitié de valeur perdue » de CNBC est une affirmation tirée d'un texte d'opinion : vérifier le cours et la capitalisation sur une source de marché.",
+  "Nature de l'opération de Sinner, durée de convalescence et date de retour : les titres C ne le précisent pas, et l'un d'eux cite Wimbledon de façon peu claire.",
+  "Contenu détaillé de la polémique Sud Ouest sur l'arbitrage et origine de l'offre de 13 M€ refusée par Stockholm (source unique C).",
+  "Les pays d'approvisionnement de Nike concernés par le durcissement du SPG de janvier, et l'exposition de Nike à l'écoconception UE (recyclé), non démontrées par les articles.",
+  "Périmètre géographique (États-Unis ou monde) des articles WWD sur les droits de douane et la hausse des prix des chaussures.",
+  "Effet réel du retour à Suez sur les délais de livraison de Tie Break : la cause des retards Nike (fret ou planification) n'est pas établie par les sources."
  ],
- "generated": "2026-12-16T17:20:02Z",
+ "generated": "2026-12-17T19:07:10Z",
  "model": "claude-sonnet-5-5",
  "window_days": 14,
- "n_articles": 50,
+ "n_articles": 60,
  "sources": {
+  "d9ec8238fa9c": {
+   "title": "Nike is set to report earnings after the bell. Here's what to expect",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lODRONjhINW9FcHpRenZGSE5ZVXU1d0lrd2dxX2ZNY2ltLUxheHdFTVFRSDVGQ0dDbUtERnFoM0MxZ0luVHFwVFA1WFA5Nld2U2NkQ1UzUEpZeUJuMjVqVW5GWUNkLUgweHVLYkNPONIBdEFVX3lxTFBJTlR4bjRNdkVOYmlDQTJPWkc2UEIyTUg3S09IakQ2X0Y1QnYwZHRWSTBiMnZFX1dYMmNXdlBRdlRFdVk0Z3RmeDM0U202ZFJXZjlTR3hVMVN2MmRSSjQ3RHFMdmo2c2tJWVRranZsd3ZaV1Ry?oc=5",
+   "source": "CNBC",
+   "date": "2026-12-17",
+   "reliability": "B"
+  },
   "f8a48547a7c1": {
    "title": "Nike has lost nearly half its value this year. Why I'm buying the stock now",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RaUVFM3NKSzdpTmt5YWJ2ZkFVX3VjV1lNR0ZYNzBPN1FyTVUyTjlZVTBfSnE1aWxpZWR0VzBYdW1tSmRFcS1xQ1I3RjJjOGZReEdjWlpCV0ktbEp2elhvbXhrNDhYUUhHYkNVZjdHX0hxdmhLbzE4?oc=5",
@@ -383,6 +392,13 @@
    "source": "cnbc.com",
    "date": "2026-12-04",
    "reliability": "B"
+  },
+  "10e57bd3b5e1": {
+   "title": "APERÇU : les résultats de Nike scrutés pour les ventes en Chine et les progrès du redressement",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMTB0X05JSkcxdzIxOHgzTmppZG14cjZGbGlUaGxZanUzcGhfeGFuS0FleG9mMDEwSTZWeXN0d2QwOVhyRmdtZVZQQmkzNGdRUTlnSFJXdVZCeUtwQTA0cS1UQzBONDJFdG5CcDV6QVUwOHdRSmxNVnBTUnJvejdOc0lKNXJvazM2Q25EN0lhY1VqVm9LMl9MaHdCMU1rNm9CWHJia3Voa0RoMW9BSGplSlV5LTYwV2xKVWsySmwwTUNuQS1tWC16dGlhTzhPaXd1N0xPU0RkMWE1X1JMaGZBMlhBdldJVlNkbEZVSXV1Smt0bkNQV2RZRWdYOF93ZlXSAYQCQVVfeXFMT2lKdG10YXMzWnI1TGdSMFN5SFV1RjhhdVI3WHcyS0k2dExIbHdreVpuZ1FmVFc4eUhXRjJlM1RTb0hFbTFzb2g3eFlwVEhLd1BxcHlwUDhZaWdFSWxRbGIxWHF4ejIzSWtnckstTGkyaS1LaDlEUVVWV0ZQVnc3NllOX2dMSGNXQnBmeGo4RDdNdm5yeEJBaEQwTHA5alFoaUN3cy1zS09EYjhsQmhxOGlubndlZU9oWTlDLU9PVVk3LWV6R0JuRDk0TTM2RTBEckIxU3ltTGUtS3JjckhkS0RuVmI5YnB1aUMwVkkzSFEyMWpESi1hNGVfYWtkbUZVTFdBOXE?oc=5",
+   "source": "Boursorama",
+   "date": "2026-12-17",
+   "reliability": "C"
   },
   "6f7cb8e24258": {
    "title": "Nike Faces Its First Earnings Test Post-Investor Day",
@@ -447,10 +463,24 @@
    "date": "2026-12-03",
    "reliability": "C"
   },
+  "1b5a7bd6001d": {
+   "title": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTNQRlJOV2ZrQzZ1YXFuSXQzUWFCX0VLdUZqN2dwS1U5TzA3LWhRYmYxVE9OaUZsQWVPY3ZmSHVhSzJXTndic2JpZWN4WjRVaFIyRXAtNmxzbTM3YkFwbXVwSEQ5cEtFSjQyTHptM1NZLUlXZU9zTkdMa3RMeWFwSnpuUWVBXzBnWUZRbWRsOE9jSVRyNjNkZUN4dmY4OEdpS0hyaGc4aVhXcW5Uc25WMlJlUWZCekk?oc=5",
+   "source": "Lloyd's List",
+   "date": "2026-12-17",
+   "reliability": "B"
+  },
   "4b670e2a6094": {
    "title": "EU tightens trade perks for poor countries from January, with faster withdrawal for grave rights abuses",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTmtFSl93Zi1fWVg4TnVxdUNYdlBOWUVES3ZoNlgyV21xeHNoeTBXWndtd3BBeHJmR1V2c0RFa3oxSm9fbmUxT1BLVktESnJ1SlUtc0E2NnBCWlVYaHRnQTVJQTE2RlhEbHI3RTZ2RXFaN1RIZzRxWEU2X3pYRVo5QW1GSHpBeUVYRFHSAYoBQVVfeXFMT2JkS2lhbHQxQjd4Q2l0eHNyb0FGN1A1RzNNVHNKUC1HV3J3eFl0NmFLRmQ2bHBQdVgwTUtjdHFyNUpqUGVwMUJ0dUtiT04wMUdDMlFVYlF3Z0FoY2tiTmdFcG4za3RLWlNYQ2JIUWZSMVEtTnA4MWFPbml5VUJCRW5uNDktVzRYSklB?oc=5",
    "source": "DW.com",
+   "date": "2026-12-15",
+   "reliability": "B"
+  },
+  "e2465c38f32c": {
+   "title": "« C’est une personne très politique » : Arabie saoudite, critiques, influence… Tout comprendre sur la polémique visant deux cadres de l’arbitrage français",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPTjY0LXRYalhobEpzSmZnUEpiSFd1TDE2VE1iNXpkZFhkMnJnRXhobnhlSjNITm9TelpMeHh5WmgwM3JuUjNLWGJCWVVGT0tKVjB2di1QV1pXZ2RBU05tSGRRbVRKRWNIa2s4aGRxOFQxM0Z3ZWw4S3NwOXc5eDUwLUlUQXNaNGNJVDkyNnYyWml4b0FmbXRkaFlXNDAtSmJmQmVQUGIycjhuQVg4bGhua2J6ZTFjQUFxLVZZVTJtUG1FcEJxcGhJQlJ3NDRuM0hvYmdfN2NFTDA4bkk0cUxWbVRpMjNwbU5CNzZKaWJjbU1pZlNHdFdaQjhiY2haNjZ4WlY5cHkwUVpqSDNLaVh5SmdCVW5MVUdqT3J6M2JBSlVBM3RnTG42ZUQ3QjU?oc=5",
+   "source": "Sud Ouest",
    "date": "2026-12-15",
    "reliability": "B"
   },
@@ -489,6 +519,27 @@
    "date": "2026-12-08",
    "reliability": "B"
   },
+  "41876b351f5d": {
+   "title": "Carlos Alcaraz, Jannik Sinner et les autres : Comment le Masters NextGen a imposé sa crédibilité",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNN0NWNDBjaVBva3lTamhLTGdoM2tyVkNBMHM0enRaMGpSTW1McHNqZktwdGNGYlJTZGp2VzZWZ0hEWE1ySU9PdkZxa2JwbWx6QlFtUjlYUWlXckxQaDJwRVlTaW9ENzJQOU9tMGcxMC1SNUlvb2pDcUd1MHM4ejRjTXlHTTVVMmQ5TGFEbHVoQVhpdzNZcHlCcy1STjlRcU5meE9yd2l5aVFNRlJuTDVad0NJRjhIZzFpbm1KdVNacVlwVElvM1dKRFZmRzNwTFBwUTNudWhrLXhENTNmTzN6VlRiMA?oc=5",
+   "source": "Eurosport",
+   "date": "2026-12-08",
+   "reliability": "B"
+  },
+  "cc05d10804ab": {
+   "title": "EU clothes industry faces ‘silent crisis’ as Chinese imports flood the market",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeWJnamlMRnNuREw3b0ZlazM2clkzY3NTRWQ5T2xEejU3NzhfNEFfRS1VRUNjN2ppWlBpeXIyZjlMel9HQlVaVmhONVA1QlNQcmJIeElzYlZjMXF0a1lIa0swY1g1VEFqOE11U2VGYm53WjVlTV9EQXVhckdJT0w2T2pSdEg?oc=5",
+   "source": "Financial Times",
+   "date": "2026-12-08",
+   "reliability": "B"
+  },
+  "e70b2eaff701": {
+   "title": "Djibouti, carrefour stratégique de la Corne de l’Afrique, grand gagnant de l’insécurité en mer Rouge",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVVhlZHZBOW9NVFNvX195eHAxak05Rk4zelRRS21kNXgzeEhRYXpnajRVVWNiOG5fX1J6M3NmaXFsT3I1WEZHenBWVkVySnRMYTA3YWd5M0ttZkdKRzQ0VkJubk5HYXNjeDB1eXN0Wkk3SnlaVmd4empTRVhPZjVYTzNDVE5RQmp3dlV5OGkxV3JlRnZyMjl6TTZzWmNtd3J2SElWQnhVRE9fVkN3YVh4djJ2dGF5aVZEX1A4?oc=5",
+   "source": "Le Monde.fr",
+   "date": "2026-12-08",
+   "reliability": "B"
+  },
   "7aa7d3fe70d5": {
    "title": "Banned Chinese Cotton Is Lurking in US Drugstore Swabs, Tests Show",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcFlhb2g2bklvM1dmXzJfZlZXNHV3MFFkSlhkd053RjhyQTlUQmNpOENkaGhuVXB4ZmhoVTBwcFJPVUZaSWc5U056Y0Q0ZHpXVzlja0kwVUtjWDRUMUVCY2xFZG8zRUdYU0o4bHVqTFZ6d3VCZzctQzVZYnVGbTVHem4zMmZoYXlqTlRXd1Z4Q3pfbE0ybHVNQXJGR0JlaGNva0p3bVZ1WmNUc1Jsb09wZ0NHazlGUloyNm9IWVVZbw?oc=5",
@@ -503,23 +554,51 @@
    "date": "2026-12-05",
    "reliability": "B"
   },
-  "2a70c341f557": {
-   "title": "DÉCRYPTAGE. Le canal de Suez de nouveau emprunté par la plupart des porte-conteneurs met les ports sous pression",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSlNOT1ZwZDQ1bDV2V3NCYWxJMUdVME96YTdfUkhkV2thR0pDdTBjbnA4cW41MXJFcTZIelRpQ3RqT2FMVm9FS1BpdFB0V3lVbkxpazk2TXhHempSQ2ZPdjNMNnFlTGJlZ3RtSG1Vckd4THdGODl2S1Bfa3FwVmdpaTk5OE1UcHJfVmEzXzl1eHNUMlV3SWZnTjA1RFZZQzZibW5GYmJjRllyT29zU1VJX2tRRGh1Y2FDdWxQWktpX3ZKQWNPZWVLMzhoblhLNW96eEVyNFlVV3RjQUI4YjI4M3lCTnhXOGVoRlZPRllYb29ySklHcWJtazgtYUo5MHNveU4zQjJWdEhxel9UTmJQbERHYm9WTGpI?oc=5",
-   "source": "Le marin",
-   "date": "2026-12-03",
-   "reliability": "B"
+  "65200481dfd1": {
+   "title": "Nike doit prouver ce soir que le creux est proche",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb3ZicDBGWE9pTUM4bVN5cVlwMGZmRGM5LUhJVkFEQkVEZnlpMjVlSFFvR2V3NWpLNURBWi1ZOF91Q0xnb0tMellhc3BKdU1idkFtSWZzeU5OdlgtdE9qZzc1REJSVFFCY3NhdFZpb1RHbHJxT1ZnWVhVd3Zld2tvVnR5T0pROXdvTmtTYWt1cDVhU19qWGhQalFRUXFlangwamVSbmFXVUVoTDZrMVE?oc=5",
+   "source": "Zonebourse Suisse",
+   "date": "2026-12-17",
+   "reliability": "C"
   },
-  "b09e41762294": {
-   "title": "EU and US revive China talks with roles reversed under Trump",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDVIcEpvR19zM1I0Z1ZFQUlTZzB1Rm90UUF2NTlXdHBQOTFVblg2TEFOWlZvTzFUSHJkR25nMUxkRURDX0dCX3BVSFhadGhfLWhmWWoya2VwcGR4NkhxbGtfWW94a2VwTWJzcHVRWmh5ZXBObU9Hb0s3VUlyQVFKcWhTM3hOVExOQ290ejhNd2VsVXB2NDRqU3JLZWpKQzNhTEJGMExoNUN5WGpEcnBGU2RUNNIBswFBVV95cUxPSzQ3MU1DRThYS0lMckIzSzh3YmxCQnZEMl9oTDJPS1plaUY5VTNnNnc2STJmTHdPc2prYmJLc050MzFyb2Y2VERZc1RSYzVQblUyMW1zMmg2ck1laDFUUlBaODM0cm1LQ0lMZENqNWdHMDdrZ1diZTFYb3NUS1E0WGxlTDZzUzk2aFZ3LTRibmNGTmhqQnV3NkFmSzNaLUxGdXo0SFJTNjExOHRLRlRwaWZkUQ?oc=5",
-   "source": "South China Morning Post",
-   "date": "2026-12-03",
-   "reliability": "B"
+  "c7051a27ff79": {
+   "title": "Saudi PIF invests $49bn abroad in 2026, Al-Rumayyan says",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFFMaWFRX3BGcUhmN2dtUGowcGloeVVhelNCYzczQzhqX3V1aGo3ZHZrTDJfLWRzZnlDYVNyRHpScWpxbXE2M2puRjJtb1JiM01sSXA5Q2ViOVVVcjJVVlpaOElOSlJXWDZrUVdEZUZ5ei1DQ3NZNFU4OHdEUjhhNTN6XzVoM0JVZi1rZ0RWckxyMHlNemt4eXFuQUw?oc=5",
+   "source": "Arab News",
+   "date": "2026-12-17",
+   "reliability": "C"
+  },
+  "92e20fb72d5a": {
+   "title": "ATP - Stockholm: Le tournoi a refusé une offre estimée à 13 millions d'euros",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0Rld3l1YVhzRmw4OGJLckhTRUhNejd1TUViMEM4X2xQQmRLQjMxUnVpMVZ1aG1kcEVQTzFhSmJPWlRGUmlybHpOTU1mNHk0dDlJQXZIRXZPZ2E2Ri1nZGFBOFI0V3BrbXFueHgzV2VxRkRyR3FGdy16bkxlcERmSklvUzA5SVUwNGptNEQ3Q191TDA3M204WWFmUXJlRGx0aElBNlNDYVpERUNlSXhEYTJ0djRRT20t0gG4AUFVX3lxTE1PVng1Z3ZKWnBvOGpnUWVNM1I4d0dIbzZxQzhqcWExdE1HcS0yNkNHVU04bm9hejM1Q3FDTnk0aGJfRmhuRFRzS1FOaEpRUTlLVDFpd09tOURlOHNZQTlyaUEwR0hXUHBraXh2VENwbWhhWVBFZnRxS3g5d2FjRkZ4N2tIamJUUlduaHpIdWRUSkFreVg3NG5KNXdHMlBOaUhfRnN5NHdmdks1QWhYTkVnR1E1QjZwdjQ?oc=5",
+   "source": "Tennis Actu",
+   "date": "2026-12-17",
+   "reliability": "C"
+  },
+  "3341ea39c39c": {
+   "title": "| EU Ecodesign: Can brands secure scarce textile-recycled polyester?",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSWVDQ3M3WWZUa3VrSmFVbFhFM3JFOHlTVC1TS1VHTEE2eWRuV3dMYndBU0wzU2tRSEdDRUxFRjZqaFBJdUdIR29zbEpReFkzVWNDQlZPSGJJOHVMcDBwTnJRZFkwNUF3S3l3dlFMR0dfeFNoQl9PblhZTmVSa0dBdzliSW9KVkI0ZmgxMW1LeXR6ejhoTzZhNExuM19vNDhkNlRQUzlCNkpOWVhqa2l2d0JjQS1KNlBXSDlzNEY2Rm1SSm5od0VGbVQzRjBCcVhYbGdaTHVJcERtbEYyQmZzUUhnQUp5R0w5TTcxUkFB?oc=5",
+   "source": "Fibre2Fashion",
+   "date": "2026-12-16",
+   "reliability": "C"
+  },
+  "0bc77662853c": {
+   "title": "News Return to ocean services, post Suez, a threat to air cargo",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVpqcHJhMVkzN0JPclJ0OXlkendDbFYzVktUdnNaY0JHVE9GWlVRdG9CZkUyMVlTODc3X0ZYRlAxY0x4cnFtZVJSR0tXYWN6a0ZWZnNXVVV2UXRKUXFMZDZrMnczN3V1TVpjRmJsdFVXV21zbTQ4SzJyd2ZRQjZpV0tkdFVkX3pi?oc=5",
+   "source": "The Loadstar",
+   "date": "2026-12-16",
+   "reliability": "C"
   },
   "0ade134e22c9": {
    "title": "ATP - Barcelone: Carlos Alcaraz va retourner sur les lieux de sa blessure",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXF3c2ZpM0toNWJYS1FDV3dRajRDYld6RG9zUlAtM0xsWG9hdmpwOHlOOXlJS0Z6NDVRX2lSR0x3OHZGTUZmaHU4UWh6a0JLeDFrRHVuMDlqcGtDbXFEVGpnOGcwNzY4TFliQjJVeXNLbTJHbllTSUpKV3VVaEd4OFlFZFktUElya0tJbVJob3BJT1BuS08teWh4aGtuY2VFUHVYRnlPMm0zazFUcjVueEpSVFPSAbQBQVVfeXFMTVZMNFc1bkNlbUotb2g3TGcxV0s5cDJ6eDNMVXU1bEFIVTMzQl9KaExMVF9hb1hqaHZuY3RDaWZNZS05OVhrem9lYlN4aHpTeF8zcHp2QUd6ZWhTd1VJRTBnZXdoQU5ReVBqX25MbW1HMUR6RUNpZVZTenItNWVKdHB2VktLUnNIYTVVaUQ5aVpsZnliMEhhN2RTdXItbndtYTRDYnpvWVZIQmM3cnZqeFBLSWJB?oc=5",
+   "source": "Tennis Actu",
+   "date": "2026-12-15",
+   "reliability": "C"
+  },
+  "5a479075e84d": {
+   "title": "ATP - Barcelone: Carlos Alcaraz va revenir sur les lieux de sa blessure",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOEhNb0taRWJ4MHZuT3BkRHpNWVV6dVJBMURSQ3VCaG1fZGxRbXl3VEI0cktsSExZYnpxTXdWRmRlZlN3QTk1dXFjY3V1U05PR3RTeHhDRjdoYUNuWWIxcHR6MHRXSkM0YTFOWWxoSFgzQ1BwbFAxSlYxMXg1SUk2NFh3X2VpOXdLak16cnRFeDh3al9DdXZfSUhvSm1VOTJhR3g1QTF0S1k3Vmk2TkhGbmxn0gGyAUFVX3lxTE8zSXFRMzhNSTlXMEFCY0tkWVZYVnVKNHdMdld6eV9Ia0hrTEtZR1JjSXR1MkpVazFHclBWWFZSc0VSNFBuN1Fua25Hdmdoa3FWYkw2WTBiR2I2Wk44NmpnWW95SXRGdjhXYngzc3hFc2VmLWszdDJCSEV2b1VtOUpnRlpGSGhWTnM4WWY5N3RQTVFUUHNvVnpsOXZMUG5rRmxyQ21Hcm9PQWFQckIzVmtNNlE?oc=5",
    "source": "Tennis Actu",
    "date": "2026-12-15",
    "reliability": "C"
@@ -704,13 +783,6 @@
    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTG5UV0cwbE5GWlhDUC1yMWw1SUhmbWJtbXNScGlSeTVXYV9tMW5NdDlIcDByZFVveXEtc3oxVm1jdXVZVUlxdERqUjVLMXJqdi1NcjZjQzJ2TVhlZlAyaXNob0tVZXROOXBFUVlVU2ZnSnhzNjZ1ZjRoaUdqUTh2RXNxYUpoWTBoZlRWSkNER0pselNqVVF6b1dnZzdfZ0M0MGtETnZRZmh4dmkxdVpCM0ZjeWVDNUl4eXB2YkJIRlBmNHlick1zODBtOEhGOGMxMG83WVFqcUhSY0UxeG01d19lMV9LTFIwOEpIYnAxamJ1MXpZVWJwVjJTa0FGSDZoNnRJeGpiNlAzSVhaQjl3T2RsajlxMWRTUWF3bll3Y9IBnwJBVV95cUxOTG5UV0cwbE5GWlhDUC1yMWw1SUhmbWJtbXNScGlSeTVXYV9tMW5NdDlIcDByZFVveXEtc3oxVm1jdXVZVUlxdERqUjVLMXJqdi1NcjZjQzJ2TVhlZlAyaXNob0tVZXROOXBFUVlVU2ZnSnhzNjZ1ZjRoaUdqUTh2RXNxYUpoWTBoZlRWSkNER0pselNqVVF6b1dnZzdfZ0M0MGtETnZRZmh4dmkxdVpCM0ZjeWVDNUl4eXB2YkJIRlBmNHlick1zODBtOEhGOGMxMG83WVFqcUhSY0UxeG01d19lMV9LTFIwOEpIYnAxamJ1MXpZVWJwVjJTa0FGSDZoNnRJeGpiNlAzSVhaQjl3T2RsajlxMWRTUWF3bll3Yw?oc=5",
    "source": "Boursorama",
    "date": "2026-12-04",
-   "reliability": "C"
-  },
-  "a62e1e94de08": {
-   "title": "Hapag-Lloyd Plans Full Suez Comeback in Q1 2027",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVd0VVpPRzFPbUNqS2dLRXJvSEtZTHhPbWozNElVenpVUC1NdlpyQkFBYk1xQzhZUDZjV3h0VUtNa0Z2Y3ZHYlJhZ3BBR1hsWFFEc2pTRzV6SURUdFI5amhxUXZXSWROa2c0Z3pER0VkcVNFNEhnUGJTbEZJQnBhSEJGakxJSjVNSUNuOTdLaE1UNk56anUxTFppZ1VKVVhoT1BpSmI5TjdaYWpzV1FhTGdDY1AtdktleGtaczZn?oc=5",
-   "source": "WWD",
-   "date": "2026-12-02",
    "reliability": "C"
   }
  }

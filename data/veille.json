@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:05:31Z",
+ "updated": "2026-12-17T19:00:11Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,151 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 11,
-  "feed_errors_last_run": 1,
-  "rejected_last_run": 374
+  "added_last_run": 8,
+  "feed_errors_last_run": 0,
+  "rejected_last_run": 370
  },
  "items": [
+  {
+   "id": "760d1e3d2537",
+   "title": "Beach tennis : avec l'équipe de France, la Toulousaine Lola Barrau monte sur le podium de la Coupe du monde avec la médaille d'argent",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMW9yRldtLXdodEtBVlgtMVV4OGtRTlhpMXJKVG53UVZNWF9YTlFqbE1yNlRwcDhpVWNDalhBbkxobTB1cHdsN0xJcEpHS3hZTEhVYjNvcmgySk5VUUM4RkVkX0JtYlAyMllQMDVyaFF4OXNrT3JRS0lLN2xOam82dHRPZFltNmVVTjRYMG54X2Y2QTVkNHBuQlZHcmRFSW1QZExHbGhoSmpMdVNLd2lXY05qVkZVcWRCR0lSOVE1R1FWcnNiYlRqbmNMUGtfeW1HRFNKY0wwSmV6WmVuajVzZGRLZm5uOEsyemMzeC1ITzZSMnJQbW94Q2VoTEk4LUQ0U2F5TmZHSUs?oc=5",
+   "source": "ladepeche.fr",
+   "domain": "ladepeche.fr",
+   "date": "2026-12-17T17:36:00Z",
+   "first_seen": "2026-12-17T19:00:11Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "T5"
+  },
+  {
+   "id": "10e57bd3b5e1",
+   "title": "APERÇU : les résultats de Nike scrutés pour les ventes en Chine et les progrès du redressement",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMTB0X05JSkcxdzIxOHgzTmppZG14cjZGbGlUaGxZanUzcGhfeGFuS0FleG9mMDEwSTZWeXN0d2QwOVhyRmdtZVZQQmkzNGdRUTlnSFJXdVZCeUtwQTA0cS1UQzBONDJFdG5CcDV6QVUwOHdRSmxNVnBTUnJvejdOc0lKNXJvazM2Q25EN0lhY1VqVm9LMl9MaHdCMU1rNm9CWHJia3Voa0RoMW9BSGplSlV5LTYwV2xKVWsySmwwTUNuQS1tWC16dGlhTzhPaXd1N0xPU0RkMWE1X1JMaGZBMlhBdldJVlNkbEZVSXV1Smt0bkNQV2RZRWdYOF93ZlXSAYQCQVVfeXFMT2lKdG10YXMzWnI1TGdSMFN5SFV1RjhhdVI3WHcyS0k2dExIbHdreVpuZ1FmVFc4eUhXRjJlM1RTb0hFbTFzb2g3eFlwVEhLd1BxcHlwUDhZaWdFSWxRbGIxWHF4ejIzSWtnckstTGkyaS1LaDlEUVVWV0ZQVnc3NllOX2dMSGNXQnBmeGo4RDdNdm5yeEJBaEQwTHA5alFoaUN3cy1zS09EYjhsQmhxOGlubndlZU9oWTlDLU9PVVk3LWV6R0JuRDk0TTM2RTBEckIxU3ltTGUtS3JjckhkS0RuVmI5YnB1aUMwVkkzSFEyMWpESi1hNGVfYWtkbUZVTFdBOXE?oc=5",
+   "source": "Boursorama",
+   "domain": "boursorama.com",
+   "date": "2026-12-17T17:24:00Z",
+   "first_seen": "2026-12-17T19:00:11Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Les résultats Nike scrutés sur la Chine et le redressement peuvent influencer la stratégie de distribution et les priorités d'approvisionnement de Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "6021e66c1a46",
+   "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWVo0UVBVVWU3aGJucE82T2tXUG4xZE1RbURxS2d4bXJPX0Z5Yk4xb1ZuX0dxekpEZFNSZWx6NHFpSVlscFdDdE5kb1d3ODdnWEoxZlpSazIzNExBdXcxazVVLWt0OEUwY3RYbzlaR21XaF94Z1BGQWNBVGhCYmRsaElKUDVKM2ZHQnhNLW9UX2RzOUhwbFBkSDZsOFpHaDBYdTRTU01rVGg2ZmxrZ3BrQW40Yw?oc=5",
+   "source": "Retail Dive",
+   "domain": "retaildive.com",
+   "date": "2026-12-17T17:17:23Z",
+   "first_seen": "2026-12-17T19:00:11Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "Nike tariffs",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Pression politique américaine sur les distributeurs liée aux remboursements de droits de douane : contexte tarifaire dont l'effet sur Nike reste indirect pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
+  },
+  {
+   "id": "3d33c90fc051",
+   "title": "Open d’Australie. Suspendue pour dopage, Marketa Vondrousova encore furieuse d’être interdite d’accès comme spectatrice",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNU44djZxeTQyTTZKcHVOOGJ1ZEd1OU55RFU5M0tIMWNEY0VUN21uV1EtOU9UOGRRd0h1QXhKckdfbDhULS1JY1hjM0RFLWRpaHFtcmhoSS1XTDlLM1IzRVp2X1JUdk95R2diUDhVa292c1pPOE45R0ZFRHRQTzlPTExSMWtJQVdQVkNEZ3ZCY3ZjX1JvRFVsVGZxRFo2cm5sMXdHSXRma0E3N3VFNlZYOGpMNUdJUWpxaEFYdV81enBiVVp0TWpmR0pxLXpFWXhYWmxmU1pmX3pzMUo0UGFHRWMwLUo0TklZWGl3RW9aMkdmdGNMRG8wcHpPaG1sRjJ0SmE4U05jdXpRQ0xvZDdud3AyblAyRWU4V1A1QU9iZm1SZw?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-17T17:00:22Z",
+   "first_seen": "2026-12-17T19:00:11Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 6,
+   "signals": [
+    "suspendu",
+    "dopage"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Affaire de dopage relevant des règles antidopage du tennis, sans lien direct avec Nike ni avec les ventes de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "d9ec8238fa9c",
+   "title": "Nike is set to report earnings after the bell. Here's what to expect",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lODRONjhINW9FcHpRenZGSE5ZVXU1d0lrd2dxX2ZNY2ltLUxheHdFTVFRSDVGQ0dDbUtERnFoM0MxZ0luVHFwVFA1WFA5Nld2U2NkQ1UzUEpZeUJuMjVqVW5GWUNkLUgweHVLYkNPONIBdEFVX3lxTFBJTlR4bjRNdkVOYmlDQTJPWkc2UEIyTUg3S09IakQ2X0Y1QnYwZHRWSTBiMnZFX1dYMmNXdlBRdlRFdVk0Z3RmeDM0U202ZFJXZjlTR3hVMVN2MmRSSjQ3RHFMdmo2c2tJWVRranZsd3ZaV1Ry?oc=5",
+   "source": "CNBC",
+   "domain": "cnbc.com",
+   "date": "2026-12-17T17:00:01Z",
+   "first_seen": "2026-12-17T19:00:11Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike earnings guidance",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Les attentes sur les résultats Nike peuvent éclairer sa stratégie de distribution et la trajectoire de croissance sur laquelle Tie Break doit s'appuyer.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "2f360f7c7591",
+   "title": "S&P 500 - Les actions à suivre jeudi : secteur de l'IA, Micron, Strategy, Lennar, Nvidia, Nike, General Mills",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWHJFQm5MSUR5LWhaOE9sVGQzMV9HY2pVQ1BEV01sVW9jQVppRkZodThNVkh0SU94aG1FZXdQUjhxZHFRcXBPVktselQ3QWVKejV3RWxsdFM4Q2YtT3NJUmZNemVRei1oUDNoWW5QLTd6c0FDOHYtSC1jd3dJOGZGS2E0LXVOakVtdkdtS0t2VkZwdFRoUk9VTy0tbGl1Q3dBODJQcWlNckh4SGhkLTk2czhYaXRQU3BNNTFLcER2dWYzazBfbFkwY1BMSy1RWWUzUXNDSWRwYnBnbmlzY2xFTzJxa08?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-17T14:49:46Z",
+   "first_seen": "2026-12-17T19:00:11Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Simple mention de Nike parmi les valeurs à suivre, sans élément opérationnel exploitable pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "1b5a7bd6001d",
    "title": "Red Sea attack lifts container futures, but oversupply still clouds 2027 outlook",
@@ -395,6 +535,30 @@
    "ai": {
     "r": 2,
     "impact": "Retour d'Alcaraz, athlète Nike, sur le lieu de sa blessure : récit de reprise exploitable en vitrine pour la marque.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "5a479075e84d",
+   "title": "ATP - Barcelone: Carlos Alcaraz va revenir sur les lieux de sa blessure",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOEhNb0taRWJ4MHZuT3BkRHpNWVV6dVJBMURSQ3VCaG1fZGxRbXl3VEI0cktsSExZYnpxTXdWRmRlZlN3QTk1dXFjY3V1U05PR3RTeHhDRjdoYUNuWWIxcHR6MHRXSkM0YTFOWWxoSFgzQ1BwbFAxSlYxMXg1SUk2NFh3X2VpOXdLak16cnRFeDh3al9DdXZfSUhvSm1VOTJhR3g1QTF0S1k3Vmk2TkhGbmxn0gGyAUFVX3lxTE8zSXFRMzhNSTlXMEFCY0tkWVZYVnVKNHdMdld6eV9Ia0hrTEtZR1JjSXR1MkpVazFHclBWWFZSc0VSNFBuN1Fua25Hdmdoa3FWYkw2WTBiR2I2Wk44NmpnWW95SXRGdjhXYngzc3hFc2VmLWszdDJCSEV2b1VtOUpnRlpGSGhWTnM4WWY5N3RQTVFUUHNvVnpsOXZMUG5rRmxyQ21Hcm9PQWFQckIzVmtNNlE?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-15T14:46:00Z",
+   "first_seen": "2026-12-17T19:00:11Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Retour d'Alcaraz, joueur sous contrat Nike, sur le lieu de sa blessure : visibilité de la marque et effet possible sur la demande en produits Nike.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -7533,6 +7697,29 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "ccbb6780bc05",
+   "title": "Sinner at risk of missing Australian Open after confirming knee surgery",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNajlUR3htMThuVmg2R05jRmdOMWN2bHh6TWx5U3JyWFFuakxLZG1NS3NfaFlacDVMajF0eWUySG1vVzhjUjNjVnVPMUhCV1BpQllQRWswMTRDNE1XMEJqeHhZZDFSUktMMHVOYVFtd3Y5LXQ3a1M2ZkxYcWZzeTRXU1Z6N0R2dEg0aGpERDRWNVYwMDgw?oc=5",
+   "source": "AFP.com",
+   "domain": "afp.com",
+   "date": "2026-11-24T08:00:00Z",
+   "first_seen": "2026-12-17T19:00:11Z",
+   "axis": "T4",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Blessure au genou de Sinner (Nike) pouvant le priver de l'Open d'Australie : risque de baisse de visibilité et de ventes de ses produits en magasin.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "9b36bc113844",
@@ -32044,5 +32231,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-17T13:10:54Z"
+ "ai_updated": "2026-12-17T19:07:10Z"
 }
