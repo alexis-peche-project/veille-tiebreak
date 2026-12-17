@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:04:56Z",
+ "updated": "2026-12-17T05:52:25Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 7,
+  "added_last_run": 5,
   "feed_errors_last_run": 3,
-  "rejected_last_run": 371
+  "rejected_last_run": 374
  },
  "items": [
   {
@@ -309,6 +309,29 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "92a50c8f7a56",
+   "title": "Nike fait revivre les années 2000 avec ses irrésistibles V5 RNR à prix canon",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRzlsa056aTRla0lNeTVYdlB5UUFZV0s5U1Z1dGxIc2JwSEFjLVpMWldnZzRzNjJaZkY2UDRwaXYwWTY2X2lKTWdPd1pzZlc2ZzJ4YWRJenRVcllYQlpGYWpPRjc4dzVLU3ZYNFZnQkdGMGExZngyc3dvU2NkcEcyNDR2amNmX0JFVWdYODdNMzFzaEktalhTYW1jcXJwbnN4NjJqbzZPTzFCcEJCLUlzZEJSRW9ZbDhsaUZGOVNMOWRNc1pmTXF2ag?oc=5",
+   "source": "20 Minutes",
+   "domain": "20minutes.fr",
+   "date": "2026-12-15T07:27:00Z",
+   "first_seen": "2026-12-17T05:52:25Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Lancement d'une sneaker Nike rétro à prix contenu : indice sur la politique de prix de la marque, peu transposable au tennis et sans lien direct avec les ventes de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
   },
   {
    "id": "dbc31caa48ac",
@@ -2002,6 +2025,29 @@
    "axis_original": "T5"
   },
   {
+   "id": "41876b351f5d",
+   "title": "Carlos Alcaraz, Jannik Sinner et les autres : Comment le Masters NextGen a imposé sa crédibilité",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNN0NWNDBjaVBva3lTamhLTGdoM2tyVkNBMHM0enRaMGpSTW1McHNqZktwdGNGYlJTZGp2VzZWZ0hEWE1ySU9PdkZxa2JwbWx6QlFtUjlYUWlXckxQaDJwRVlTaW9ENzJQOU9tMGcxMC1SNUlvb2pDcUd1MHM4ejRjTXlHTTVVMmQ5TGFEbHVoQVhpdzNZcHlCcy1STjlRcU5meE9yd2l5aVFNRlJuTDVad0NJRjhIZzFpbm1KdVNacVlwVElvM1dKRFZmRzNwTFBwUTNudWhrLXhENTNmTzN6VlRiMA?oc=5",
+   "source": "Eurosport",
+   "domain": "eurosport.fr",
+   "date": "2026-12-08T08:00:00Z",
+   "first_seen": "2026-12-17T05:52:25Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Le Masters NextGen renforce la visibilité des jeunes talents, dont certains sont sous contrat Nike, et peut soutenir la demande en tennis de compétition en magasin.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "6e783d674c4f",
    "title": "Après la terre battue et le gazon, et si on pouvait jouer au tennis sur… des coquillages ?",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQXhpNmVzVWhRU1pLZUlLdnJrVjlkWXdFTi1FMHlRZzRqLXYwOEFxTVgyd1pLUjJQRlQ0WlBNRkdMU1BFZ201dkxxRE50ME91b2ZrNkdhNGNuaWtZYmN0SGR1TmpibllMelFvc0VyUjYyRUVVdHpxdFZyQ3dBcHFPVzFQMmE3dTNwUTBuSTBOcEFaSEVnSjNkbDktQ0RqQ3ZyU2hnLV9ZNW1qczRQbGZ2MExHQS13a2tHU2dXUEstMFlIdmt5UkY1RnBWbm1xa0RqQ184TjlycmY3VUZCWGVUcWd6eFBxd2tjamgtNHM0elhYNmhDa3hSd0pzVlNkeG1UOUpXNXZZQXM?oc=5",
@@ -2045,6 +2091,30 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E1"
+  },
+  {
+   "id": "e70b2eaff701",
+   "title": "Djibouti, carrefour stratégique de la Corne de l’Afrique, grand gagnant de l’insécurité en mer Rouge",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVVhlZHZBOW9NVFNvX195eHAxak05Rk4zelRRS21kNXgzeEhRYXpnajRVVWNiOG5fX1J6M3NmaXFsT3I1WEZHenBWVkVySnRMYTA3YWd5M0ttZkdKRzQ0VkJubk5HYXNjeDB1eXN0Wkk3SnlaVmd4empTRVhPZjVYTzNDVE5RQmp3dlV5OGkxV3JlRnZyMjl6TTZzWmNtd3J2SElWQnhVRE9fVkN3YVh4djJ2dGF5aVZEX1A4?oc=5",
+   "source": "Le Monde.fr",
+   "domain": "lemonde.fr",
+   "date": "2026-12-08T05:00:14Z",
+   "first_seen": "2026-12-17T05:52:25Z",
+   "axis": "E2",
+   "lang": "fr",
+   "query": "mer Rouge conteneurs Suez",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "mer rouge"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "L'insécurité en mer Rouge pousse le fret vers des routes plus longues et incertaines, ce qui peut prolonger les délais de réassort Asie-Europe de Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "c1e2f46f7375",
@@ -3162,6 +3232,29 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "052840923a40",
+   "title": "Next Gen ATP Finals 2026: Draws, Dates, History & All You Need To Know",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZGVIb1NNQnp3b05UOHNpWTczUTMzUVVFQ3pzWjNwLVRvUHJYQ0YzOGF4blRBeVRDcjdkNVVMUTJiWTlPNDdZYmlFZUl5R2o4cTdGMGJXQVY1VFBfbzc3VFlObnJjZ3l0TGNPcFc4T3BJYkpvOEJZd1l6U0FSRHd2aEs4QTY?oc=5",
+   "source": "ATP Tour",
+   "domain": "atptour.com",
+   "date": "2026-12-02T08:00:00Z",
+   "first_seen": "2026-12-17T05:52:25Z",
+   "axis": "T4",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "A",
+   "score": 3,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Information logistique sur le tournoi des jeunes (dates, tableaux) : contexte tennis sans lien direct avec les ventes ou l'approvisionnement de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "83860667b210",
@@ -10375,6 +10468,28 @@
    "ai": {
     "r": 1,
     "impact": "Financement d'un constructeur de véhicules électriques lié au fonds saoudien PIF : aucun lien direct avec le tennis, le matériel ou Nike.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "b7db2acae657",
+   "title": "Masters ATP : Alcaraz tout proche du dernier carré après avoir écoeuré Medvedev",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOHNJdGJNa0xnbmlBZUxQVmRnVHVMX2FEbDUzX2JveXYxbzg1dktzY2JtWl9UczRLaGNYemxPYVk2Q1JnZVVPV1h4Zm1GWTFDTlBZUmhtVG55am5IWmdxT2I2ZFN3YUpSbGpkamdwdE5ZaU1ZbGlNcjJ1U2Jxb0YySF80c0tWNVp6MVlvWHpmNHBwN3RrNlBwdVlYUXlwZFdibUN0VnNCRWlTbndNMEJwSTZtZm90eE5DVnQ1UGdLeE5KekN1SEYzaTA0TVBubVJIVXljRk4xUWpxVEhhcUgzX1NlZGlHN2s?oc=5",
+   "source": "France 24",
+   "domain": "france24.com",
+   "date": "2026-11-18T08:00:00Z",
+   "first_seen": "2026-12-17T05:52:25Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Une victoire d'Alcaraz, joueur sous contrat Nike, soutient la visibilité de la marque auprès des clients de Tie Break, sans effet direct sur l'approvisionnement.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -31681,5 +31796,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-17T00:10:05Z"
+ "ai_updated": "2026-12-17T05:57:35Z"
 }
