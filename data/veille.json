@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:14:29Z",
+ "updated": "2026-12-17T00:04:56Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 12,
-  "feed_errors_last_run": 4,
-  "rejected_last_run": 359
+  "added_last_run": 7,
+  "feed_errors_last_run": 3,
+  "rejected_last_run": 371
  },
  "items": [
   {
@@ -77,6 +77,30 @@
     "r": 1,
     "impact": "Fusion annoncée entre EA et Savvy, fonds saoudien : signe de l'influence du PIF dans le sport-spectacle, effet direct sur Tie Break limité.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "0bc77662853c",
+   "title": "News Return to ocean services, post Suez, a threat to air cargo",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVpqcHJhMVkzN0JPclJ0OXlkendDbFYzVktUdnNaY0JHVE9GWlVRdG9CZkUyMVlTODc3X0ZYRlAxY0x4cnFtZVJSR0tXYWN6a0ZWZnNXVVV2UXRKUXFMZDZrMnczN3V1TVpjRmJsdFVXV21zbTQ4SzJyd2ZRQjZpV0tkdFVkX3pi?oc=5",
+   "source": "The Loadstar",
+   "domain": "theloadstar.com",
+   "date": "2026-12-16T13:39:26Z",
+   "first_seen": "2026-12-17T00:04:56Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "suez"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Retour aux services maritimes post-Suez et menace sur le fret aérien : délais et coûts d'approvisionnement Asie-Europe susceptibles d'évoluer pour les collections Nike.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -237,6 +261,30 @@
     "r": 1,
     "impact": "Accord commercial Inde-États-Unis sans lien direct avec Tie Break ; signal indirect sur les droits de douane et les flux textiles depuis l'Asie.",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "e2465c38f32c",
+   "title": "« C’est une personne très politique » : Arabie saoudite, critiques, influence… Tout comprendre sur la polémique visant deux cadres de l’arbitrage français",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPTjY0LXRYalhobEpzSmZnUEpiSFd1TDE2VE1iNXpkZFhkMnJnRXhobnhlSjNITm9TelpMeHh5WmgwM3JuUjNLWGJCWVVGT0tKVjB2di1QV1pXZ2RBU05tSGRRbVRKRWNIa2s4aGRxOFQxM0Z3ZWw4S3NwOXc5eDUwLUlUQXNaNGNJVDkyNnYyWml4b0FmbXRkaFlXNDAtSmJmQmVQUGIycjhuQVg4bGhua2J6ZTFjQUFxLVZZVTJtUG1FcEJxcGhJQlJ3NDRuM0hvYmdfN2NFTDA4bkk0cUxWbVRpMjNwbU5CNzZKaWJjbU1pZlNHdFdaQjhiY2haNjZ4WlY5cHkwUVpqSDNLaVh5SmdCVW5MVUdqT3J6M2JBSlVBM3RnTG42ZUQ3QjU?oc=5",
+   "source": "Sud Ouest",
+   "domain": "sudouest.fr",
+   "date": "2026-12-15T10:39:44Z",
+   "first_seen": "2026-12-17T00:04:56Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "polémique"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Polémique sur l'influence saoudienne dans l'arbitrage français : risque réputationnel indirect pour le sport que Tie Break vend, à surveiller.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -6270,6 +6318,28 @@
    "axis_original": "E3"
   },
   {
+   "id": "f171b2a16614",
+   "title": "Haïti (u17) 1-2 Arabie saoudite (u17), Coupe du monde (-17) : match terminé",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVEY3SmV3bi16T2xZTG1KTmFVUEtkRWtlbjlybGFqcWxBVEJqRnY1STZPWXh3eVdtNEpVcGcwWkdBSmhsRDVzOXFWTkZ0T25zLTdOdXdFU0JFT0p3TW9jV0JDQkdWN29NYmdmWmFKVHQxLTBxcGlTdWlER2FoUmxZQjBNV1B5UjdiNnFZczc1Y1dHSEpUVk4ybFZxOXE1eF9zb0tjUG9oLVN2bWE2amc?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-11-25T08:00:00Z",
+   "first_seen": "2026-12-17T00:04:56Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "c57fe3c0abb4",
    "title": "US' Nike extends Michigan State University partnership through 2035",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRVZ6SFZjM3VoR1hBWXE2dFB1eW1NN2JlM1FjQXBicTdKSnVNUHhrZnNLYXoxNE10RXoySDNKdE9yV2tFQnhORV9rOE1Wemdxc2lWWnFaSnQxT0tHWlBLaGdxdEVRb09MWEdHQlZwMnZfckxpZThxWTVrbE9Ibjk2Z3I5T1FHeXROaEJDX1RvUHZFUFU2ZldDQzlsa3J1N1lESUZtN0d6SDlReWtBcnhLMVVudVdRRUhLRVB2eWlvTkppNExpX3VzZ3pYcVlXQUxMZ2ZZ?oc=5",
@@ -7080,6 +7150,50 @@
    }
   },
   {
+   "id": "f667f8e85ed8",
+   "title": "ATP > Carlos Alcaraz sur deux personnes déterminantes de sa saison : \"Ils ont tous deux fait un travail formidable, et je suis vraiment fier de eux\"",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQ1hoVk84REsxSngzZF9YUEE4ZmpzTDEwR09hWUgwREwyVGJkUXU4ejZSV2NBVFJ0eHNDU3MzVEpNUE9kVWRldzZteUlxdDdHSXVwV19vZTl1MlkyeFVfZkNrZ0pCZ0Z4azhVTXRSZnJqbXdESkxFLUZLSXA4dWhTM2tQRDBkMkFTZ3FHV1hnSk1MZDNEVlk0NzhGZWZXVGhiU0VuZW5iNDdybm42aTNRTzNkSWpkblhQcUZCYmQzaXo2c2VVRXV2WlhSOWlHeTh2NnhqeW9zRGZtczMwSzNGNVBibkp6VHlGcEFXSnlRVUFydk5kUng3dG1idVBHQQ?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-11-24T08:00:00Z",
+   "first_seen": "2026-12-17T00:04:56Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Témoignage d'Alcaraz sur son staff, sans information sur ses performances ni sur Nike : impact direct limité pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "23942f47741f",
+   "title": "Tennis : Jannik Sinner a été opéré du genou droit",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSzJEQkxJWWM2UlVVcXU5VzlkbWJ0dFJUVGI1NDh6VjlSdXZPNFlhNjZrMmhfSnBnOEZwZnNzN3pnV0hXeVhhRmlNY2h5cVR1OHVpR0h2cnJnRExQMmdiLVZtVUxLRENkb2xqTjlvWm9nWDJWLWlFQ3U2YW5CYlU1SGtLLVNyVmEwRlJGWjBiWmt5bW1XNVBFUFNn?oc=5",
+   "source": "Le Figaro",
+   "domain": "lefigaro.fr",
+   "date": "2026-11-24T08:00:00Z",
+   "first_seen": "2026-12-17T00:04:56Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Opération du genou droit de Sinner : absence prolongée d'un athlète Nike majeur, susceptible de réduire la visibilité des collections et la demande tennis en 2027.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "9b36bc113844",
    "title": "Tennis. « Un déséquilibre au niveau du bassin et de la hanche » : d’où vient la blessure de Jannik Sinner ?",
    "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOZHUtZTlIQ0VrcXF0UXJSMlVldVBPdWt1Z2U5Nm52QzJsVzNRbWZldHhzZnF1bXIzcTYwU21nbEt3WVoxMGRsTV9aSHBVa2RhRENaaU54cFp6VlVJYk0xU1dPeGpaNDczY0lMQlRjMFktcDVCWkRndjVvRlg0dmFsOG1nTWY0VWk2YlZkazJUeFBFLUJkUXhzckFHNndJM3hSRXczQlozR2tmNjMzT25rRnhNTzZyYXJqNUp6Qm0ycWFqYjE0dDZudFlyRFNaY3JqMlNCQXJYdDZrd3ZhUmc5NUpsWmtONlZHQTd4THJRTHhTRjEyQnNaUmxlX1dqaEU3TGwtSjQ1N0Uta3hJdmtVejFZb1M3am51?oc=5",
@@ -7627,6 +7741,28 @@
     "r": 0,
     "impact": "",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "9417e57dfb65",
+   "title": "Absent depuis juillet, Jannik Sinner s'envole vers la Finlande pour régler le plus grand défi médical de sa carrière",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTnhRc20yTEhKa3lqbVY5TEk1aDNCd2J0aXRvNkpLMm9DSTZHYll3QWNnYUhNaEEzMVhzdWZPVXV3YTZJaHR1eGltbHhhVUZkckdlRXFVQzgxZk9rRTFiV2wwRm45Y25PNHM3Sm1sUXFaelg3c2Z6WS1sUjlqd1k1NDJ6VWNwbm1CZTdkQ0U5OUNyczhOdjc0emZFajdReGtKOEhrZ2laR1JsUlV1OWk3dHN3cmFfTmNrdWx4VW1meDBoNi15aXJvUzFCRFBfNUFRSkx5akpMU2ZYUTJxOWFuR004OEFsckNMM2ZDR18yRTQ4RU0?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-11-23T08:00:00Z",
+   "first_seen": "2026-12-17T00:04:56Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Absence depuis juillet et traitement médical en Finlande : retour incertain d'un athlète Nike, possible décalage du calendrier de communication autour des collections.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -10218,6 +10354,28 @@
     "r": 2,
     "impact": "Alcaraz, joueur Nike, qualifié pour le dernier carré des Masters ATP : visibilité accrue pour les produits Nike vendus en magasin.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "76db5553901f",
+   "title": "PIF’s EV maker CEER signs $692m financing agreement with ANB, Riyadh Bank",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGtkeXJUUjRKc1BlVEc1MU9WT0FEdnZ1ejRickZKX0Q5UlBxeHFmYjQ2MWVTRnhidERoeVRPSlA3bVV3VkR4LXk3bFFiVExIb1Vhb3lrMHAyalhFVmZSMEpSbXc3cDZpdEdKVlM1cEZVNXY0T2hSTXpzay1Ra2hhcTlIajRUZzlpam5Rb1dCR1J3R3dqU1Z4SUFBRFVjLTVyeFZsV2ZkOEswaEdKREcyVEVR?oc=5",
+   "source": "Arab News",
+   "domain": "arabnews.com",
+   "date": "2026-11-18T08:00:00Z",
+   "first_seen": "2026-12-17T00:04:56Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Financement d'un constructeur de véhicules électriques lié au fonds saoudien PIF : aucun lien direct avec le tennis, le matériel ou Nike.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -31523,5 +31681,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-16T17:20:02Z"
+ "ai_updated": "2026-12-17T00:10:05Z"
 }
