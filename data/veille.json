@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:38:13Z",
+ "updated": "2026-12-18T05:23:35Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,55 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 14,
-  "feed_errors_last_run": 2,
+  "added_last_run": 10,
+  "feed_errors_last_run": 3,
   "rejected_last_run": 377
  },
  "items": [
+  {
+   "id": "6ea1fc100bd7",
+   "title": "Nike misses sales estimates as record China slump clouds Hill's turnaround",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJ2cms3SUc0REhHNlZsX0Q1OEswTGtXOURJa3M0dUI3YUFpYXcxMjhuUHUxSjRRVXBIdHpvTVpSbUw1dkFFWlB4c1plYzJhY0UwWkJkQ196bFN2RVl3ZjFIYVF4NXpEWTVkMkRaWV9rd0I0ZEtub3AyV1c0bjgxeVdONjR5U3VSX0pTLVhhSjRKSW5yR3VETThLRklYM3lNZ1R0Zlgzd3BjOTNWTFhHSHV5NXY2UzVmUjAwMU5jSnhKZENoZFUtRG1VVkk?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "date": "2026-12-17T23:44:40Z",
+   "first_seen": "2026-12-18T05:23:35Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike stock shares",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Recul record en Chine et ventes sous les estimations : le redressement de Nike est fragilisé, ce qui peut peser sur les priorités de collections et de réassort accordées aux revendeurs.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "b47cd93d717c",
+   "title": "Nike manque les estimations de chiffre d’affaires, le recul record en Chine assombrissant le redressement de H",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQbGc5c3ViZUVXczNwZmVWTHlRLWFUMnE1dlBDeTZZb1RVUzNfQ29HazFXaVBaZTgzQjA5bWlDa1dYODhyZllPT1lNcUZqdElwSlVqc2dYLXJEUXV5NDVxcXFjZnRQa1FTeEFBajJYSUVKNXdidGQtdlVELUFoVnVvOW96NVBOdjUtUC1NR3RjNmpHUlhjRkZFRy0zczdJbk1OYm1QdFE1M2xLemtNYzdYdmFINEQ0OV8xRE9JbTJoR2lxeEgwZDQwTk1oMmRYSC1mV0FxSkdiNzFnRmhESHZBeUpPS0I3aG1uWDl1MG9DMkVaeEJvT0VwY09xWGQyRVpTQ1pUZFRDY3hibnd2ajVXTVhURzBvRHFvbmfSAZ8CQVVfeXFMTnZOemxOcEtmTXNKVHFWdVlqbXhxc1JqRE42SjVLUk0tSXRrZ3BDZVBzdksySFFKcTlTaktvUFJUd3lhaXlSSjZnWlVXYTRyaHdFVjN5RUNyQU5pZTlXMHJIdkhfdTJFU3RUcWF2ejcyT29aMERES2VocHlyN2x0a2prR25ZbXpfZGhtYW9XZmdUS0NxR2xCVWZuU0JWQlhiem54enZhRjJKdjVDckxqT0lydjRPYVlTZEx3UDM3RXFwdTRRMmtCQ1VQY003dUdtdjVlaDhTZDVVWWg0d0dLM2JMdDk2bkNKVVdLOGh1T0M3SzBuWFZaci1IMjdkTjB1MnVYZmEzRHZrOWJlTUxzQXl5S2ZaTHktNjVoMnBCZ2c?oc=5",
+   "source": "Boursorama",
+   "domain": "boursorama.com",
+   "date": "2026-12-17T23:43:47Z",
+   "first_seen": "2026-12-18T05:23:35Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Même événement (version française) : ventes sous les estimations et recul record en Chine, ce qui peut peser sur les priorités de réassort des revendeurs.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "530cf5d5467c",
    "title": "La WTA en difficulté ? Plombée par la fin de son contrat avec l'Arabie saoudite, l'instance en charge du tennis féminin supprime des emplois",
@@ -190,6 +234,28 @@
    }
   },
   {
+   "id": "ec04e2713c43",
+   "title": "Flash résultats (NKE) : Nike publie un bénéfice par action (BPA) de 0,37 dollar au T2 de son exercice, contre 0,39 dollar attendu par FactSet",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNemNWT2tJRGR5Yjc0aWQ0WXNqcUUxZ1dPYnJlTHY1RXhKaU9SSC1QVE1PTTNrT2JoLWFxYWVKU1pjdldNMXMwbFlrVmRtN3JHempvZFhtX0xDdllkMXBIUjRmWHB4MkxVcExHUFMtb2ZJN0o5TllNV3ZpVkwtTFZLRVZ4aGRqak4tcGJQWFNxTHRVd2JzcDA3NVY3blprd2NGaVo0dVlPVnVfTVVJbGhFemxQaGlYX1BxUTBJRWUxdV93Si1qMDhWLVprdjg2TVlKWEFXNWJKRTlpa2VJTXlLSUU1djItSjlVUkE?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-17T21:19:23Z",
+   "first_seen": "2026-12-18T05:23:35Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Bénéfice par action de 0,37 dollar contre 0,39 attendu au T2 : résultat légèrement inférieur aux prévisions, signal de tension sur la rentabilité de Nike.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "9d2658ceef0c",
    "title": "Nike manque les estimations de chiffre d’affaires trimestriel, la chute en Chine assombrissant son redressement",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZVVaVVRXSC1mYk5GT2lFMkEyNVl3RHNiN1BtYkhsUmdTelNOUko0RHpYd3VPc09IcUktMS1kaGVJckdzWmx5NkpZRnU5MURnQjhQTkpQZS1kU3hja1FkaW1HQ05IbXVrV1BnR1dOaHhHU1dDQ1NZRTZFQjNsWlMyVnFJaC1yYTZEUDg2aUVFV1BWdmxWZ09vRndzcWt3dnNkT09scS0tZ3lEUk1JOGItSUFQbVlDSU5uMXBIUFNhYmNrVVBGS1lWY2JVN3dnSzcyVE1xV205am9HNExWMWE2eWh4TGRTUTNoR0NZN2p2dw?oc=5",
@@ -229,6 +295,28 @@
    "ai": {
     "r": 2,
     "impact": "La faiblesse chinoise pèse sur le redressement de Nike ; cela peut influencer les volumes et la priorité accordée aux revendeurs européens comme Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "da1859dc4ce2",
+   "title": "Nike manque les estimations de ventes, le recul record en Chine assombrissant le redressement de Hill",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZVVaVVRXSC1mYk5GT2lFMkEyNVl3RHNiN1BtYkhsUmdTelNOUko0RHpYd3VPc09IcUktMS1kaGVJckdzWmx5NkpZRnU5MURnQjhQTkpQZS1kU3hja1FkaW1HQ05IbXVrV1BnR1dOaHhHU1dDQ1NZRTZFQjNsWlMyVnFJaC1yYTZEUDg2aUVFV1BWdmxWZ09vRndzcWt3dnNkT09scS0tZ3lEUk1JOGItSUFQbVlDSU5uMXBIUFNhYmNrVVBGS1lWY2JVN3dnSzcyVE1xV205am9HNExWMWE2eWh4TGRTUTNoR0NZN2p2dw?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-17T21:16:16Z",
+   "first_seen": "2026-12-18T05:23:35Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Ventes en dessous des estimations et recul en Chine : même signal de fragilité du redressement sous la direction de Hill, à prendre en compte pour l'assortiment.",
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
@@ -277,6 +365,51 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E2"
+  },
+  {
+   "id": "4d3a6be9cca6",
+   "title": "Inc. Reports Fiscal 2027 Second Quarter Results",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWV92ZVAxZV9NYWZxOWVTOHZNQ3EtRnJlNUk2ejlkRXlUVlhoR0NueWFBSEtIWDRrY1d3RG1Ya3lWX0o1dmpMVlF4cFI2TDk0bjdZWUVMRkRfUGJ0YnlqODB1SzNDSm5YdmFEa0E2eTVMcWNwaW1fVVptNERGajJrMktTcHh5Y0tmem13WEp2NlVzWm5WUXZJ?oc=5",
+   "source": "About Nike",
+   "domain": "about.nike.com",
+   "date": "2026-12-17T21:15:00Z",
+   "first_seen": "2026-12-18T05:23:35Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike tariffs",
+   "origin": "Google Actualités",
+   "reliability": "A",
+   "score": 3,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Communiqué officiel des résultats du T2 de l'exercice 2027 : source primaire pour vérifier les ventes par région et les perspectives utiles au suivi wholesale.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
+  },
+  {
+   "id": "6cf20a95ea43",
+   "title": "NIKE, Inc. confirme ses prévisions de résultats pour l’exercice 2027",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON05lY0F4NjNnejZNcGJrbjJsY0x4T1lxejM1MGNRdTdIZ09ES1VnRGVIbG9WSFBad2FHVFBmZEphclZEUTk5ZnJURW1wU296MDk3RG90ZlFpaUNBYW5sNnRaQ3c4ZVlyVlA0SUJmNlFmX1NVU2V2d1VQM1hvT3Q1NGRPcWdsZE9GQmVoYWQ5ODJqeG0tZ1pQbmxiR1dGaFhwWXY4SDY4bE54dlJySktZZl9oVkNYZzhXbFV4bWJVYnQzOGgzamc?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-17T21:15:00Z",
+   "first_seen": "2026-12-18T05:23:35Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Nike maintient ses prévisions annuelles : pas de révision publique à ce stade, mais la confirmation ne lève pas les incertitudes sur les livraisons et collections.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "760d1e3d2537",
@@ -576,6 +709,28 @@
    "axis_original": "E3"
   },
   {
+   "id": "6f8cdda61877",
+   "title": "Saudi wealth fund PIF combines EA, Savvy to create video game giant",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSURiUTh2d1JmQUNnZnVwaEstUGV5dDRtVEM1UGlJeDRZd3Y1N09MdHEyUFRXUTZmT1hIS3JaMDlBLUtkV1o1QmFLMVcxSE10OWp4ZWdDajFzX0lkaUItWUt3azJSTWlqV3F3ME92VGIxSUxCR284bm05dzlGSkJmM2tXRzhRTXliYzJiYmhMMFFfRFV6MTBSa3FfakxKODhKenpXRHJ0cF80QzlBd2dWbjZpVnFIV2dU?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "date": "2026-12-16T15:33:11Z",
+   "first_seen": "2026-12-18T05:23:35Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Le fonds saoudien PIF regroupe EA et Savvy : contexte de sport power saoudien, sans lien direct avec le tennis ou l'activité de Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "70e003e533c6",
    "title": "Vu d’Inde. Ottawa, Miami, Bruxelles : la folle tournée du VRP de luxe Narendra Modi",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcE5TRGk3YU9ocU84NVRJS0dhNGN1a0N6ZnppSVYyOW9lRjZReWl5aWlSWjB1UTQzMTNwb3M0dFdQLTVTLWExbmlxT3JOMXdNZVdmeF9yY0tNRFg0bEswOXFTU1JBMXJfYzlDLXRsOW5jUTI0b05ReUpiRnRRQS00SXE2NlEzVjAyTDJzaVFsUERkbks5c3l6czY3d2taMFdQdHBQOWRwMk51RmxBSkVyWDZtU2kwM3FPbkt6SFJSakhXZi1UTHYzWTJiQQ?oc=5",
@@ -616,6 +771,28 @@
     "r": 1,
     "impact": "Fusion annoncée entre EA et Savvy, fonds saoudien : signe de l'influence du PIF dans le sport-spectacle, effet direct sur Tie Break limité.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "55ca93fcccc1",
+   "title": "EA set for Savvy Entertainment under PIF’s proposed reorganization",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObzRWMGxtYzgzQllvZkpMMkN5MC1WZUliMVJWYmdVSW5HTjRwNUtvanZ4QWQxT3NFeXZzelo0cXhsWEkxcVNWLVRIcGpzTzVkMWV6WWFTbW42ekxRQlQ2UWg3YWZnLVFkX25jNDQ2WFBTTGh4YzRWVTVWWG53Y0dCUkNVUy14aDNJd3FSaTlCbGdUVXpQd1d3aTJrSnlPT2J6dmZkckkxMlYzWXc?oc=5",
+   "source": "Arab News",
+   "domain": "arabnews.com",
+   "date": "2026-12-16T13:49:15Z",
+   "first_seen": "2026-12-18T05:23:35Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Réorganisation proposée du PIF avec EA sous Savvy : contexte de gouvernance saoudienne du sport, sans effet direct établi pour Tie Break.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -4107,6 +4284,28 @@
    "ai": {
     "r": 2,
     "impact": "Éloge de Sinner, athlète Nike, par un ancien joueur : argument d'image positif pour les gammes Nike en magasin.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "9126c78fda1a",
+   "title": "PIF fully allocates $11bn in green bond proceeds to fund 119 projects",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZmo0MmRsTkVEdXU1S1YtQjVfR3JnQXpoTXB0WUV5VzAzOXdkaEFXQlJWeWt5OHVmTl9lR1UwYVFZVTM1VnlYdmlGVkNqMlFVYzNTbnptbVJRck5rOHJnMzQza3hOVzV6NlZ1cFNoR2d4dUtyNHRCRy1VbHhrZUJxekdEb0Mza2pobXl1VHk4Wm9QMUlneUlObUQxODhyaVQwV2VwdEExNDZjQU1iWlVn?oc=5",
+   "source": "Arab News",
+   "domain": "arabnews.com",
+   "date": "2026-12-01T08:00:00Z",
+   "first_seen": "2026-12-18T05:23:35Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Le PIF a alloué 11 milliards de dollars d'obligations vertes à 119 projets : information sur la stratégie d'investissement saoudienne, sans effet direct pour Tie Break.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -8004,6 +8203,31 @@
     "r": 3,
     "impact": "Blessure au genou de Sinner (Nike) pouvant le priver de l'Open d'Australie : risque de baisse de visibilité et de ventes de ses produits en magasin.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "f8831db6054c",
+   "title": "Accusé de refus de contrôle antidopage, Rinderknech sort du silence",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLUUwTVBqMURySjctTEdwT3h4bmU0Z1BNc1lJai1HMy1wM3NYRjZkSldjd0xJY2paWG05SEcxUU1KLXB4dC1lZ0QzTGc2dG1DU0FvNXVPZWtvMEV3SGFEZ3N4U0x5Uy1iMm5KZV9ab1pKUV9CbFJXbW40UXotbVlMYWRuV3ExMGlLbFotMmh2OVllUQ?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-11-24T08:00:00Z",
+   "first_seen": "2026-12-18T05:23:35Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "dopage"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Le titre ne mentionne pas Nike : impact direct limité pour Tie Break, sauf si ce joueur est lié à la marque. Accusation à confirmer.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
@@ -32540,5 +32764,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-17T23:43:15Z"
+ "ai_updated": "2026-12-18T05:28:44Z"
 }
