@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:54:52Z",
+ "updated": "2026-12-18T23:42:48Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,122 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 10,
+  "added_last_run": 13,
   "feed_errors_last_run": 2,
-  "rejected_last_run": 369
+  "rejected_last_run": 359
  },
  "items": [
+  {
+   "id": "180d60606ca2",
+   "title": "Six Kings Slam, trois exhibitions à Melbourne : le programme de Carlos Alcaraz avant l’Open d’Australie",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbkp2bXFuUE0yWUl1dm1FSEQ0N1haZGI3OFJfQ3BZSEQ1VWFiNU93SHM4TWpUb1J5T0NoU0lMT211dGJvaVhQNjB1MEtmUmtsQjUydEMzRXQwVzJFZHNjT20yT0U4RkFYZEJBcVRnMXJneWFrNllFQVdreWY0UlltY0hwX1J4VUtJUTRfU0VyZW9ON0JqajFkNmpSUVBRdmVHMU1PTGwxa3FqeEZYMV90Wms3aXh1T09zcjZlUlV1QXNpcGM4OWJCMTctNi10YlE?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-12-18T22:45:20Z",
+   "first_seen": "2026-12-18T23:42:48Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Calendrier de pré-saison d'Alcaraz, joueur Nike, avec exhibitions à Melbourne : fenêtre de visibilité pour les tenues Nike avant l'Open d'Australie.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "a85250ce57cf",
+   "title": "On the Line: Three Factory Fires in Five Days Leave Four Garment Workers Dead in India",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2x6RGhydWdIZG8wNDV5TWhtTy1WeXdJbDRUOGhWMjQtYUNETGc5VkxjNlFFaTA5bnF0UXh6OTl1M3p1QnBxOGFYcE1rczBXUFd4MTZwdUl3bkFJd2p5dVBZSHIwczVuNnQ0S1ZqcGdzOTQxdmNxQ0lRQTIxVEdUTlNRSFFYU2NMeU5YdFJFMnZFbzNIb1lSQkowanZ6M2pObnRJLVM3RHBpQ2xjb2RNOWJ1Zw?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-12-18T21:51:26Z",
+   "first_seen": "2026-12-18T23:42:48Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Nike sustainability",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Trois incendies d'usines textiles en Inde causant quatre morts : renforce la pression sur la sécurité des fournisseurs d'habillement, susceptible de peser sur les délais de livraison.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "cf3f62b62428",
+   "title": "Alcaraz confirme son plan : d'accord pour les Six Kings Slam et deux blocs de pré-saison",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYzE3ZGRpQzhYZHQ3U016UzFZQ0RfbnVFaGxUSFUwVnZvOVU5ZXVXaDZTUFNzM1FDQkVxTVZWdTdMdzRnY2hZUXZ5SVl5WldPMjR5NEltMWoyODZMUE9yS282eTc3YlN4c0tqQUlFdkRFM0lUeGlFd1ZKNGZBVkd4WGFPdGJqWU1VV3VVWm1VVk9VV2pfcWplbFdmMnc1YmwxQWlRNzMxR2xIZlpIV1hHZG5oVm9qV2E5N2tvbDR4SFltSmc?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-12-18T19:55:00Z",
+   "first_seen": "2026-12-18T23:42:48Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Alcaraz accepte les Six Kings Slam et deux blocs de pré-saison : son agenda, lié à un événement d'exhibition, influence la communication autour de ses équipements Nike.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "c15e08a53722",
+   "title": "Alcaraz confirms his plan: OK to the Six Kings Slam and two blocks of pre-season training",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPODk0ZDV4T0cxaGRMRWpNbmZSZ2Njd2JlenppZ25oNTEtc1Vsa0FCMTVfaHlMYmJfcFdRODA1ZGN2WThQRU9iYlhobWhWZmJPYmtoXzRhZ2Y1Zmk1ME5xRG9NWmNHQmVoMjdHVFFhXzQzYmhXZEk3cm1qQnlzYUg5SlBlNDcyZEIxUEowZXZ1YmRXamdrSUdrY2lScXVtSGxTOHRRRHpLd0RkSFpzWHl0MlBaeVFZV3hOZUF6ZVZuc2RPbV9TeEg0ZjJlbw?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-12-18T19:55:00Z",
+   "first_seen": "2026-12-18T23:42:48Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Alcaraz accepte les Six Kings Slam et deux blocs de pré-saison : son agenda, lié à un événement d'exhibition, influence la communication autour de ses équipements Nike.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "2196724591a0",
+   "title": "Nike va limiter les embauches et les déplacements dans le cadre d'une politique de réduction des coûts face à",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNMXJHdEFCaUQyRDd3NENvTXRZZm5SbU9tNmtKTDhSMUR6Ynl0SDVsZVM1R2R4Y2MxNEZQRVgtM3JHdFN6anV2bm50MWF4LU1YcWFoalZuaWtWWjZMWVMtb1NTMUJrUjlrbnl3ZXgwaGpvYXlORFJNSGh3VWNnang0UWpJOHljM0NTMnI1Ym16dWpLdmtRcy1UZUNkR0tXbkZYRWh6RFQ5WTd6YWMyNVJSWlNTcjRpNXdGX2xaQVB6X1ZxWlZrNjhnSXVhMi1xeTFjZ3E5ZUV6YlBQNHdsTWY5MjJCZHFMSGFSQlBiRXpzdklrMWxWdG5PbERVdTBKdFBZWDd5VGtuQkhFb05oVHNPV1BPQXdvcFNVLUxEcnAwbkNRczBodlA3SFNuY2F2UEQyU3J0WdIBugJBVV95cUxOUWczblhyOW1fdzRqOEdMMW9vVC1VNUprZjZZQ0FITnJrMllRbjJwUmhUcFZ6aHQ3Y1ZRRGFJRmJpOEtOc0s1ZGk4cV84V0Ffa21YZVFNbWFOU25aRGdSLVNCMFBjaDJGNkhqazFZTVkzdUo5RnRzbFF0V3I5TnppOTNmVHpfV18ycEdpSEJkdWpacmtFeXpjUVVmVUxTdFpfUVJMbmdqYmgyekQyMlJ5YUl3ZV9fNVZyRk1aVjdBZDg1SmZvU2J2NEVnTFhacVdSQk5pUnFxa1pac0xsbi1Pd0NsNnBEeUF0UUM5MktMQUtXZjJRWE9pZjVZQjBGWmNDTi15UXNaMmg0dGc1cWtmdm5VRGFYZGxLUEJybnhYUko5eXBtUWFkQ1NoVm5kRkoyWW8tWHl2OHpxdw?oc=5",
+   "source": "Boursorama",
+   "domain": "boursorama.com",
+   "date": "2026-12-18T19:53:09Z",
+   "first_seen": "2026-12-18T23:42:48Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Nike réduit embauches et déplacements pour baisser ses coûts : soutien commercial et visites terrain potentiellement moins fréquents, avec risque sur le service aux revendeurs comme Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "32eb3df55472",
    "title": "Carlos Alcaraz : programme avant l’Open d’Australie 2027",
@@ -35,6 +146,29 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "a3e9e9ae247f",
+   "title": "Nike va limiter les embauches et les déplacements dans le cadre de ses mesures de réduction des coûts, alors que les ventes plongent",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM1dmU0tKVWlLRmJzazZEQmNrTkVGMzVDbmRtYnhubDU2QnFFeGU2MS1XdXBKZ1FBUExNdTR4UzhlSDY3TU1OQU1ZdTZDektsUmVFclcxdGtCaTFRRUxUOFNQeWFIY1gzUW9PX0hUQU1kVXRCVVpoTVVqRUo0R0ozck9KSjg0U003Q2lwNTlMdWg2WUU4cnlKczczQUJBOE1seHRJcGFMdFhGcUpCR2R5MzkzZjM3WkNiVWZGOXNKclZtRkZYYkQ0UkVBZTM0Zks3U1ZMSXpDRkN5amJRU0dYdVdZZGs?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-18T17:03:43Z",
+   "first_seen": "2026-12-18T23:42:48Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike droits de douane Europe",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Nike limite embauches et déplacements alors que ses ventes plongent : signal de fragilité financière qui peut affecter le soutien aux revendeurs et la régularité des approvisionnements.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
   },
   {
    "id": "2387fd1ba83d",
@@ -77,6 +211,28 @@
     "r": 1,
     "impact": "Simple mention de Nike dans une clôture de marché américain ; contexte boursier sans effet direct identifiable pour Tie Break.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "9c4f79d7c737",
+   "title": "Marchés US / Fortinet, Micron, Nike",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaGpLMGdLN3hSei1nR042Ym9MdUJNaG1ZbnNGTHE4YUpRTGtOdldlaS01MGtDTDFSNTNRRUFPS1RyRTRHSUpYaGVWeTJ4TC1mbklqdVZPMlpUdXZnVXdpOHoyaDdmcGdqY1JfTG9WS2pCSFROY19UTTladWF5MU1qM0RHY3Z3bUlwTlBIN0dRS1ZmM3FkMVZjT2o1MDg1UG1Oam1DeTJvbTZRd0NDb3fSAbMBQVVfeXFMTmIzZnFxalB6bzdRbVhib1ZTLUxJT2Voa1psRnpyeTI0NS1Xak03a1JoeUNQcmM5NDRqM2NENHhRQlhza29TZktUajRDdmswMi1OTlZkWm5qOG9LNEdMSlJxXzJ5TmRaSy1PaUZjUGdjMUt0YkhveGVDQ3BKXzRRakViVDlVdnlzNjU3MnVZeFlnbDJhcUxxbXI3YlA2QTE2SlRSMlpuSDRZdDZVa1M1WXNIYXc?oc=5",
+   "source": "Boursorama",
+   "domain": "boursorama.com",
+   "date": "2026-12-18T15:45:26Z",
+   "first_seen": "2026-12-18T23:42:48Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike résultats trimestriels",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Nike cité dans un point de marché américain : effet direct nul pour Tie Break, à surveiller seulement si le mouvement boursier se confirme durablement.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -198,6 +354,29 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "bb2b3dd75c76",
+   "title": "Open d’Australie 2027 : dates, programme, favoris et diffusion TV",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZjJPR2NwTjUyOGtvU0dVUWFmV0p5aWZORTVTYXNaOHB5bXBTbnl6b204a1E3aHkwUE9wM0pmSHJfRHkwVXVSQ1FnZENNcWVCU1U4aEpoSDhKU25pMDhRWW9SOTlJOUxwaFR4TG1icnVjZDlPd3lsM0FPX0NlTlVYM2R2dUJma1IzNk9HQzF3YlN3N21vVVEwa0ZlekRHQmFKQzlpV2ZRUld3VTB2OWJuZ3Bva1FzVnJ1NWxjeVdSWmV0blNaeGNnc2RqX3d0Rk90?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-12-18T11:09:36Z",
+   "first_seen": "2026-12-18T23:42:48Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Dates et programme de l'Open d'Australie 2027 : rappelle que les collections Nike doivent arriver avant les Grands Chelems, ce qui cadre le calendrier de commande de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "3e0d2de383e5",
@@ -437,6 +616,28 @@
    "ai": {
     "r": 2,
     "impact": "La fin du contrat saoudien fragilise le tennis féminin et ses suppressions d'emplois pourraient réduire la visibilité des tournois WTA, avec un effet indirect sur la demande.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "08f80204e567",
+   "title": "Brands Extend Bangladesh Safety Pact, But Pressure On Worker Rights Persists",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRzFjT1JvdDVSQzlOdHVWWHVIWndIOFMyaFFOeVZ0dHVfdFdXQ2NhOGM2RUVsRDlPTF9nclQ1V0doREpKM05rSnV6ck8tNnF5aC1NQnJib1JoZW5DenJ1RUs4bXlIcFZrckxUdmkzRjcyYW1rNm1WWW04TEphcTdzREtqaXc3NjBJYjJRSU1ReGxubDlMdXhFT3pJZjJIS0h6d0dCX0xiT3ZNQjU1dVBqdXVMSWo0WjQ?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-12-17T23:20:48Z",
+   "first_seen": "2026-12-18T23:42:48Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Nike supply chain workers wages",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Prolongation du pacte de sécurité au Bangladesh avec pression persistante sur les droits des travailleurs : hausse possible des coûts et exigences RSE accrues pour les marques vendues par Tie Break.",
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
@@ -1043,6 +1244,28 @@
    "ai": {
     "r": 2,
     "impact": "Le tournoi de Stockholm refuse une offre estimée à 13 M€, signe de pressions financières sur le calendrier ATP. Une évolution de ces tournois modifierait les rendez-vous commerciaux du tennis.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "00afd184e61f",
+   "title": "ATP - Stockholm: Le tournoi a refusé une offre de 13 millions d'euros",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa2owaUpwNWJ0OFo0VGVzNVpUMzdySjljd0NsbUFjbzlIaTV5bWpETGhycVJ0a0xWMDNKa0FsaFlqNk9Vd3dldVdvamtmNGRNN0gwZ3IzclE1UHFxOVpJRWxjS095MnVHNG0wcVJsbnRGNDdjTXY4OFM2ZERTRmxHZ0x5NUp1M2wwX3M1bHVHUUREemk1eXNiaWJjSVEta2RxU0loVnRBUGRpejRDS0xv0gGvAUFVX3lxTE9RRk95NXVLTkZxM3RTSmZNaHpWUV84REpaOV9ER1JzWlFfLU5GVXI1WVpyVzZlX3BaOThCSTRPZXgwREN3S09ob3NIaF9hLThjdGZ5ek5wdWxWbnlmekxOdzQwdlJkS0dKRjdQMmFsek5HNjdicXFacHF0cllyWmxBSjFBWGJwZWFsT3Z0TC16WTYxLUFTZnZqVTFjN1haYWJMY1VWalBfekNZOWJmc2c?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-17T08:33:00Z",
+   "first_seen": "2026-12-18T23:42:48Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Un tournoi ATP a refusé une offre de 13 millions d'euros : indice de la valeur économique du calendrier tennis, sans effet direct immédiat sur les ventes de Tie Break.",
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
@@ -2924,6 +3147,32 @@
    }
   },
   {
+   "id": "561bbc18b522",
+   "title": "Importers Race to Beat Proposed Section 301 Tariffs",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFZUcEpGbWkyNUZ1ZHotSXNTQVFNc1lOeW55NXJkRVZQT1lXUHJOcjZiR3RhNklOUWlLbHVObnZrbW5GQU53bGM3cFAzODRiM0M0dW9ra1ZHQ2FkMms4SDRXSDVvSWszeWVsaURWSXlkOUxrUWVuTUQ4Z3ROUmVxUDZCQnFaeFpDRzU4SDBrT3M1MzNHYUtCN3RQTjFZRjVuZTk2aGJkRjU4SG5QS2FUYnVoQm90b1p5LWlGb08zR2R5VUxnUFRj?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-12-09T08:00:00Z",
+   "first_seen": "2026-12-18T23:42:48Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "Nike tariffs",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Importateurs qui se pressent avant des droits de douane américains proposés : possible hausse des prix Nike si ces droits sont répercutés, avec effet indirect sur les marges de Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
+  },
+  {
    "id": "9b35a2df6ca9",
    "title": "Tennis : Djokovic inscrit à l'Open d'Australie, vers un record de 22 participations",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeS1oNHNNajFSa3FUc1RrRUI5OFJXX2haUjVWWUhFdmJRV3NfOVctOFd3cU5nNTNubWZBMi1kMDI4MmFJYThtd1ZOb3VyRjBXYmxMb0lab3ozR2RXSURiODB0RDNsdnBRSnVaRlVnbWtOSDRSMGh3UGV2aHJDcEtzbFVJZW53eDA0a2FyUXluc3BRdW1uakFWT0FJWUR0eHUxMVVaZDA2TndNY2RYbE5fdmVPdw?oc=5",
@@ -4081,6 +4330,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "T5"
+  },
+  {
+   "id": "ed54d648ee5e",
+   "title": "Deux semaines plus tard, l'action Anthropic se négocie moitié plus que son prix d'introduction",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcF9tZWlDZ1R2VUU4Y2NPZldaTFE3aWtqNDBlV2hfNWhjX3FYbGRoNWxpazVobVhWMjk5M0ZrR3Nwczc0WlhUQkhVQ2FvZS1OMGNyMEY0elRvc2gxNGJUX2EzRm9mTGhxb1U1X1hwbWFDcGJFcTZMWjdTLXZvN3RyR1BjejlqU0hUUV9mLXVmMlJuQ0dOSEE3V3JwQWw0LWhiRWJKQUdDOEI0di1DeWpmX00yZUR2M0hJRnZuSnpMUnFmQ2dqQzNlWTgyZkZsaDdaRkdhZGNhMTRaMGo3ZGxSdGpldzZmZEVqUjhhbWdnTW9aQ2JsM0o4?oc=5",
+   "source": "Les Echos",
+   "domain": "investir.lesechos.fr",
+   "date": "2026-12-04T08:00:00Z",
+   "first_seen": "2026-12-18T23:42:48Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "406aebe1d281",
@@ -7755,6 +8026,31 @@
     "r": 2,
     "impact": "L'antidopage enquête sur un joueur français qui nie les faits. Risque d'image pour le tennis et ses partenaires, sans lien avec Nike établi dans le titre.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "1180fd2822f1",
+   "title": "USTR Announces New Tariffs Up to 20% on China, the EU and 12 Other Economies",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTF9wNVBOV0FvRnotdE1vSFBJQzJKYkNwN1NoVld3QUNndDdqUzl5WjNOeTh0TFJVNkNpeGpiM2JwMHhLOHVjQ1Q4NDdJaXNqLUV1RGZteFVHX2U4cW55czJCNEtMdE5lSnZtNEdXeWZGZnVzQUl5LVhuTWdnMnZRc21UV3F3TmJBTVZnQ1pSNEN1anpVMGh6c29FRXROVDFs?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-11-25T08:00:00Z",
+   "first_seen": "2026-12-18T23:42:48Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Nouveaux droits de douane américains jusqu'à 20 % visant l'UE : risque de tensions tarifaires transatlantiques pouvant renchérir les produits Nike et compliquer la politique de prix de Tie Break.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -33214,5 +33510,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-18T18:59:27Z"
+ "ai_updated": "2026-12-18T23:47:18Z"
 }
