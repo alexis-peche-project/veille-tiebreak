@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:42:48Z",
+ "updated": "2026-12-19T05:12:44Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,33 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 13,
-  "feed_errors_last_run": 2,
-  "rejected_last_run": 359
+  "added_last_run": 11,
+  "feed_errors_last_run": 3,
+  "rejected_last_run": 368
  },
  "items": [
+  {
+   "id": "0fa4f6ccc2d9",
+   "title": "A Bullseye For Indian Exporters As EU, US and Canada Give The Green Light",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2J6RWNhZWQyakxlTEd3UU1NdDJMRXFFeTFpdU5LUVFWYVFCaWE2aUtUeGFmVjFIbHhPd01ab01aakFNczQtR0pGUkhEXzNLVWlVNXVqdTYxUVAwWmc0S2hiWUF5X3h4N1pCTGc5SjJHQUU1UnhIZjVTVEEtVUdOS3pGbG1SNlBYQVItdU04MFZXLUlnMmNISUwyNTBBaXRXUTI2MUQ1dTQ5ZllrSUVaRUdNaTc?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-12-18T23:56:28Z",
+   "first_seen": "2026-12-19T05:12:44Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Accord commercial visant les exportateurs indiens ; contexte lointain sans lien direct avec l'approvisionnement Nike de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "180d60606ca2",
    "title": "Six Kings Slam, trois exhibitions à Melbourne : le programme de Carlos Alcaraz avant l’Open d’Australie",
@@ -285,6 +307,31 @@
    "axis_original": "E2"
   },
   {
+   "id": "79d4ee907a53",
+   "title": "Op-Ed: The Tariff Swings Taught Me to Sell Proof, Not Price",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYVNaQ1R1X0hTRlhhWnJHRkZBbVpNUXhWQTVaUEh0V3h6bjI1VXJQSTZVN2owQXVLSmhMNkpnVTdoUFgtSXA2TW50UzROUGxpMEdKOFJuRXk3WWFzT042M1FiZWNPcm1mdzBKd3ppTVhiYkpZRGoxVjZoelRtZXR6UGctUlVCN0xDLWJRVy1RaUdhNUpqMlctOUdfNF9DbzZjbk5IRzlOakREbFpBazY4ZEtDQXlPYWxYUEtobWFjbzMtTGs?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-12-18T15:01:21Z",
+   "first_seen": "2026-12-19T05:12:44Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Tribune d'opinion sur les variations de droits de douane ; contexte général, sans lien direct avec Nike ou Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "ceda2264e715",
    "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNmVEUndSbkdRWFNFbHFkTEpMbEhFMWE0cXRDalRIQ3VTWXhGVjZPVkZGYWdQYnQ5UUdzODJZUTlKSUJON0hCQ0JJZkJ4M0ZPamJlTUM4WUpCcC1QZ0RhWGJ1TldLMFNRcmRfVEZ4SjRINF85dkROUFpoUUZfRHBqUEUzZTd0UkZtRGNabG54ZlN0bkhmQlh3VS1JaVhaa0ZqWEJqZW9wSFlZTDZELWR4WmJHSTNUU1BaSS1RMTBTZWUwd09lMEgtdHRubnUxUQ?oc=5",
@@ -305,6 +352,32 @@
    "ai": {
     "r": 2,
     "impact": "L'appel d'un sénateur démocrate visant Nike et Amazon touche le canal Amazon où Tie Break est autorisé à vendre, et l'exposition tarifaire de la marque.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
+  },
+  {
+   "id": "f1a5f5922b30",
+   "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Refund Tariffs to Consumers",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNmVEUndSbkdRWFNFbHFkTEpMbEhFMWE0cXRDalRIQ3VTWXhGVjZPVkZGYWdQYnQ5UUdzODJZUTlKSUJON0hCQ0JJZkJ4M0ZPamJlTUM4WUpCcC1QZ0RhWGJ1TldLMFNRcmRfVEZ4SjRINF85dkROUFpoUUZfRHBqUEUzZTd0UkZtRGNabG54ZlN0bkhmQlh3VS1JaVhaa0ZqWEJqZW9wSFlZTDZELWR4WmJHSTNUU1BaSS1RMTBTZWUwd09lMEgtdHRubnUxUQ?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-12-18T13:41:19Z",
+   "first_seen": "2026-12-19T05:12:44Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "Nike sustainability",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Un sénateur démocrate demande à Nike et Amazon de rembourser les droits de douane aux consommateurs ; Tie Break vend déjà sur Amazon, pression d'image possible.",
     "signal": "faible",
     "model": "claude-haiku-5-5"
    },
@@ -445,6 +518,30 @@
    }
   },
   {
+   "id": "f44b7bdc78c6",
+   "title": "CCTV+: Canadian Blogger Harvests 147 Tonnes of Cotton in 120-Hour Challenge in Xinjiang",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMUs0d1NGazFGaXdRTjN5RW1lV01KM2V4RmJMS3JDRDhEUVJiTkNLQUhTRGtKN0JNYl85VFNzXzFQOUxzWWg2SWFYTEJBSjlJVk04N1g0eGRDQmxsZ0FJVmJUTFJJVGxMTTdsLWJxTE9hYU1IY1RLU2hGMllhWFExV1pnMDRoYmNiSW9nMzZwTGlfeURGZ3V3cDlVRU10enJPZmpKWXJmVFVzNXI3bWdBbWg1LTdoTkJaNVBWcW5XS01SRjd2R2ZLQ1Y3VVhoVG03TmRIaDJMa0ZOVFVoV0ZR?oc=5",
+   "source": "Morningstar",
+   "domain": "morningstar.com",
+   "date": "2026-12-18T09:42:01Z",
+   "first_seen": "2026-12-19T05:12:44Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Xinjiang cotton brands",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "xinjiang"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Contenu de médias d'État chinois vantant la récolte de coton au Xinjiang ; sujet sensible qui peut alimenter les questions de traçabilité textile.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "f611dfc722ad",
    "title": "« Le pickleball est très accessible » : au Croisic, le Tennis-club propose une initiation à cette nouvelle discipline",
    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQZzBielBYWmd2b1F3dDJINVV6QVd0NXB6VUpUYkZidlJpRWlGSVlrRUJyMGNpSENybDhBQjZWaFh4cHhkWnFmS1c0NzM3V0dJM1k3LTc3MktBelhRLXhPQi1nR1RDX25uZEhzbjNVSF9lNno5V21wRmlreHBibk56TG9ZbUtPLVVsODNkT0tqYU1hX25LQkhzLUtOYjNTZUFaSUhXNzFnUFZrYktGN2YwNDZMY0Y0anljakJhcVBQYmF0Qzk4TzB1eldqTXRYVXl3RXFiN2RfaTJCelpWVzVhdEJ6S25kZ21kX1dmLUtDZ05yOUVPYzlLOFZCaGhXSk5SQlgzR3gxa0h0cXhGX0JINTd3aWd2ZEpfZzgydXE2MnhUMUtOTGVZenpOQWlGTmJsOC1v?oc=5",
@@ -551,6 +648,31 @@
     "r": 3,
     "impact": "Résultats T2 sous les attentes, prévisions annuelles maintenues : pas de rupture immédiate pour les commandes Tie Break, mais la pression sur Nike reste forte.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "10c0f9ff93cf",
+   "title": "| Mexico keeps 35% tariffs: Why are India's terry linen exports surging?",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUjEzbl9wRzVaRjVVVjNGWERTX0dKRnRLUW8yODR3UkNoTnozajlyY0N0TVpvdkZZQ2pPeE10RVhOS3JnVS1uSEIwY2VLTFkxclEyVlB5d2lYUUpNQWlyekJ6NnpqcUhvWmIzT2d6bjBrT1RiZWVKOVRzQXA3OU1PRnpMMG95QkFWRVl4VDJncnNScWR5Z0c0Ti1WaGZSTFd5ZnJTd1ZsWDVIZWlIZFF4SDNiTzE4VFJDUEMyM2NpVWJLbWVTRU81TmRFcWVRNkhyM3o5eElGYmRJR0J1X1RiSmhfUGEydzV2?oc=5",
+   "source": "Fibre2Fashion",
+   "domain": "fibre2fashion.com",
+   "date": "2026-12-18T06:33:07Z",
+   "first_seen": "2026-12-19T05:12:44Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Nike tariffs",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Droits de douane mexicains et exportations textiles indiennes ; contexte lointain pour l'approvisionnement textile de Tie Break.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -1289,6 +1411,28 @@
     "r": 1,
     "impact": "L'accord commercial UE-Inde concerne les échanges entre deux blocs. Effet indirect et à long terme sur les coûts d'importation de textile et chaussures.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "710bcc6f73a1",
+   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZmMxTkhOb3E5RXZzNDg0VkhsbXh4VEh5dlNNTzNLRFJXUjY3eGpjclpGMndUSVUtaXNZazJkeDNkYzk0WGZxT1daRmFoYlQ4czJJbVpaeXpvUkk?oc=5",
+   "source": "BBC",
+   "domain": "bbc.com",
+   "date": "2026-12-17T06:22:05Z",
+   "first_seen": "2026-12-19T05:12:44Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Accord commercial Inde-UE dans un contexte de recomposition des échanges ; effet indirect possible sur les coûts d'import textile.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -4571,6 +4715,54 @@
     "r": 0,
     "impact": "",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "bc68492fae16",
+   "title": "Class Action Suit Seeks $31B in Refunds for Importers That Paid Expired Section 122 Tariffs",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaWF1RnRkMWxFNlZQT1Y3Rkwtd2lKRl94UlR5c09CRXVhNmFoenRyWWdsVzIwYlBiU0ZlZy11N0RyMVA3Y0wtNHUxa3RuMFotWllkUHUtRTVBS1AxcGFKTjZFWGVXb1FXdVU3UGRwVWJUY2xqZ2dYM0VaTkhKMFd4U1ZSRWZpMExTR3JlZHBRdjdwWmJqejNBZnVLSkFZdWJqQVhUTV92ZDZZdXFxZWk5SWU0SmI2X3lqY0VCYm5VRVZjZjBM?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-12-03T08:00:00Z",
+   "first_seen": "2026-12-19T05:12:44Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "Nike tariffs",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Action collective aux États-Unis pour rembourser des droits de douane ; effet indirect, concerne surtout les importateurs américains.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
+  },
+  {
+   "id": "973081fcd3de",
+   "title": "Shein faces $100M FTC settlement over supply chain, cotton-origin claims",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM0VmcHlqZ1cxRThJV3hkOVVFR2ZfS0lrSjV2dGloZnBrNHQwa1pQaS1kMmdkR1hPdlZjcmlKWWgzZkdMSXNKMDhhWU54amlUSHdHVFZHQ3M5THpxNTBXd3Zsd0hQTjZzeXpPMjdIelJsTm9uTmh1NnA4R0Fmd0ZobnB3NlZkU1EtVFVOQU45ZzNsV0pjUnVxV0JnUUFqYU9uTVBDVGQ3ZEt6Uzk2dF96LUExTGJqUQ?oc=5",
+   "source": "Supply Chain Dive",
+   "domain": "supplychaindive.com",
+   "date": "2026-12-03T08:00:00Z",
+   "first_seen": "2026-12-19T05:12:44Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Xinjiang cotton brands",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Sanction de la FTC contre Shein pour des allégations d'origine du coton ; signal que les régulateurs contrôlent les mentions d'origine textile, à vérifier chez Nike.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -9552,6 +9744,28 @@
    }
   },
   {
+   "id": "edf2289061e5",
+   "title": "Worldline, soupçonné de manipulation financière, a chuté en Bourse",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa0NBdFZBOXRhT2hhZXFQNXkzZ05EVUQ4dFFiYktfSnhWZlJHMjZ3VTl3U3ZldlFwNmdvYXdaQmd1aEh3NmtFU211Rk96blRSUEI3cmNJai1iWUJYRnJTQ2F1VnBmU3Z1MU8ta1hPNjY5WUF6dkNpX1NHbWVuOGpNVDVnV0tIRTVkOEoyTkRxcXk4cTN2T3V0eWFnWDZIV0xEaDNadEFmSGJUY3pKSG5Pby1qZ2VQVHVFQWoydjQxQzZKVzF2cXVsTjdNanBoNWx4NDFV?oc=5",
+   "source": "Les Echos",
+   "domain": "investir.lesechos.fr",
+   "date": "2026-11-23T08:00:00Z",
+   "first_seen": "2026-12-19T05:12:44Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "911f4f47371c",
    "title": "ATP - Finals > Alexander Zverev, après sa défaite en finale contre Carlos Alcaraz : \"J’ai en quelque sorte joué sans ma plus grande arme car j'avais très mal à la cheville\"",
    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQRnNQdHJCR04zenFnY1JfVkxIbzJtUkY5bldTSzBMaE16R0VnZC1VN3ItUF9nQktQTWhvTUhyRXVYWi1PeGItRi0wa2pIVGRhNWNuOHVGRUxHYm5TSUdhZzRzY0NGMThPNlpTSUFTNUtNZ2toalNxOF95UjlhS2NIOGxyeGtISlNTRmZ3QTltdHVVME1UdWNwUWVRUWFXZTdkVEg4c3QwT2MxM2RaZDREVWdiTDcwaEp5M2hvU0VNNnh2bHo0T0hFc0NWalhTNDhlVUVOaUVrVWFUS2IwbTUtMXpsaDhNX3JDTVF5Z3FGZ3dIS2prY0hkRnlJZkk4QkdkRk5IbUJsWXc1WWJ5MjcxQmJJQTJCdjZxYnJFYkp3?oc=5",
@@ -10510,6 +10724,29 @@
    "axis_original": "E3"
   },
   {
+   "id": "9e10178cca0f",
+   "title": "ATP Finals : dates, joueurs, programme, prize money, diffusion TV… tout savoir sur l’édition 2026",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQnYtOWVmbjJRYUd1UVpPd3NrWi1uckw5RHNtaE95WC13MkFuS1dxUjREQWZDZF90OWVGQzdGX05yTk1aT3hlSWFIT0pBTXllQmdZSVROVVpsTDQ0aVRfV0c4cFVwb3kzZ0FEMXRHbFdFUjVYU1BkNHdsaXNyRVFyT25wSVdsazBqcEozUmhpYjFZMEh0QmJ0S3drTlI4aFhWVTU0eEx3bG1jdDB6RURLSENnNVZHT1k?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-11-21T08:00:00Z",
+   "first_seen": "2026-12-19T05:12:44Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Programme et diffusion de l'ATP Finals 2026 ; fenêtre de visibilité en fin de saison pour les joueurs et les collections tennis.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "211131909041",
    "title": "ATP > Mats Wilander très inquiet pour Sinner : \"Revenir après une blessure aussi longue et retrouver immédiatement sa domination, c’est impossible. Ça pourrait prendre environ un an\"",
    "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPVkdKdldLM3ZQbVRNSVJSZEJkQW43ajR0dTBiemhhbldhcVZHUkNEU1VmRW1IelQ2bVNOaGU4blcxRGgxOXhRd09lUlZKMmpWYnQ1U2xyYXQwcS1CZUtiUE1Ud0tMcVlkdFNXd3BWQ3d4Yk1ld0FOWjVGb2drT05Ic0dSblg5QzZraTl2TzFVRnNfZFFNVnB2YTBZSF9vTkMwZE9BVEdGTVYxUGJwc2wyYkhacFVISXFCc2NxQkhvaDMtNWhhclFad3gxS3YwYlZyTU1BRzhvWFlhVDFuY3FiRmw1UGFFY0RKV1VFMVFMeW5nbG5QUVBxU0U3WWhzSG5sbVNWODFNSzVGUm15NEp6ODVzV3hrVHJIbW1lcndjSE1aSG8zb09VYQ?oc=5",
@@ -10963,6 +11200,30 @@
     "r": 2,
     "impact": "Un journaliste suggère qu'Alcaraz, joueur Nike, serait freiné physiquement : risque de baisse de visibilité si une blessure se confirme.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "c50e4910e9d4",
+   "title": "« C’est frustrant », reconnaît Cahill au sujet de la blessure de Sinner",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQUNjZ0ZiT0FNZV9OM2l2c21LR2Z3UjhOVktmSk9qQzhLWkVVcm9Rd3VvLTlZdXNHSGtNcWpKX3prMG01SEJtcXVKcGo4bmUxUGh1dDMyeE0xNTJTLUdqMlRDa2c5OGZFSFBfb2dqN0c3a2Y2VHpzVEJVS1NlcTlDUHRNVTg3bmpYNTVJVQ?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-11-20T08:00:00Z",
+   "first_seen": "2026-12-19T05:12:44Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Blessure de Sinner, joueur phare de Nike, qui peut réduire sa visibilité et l'effet commercial en fin de saison.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -33510,5 +33771,5 @@
    }
   }
  ],
- "ai_updated": "2026-12-18T23:47:18Z"
+ "ai_updated": "2026-12-19T05:18:18Z"
 }
