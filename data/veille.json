@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:07:54Z",
+ "updated": "2026-12-19T17:05:29Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,36 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 10,
+  "added_last_run": 5,
   "feed_errors_last_run": 1,
-  "rejected_last_run": 355
+  "rejected_last_run": 360
  },
  "items": [
+  {
+   "id": "4b4eefaab4b0",
+   "title": "\"Je ne suis même pas autorisée à être aux côtés d’un être cher\" : la championne de tennis suspendue pour dopage interdite d'accès à l'open d'Australie, elle ne pourra pas voir jouer son compagnon",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNYjljRm9RVW1IRW1DajJJeWJYYVdhZEdXZHpqZ2wzTXZBMlBQZHFFTDV3akExRFNvMTJJM2hoMHJEelphTXhfQmhUTzFHaDlwS3drY05hMlNUaFZncDl4U2xNUnRnbkFITWdYY0NaUjgwVEtnQjJYOXNYejVXSzQwNkxnNXVYYmNMRmd3NE5sMFVFT25HaEh3LXZmYnB3RlZhZVdZNTh6OFVJTElsSGsxVEJqMW0yMjFZVHlnZTdMNFlVSEpkNjl2dGJOaFRCZUdMRXYteVJZZ3ZJSF9laEhta0RQNUQ5STBLTEdhWDZWYlBseG1Wa1Jwa2ZuV2V1UUxEUkE1VXR3TEZLQUdwcHlhZUp6cVNlZUlJdGdtX040QkpXS0pSc2c?oc=5",
+   "source": "ladepeche.fr",
+   "domain": "ladepeche.fr",
+   "date": "2026-12-19T15:13:00Z",
+   "first_seen": "2026-12-19T17:05:29Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 6,
+   "signals": [
+    "suspendu",
+    "dopage"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Sanction antidopage visant une joueuse, sans lien direct avec Nike ni avec les ventes de Tie Break ; contexte de gouvernance antidopage du tennis.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "25987a1159b3",
    "title": "ATP > Les choix forts de Carlos Alcaraz avant de défendre son titre à l'Open d'Australie",
@@ -100,6 +125,51 @@
     "r": 2,
     "impact": "Participation confirmée d'Alcaraz au Six Kings Slam avec calendrier adapté : visibilité Nike à relier à l'axe E3, effet direct limité pour Tie Break.",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "7209a4c7b829",
+   "title": "« Si Alcaraz peut attendrir Serena Williams… » : Petkovic raconte une anecdote à l'US Open 2026",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZkdBUVRZRVpmdVpYWDFmRV9RcWRrOXBZQktfSzFYQ0NlWllfaHNwc21qUlYxb0o3WmV0NnRBeU8wWkRfN2Q3bzNBOWZ3VFVnNjROTXBIWjdhWHZnOHdpX3lUWm5hX3NldnEyR2FMN3J5MjVBakgwSFFRRGhMTVRMUmVYcHJQUUk?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-19T07:21:19Z",
+   "first_seen": "2026-12-19T17:05:29Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Anecdote personnelle sur Alcaraz, joueur Nike, sans donnée commerciale ni effet mesurable pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "fe7485f99e62",
+   "title": "Nike Issues Hiring Freeze , Further Costs Cuts for Fiscal 2027",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-hiring-freeze-costs-cuts-fiscal-2027-1239506340/",
+   "source": "wwd.com",
+   "domain": "wwd.com",
+   "date": "2026-12-19T01:00:00Z",
+   "first_seen": "2026-12-19T17:05:29Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike (shares OR stock OR wholesale OR earnings)",
+   "origin": "GDELT",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Gel des embauches et nouvelles baisses de coûts chez Nike pourraient réduire les moyens de livraison et de soutien aux revendeurs, dont Tie Break.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -1915,6 +1985,30 @@
    }
   },
   {
+   "id": "113f573b727f",
+   "title": "Officiel : Alcaraz disputera l'ATP 500 de Barcelone en 2027, un an après sa blessure au poignet",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVkV2Vzdral9ScklrUUZCN09VMmt0TExYMXdJNWd1bG9Ea3MzbVIyQ2x2QzZxVUVHM0RGZXlDYk9hT24wU0RJLXBoT2g3MnhkU2hwNWhFb3czMm5Qd0p0RzQ0QkR0TUlZb1VHRS1CeXl2YVRUSkNiMjluV3FPYnNmNzNvMGVCMkhkQnN5eHVBZEs?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-15T11:26:31Z",
+   "first_seen": "2026-12-19T17:05:29Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Retour annoncé d'Alcaraz à Barcelone en 2027 : calendrier utile pour anticiper la visibilité de l'athlète Nike et les opérations commerciales associées.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "930f15901eff",
    "title": "India-US agree to trade deal, targeting $500 bln trade by 2030",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
@@ -2813,6 +2907,28 @@
     "r": 2,
     "impact": "Les marques de chaussures s'inquiètent de la rapidité de mise sur le marché après deux ans de droits de douane : risque de collections encore plus tardives chez Tie Break.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "fa7667243267",
+   "title": "Un an après son arrivée chez Kering, Luca de Meo peine à redresser Gucci",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNblk3WmNwZmttZEZacUpWWlgteGI4Q3FUODVCTjQxeElubC02dlgxdWhMendfYUgwWUtyZ19rbi0wam83Q1FuazRTVHdnT2JpNndJVWpTUzFEcktBU19Gbm9aVDYwLUlydXIwLUFzSFc3V0w2YV8zTTVaRk1lclNxeTQweDM5ZUZjaGxrdFp5THdWVDJaMWtNWmJrdmlIVDhTbUdqZGxueWRxSl9RLU95U1dNeU4zdXFBb2RZ?oc=5",
+   "source": "FashionNetwork France",
+   "domain": "fr.fashionnetwork.com",
+   "date": "2026-12-11T16:48:03Z",
+   "first_seen": "2026-12-19T17:05:29Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike résultats trimestriels",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -33860,119 +33976,7 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "40442bf34031",
-   "title": "Container Ships Return to Red Sea Slowly Despite Houthi-Saudi Fighting",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeHhuNDVfcHRhcjRoc3RnOWRlTFc5dk1oWmhETFIxOGh5aXdqcFhYTFB1bk5IRHBZUWtpZHc1dXJ3NC1xTGZ5NmJLR1RydjhZa0NhS3pLdzVlbWtVVlp1R1JLYTNiX3ZjbWo0czF3VDFSNmt2QzFOa3MtN3RCeDlpUlZfSQ?oc=5",
-   "source": "Bloomberg.com",
-   "date": "2026-09-17T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E2",
-   "lang": "en",
-   "query": "Red Sea shipping Suez containers",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 6,
-   "signals": [
-    "houthi",
-    "red sea"
-   ],
-   "ai": {
-    "r": 3,
-    "impact": "Retour lent des porte-conteneurs en mer Rouge : les délais et coûts de fret Asie-Europe restent tendus, ce qui peut prolonger les retards de livraison Nike.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "5d62b50699ff",
-   "title": "WTA Finals will move to North Carolina from 2027",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmxZeUluNDdTblU4clJHamNuU2FlTnZnLUxXVVRNYUdHTERZRXJsVTI1NUNHallWaXMwZHJuMHJCV0lrYXBLU2Q2bFVaV2E0ZWU2c0RlS2xQbEoyLWRpWklmNXAySXk1STQzckp0SWJkY09kMDhuSjROR3I3eVJDeHdERklvOHdjNmZQaEZYaThkWnRaLUx3eXI4aWV6eS1HQlA4YWNTTTY?oc=5",
-   "source": "The National",
-   "date": "2026-09-17T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "en",
-   "query": "WTA Finals Riyadh",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Déplacement des WTA Finals en Caroline du Nord dès 2027 : modification de la géographie du calendrier féminin, à anticiper pour les campagnes de fin de saison.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "2eba9a79ea85",
-   "title": "Tennis : la Russe Anna Blinkova naturalisée française et nouvelle n°2 tricolore à la WTA",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbUJ1a2hnTVhnNHdFejU1czhoZHhheEVXY2NybXpkUWw1VXgzS0liX0NiR3JhQ19lbjJuTTFDMGJMR2NBakFEVC1LUmdtWXZQamUtOFNtWHc2bjRRSTNYSnA3NXBOUmtUa2l4NE96VXA3ekh0cDZFMXJPZFBNUm1CSWVIZ0ktM1AwYnFfUUQ3eDVWem5HTHdPWWppUUw3dmJVN0lSVk8zOVVBT0tGUUdwbjJmcXdHNmhPSFdJOU5rNWdkMzZlTU5FZG1mOHRuQ0JsRWh2c0NPN3F1Y1U?oc=5",
-   "source": "franceinfo",
-   "date": "2026-09-17T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "marché du tennis France",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Anna Blinkova naturalisée française et nouvelle n°2 tricolore : possible relais de notoriété du tennis féminin français ; le titre ne cite pas Nike.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "T5"
-  },
-  {
-   "id": "889772199a3a",
-   "title": "Adieu les Air Force 1 classiques, Nike dévoile une nouvelle paire de baskets en édition limitée",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTnBWZktwSTFtNGNGdU9Bc01HVmJ1Z3JDN0NVNXZRZ2RDSHFCOFVialEyeFloaGVQaHhlZ1I4VDA5VndBVnNxMXJmWF9lSGMxUllZX01CYmFKd2xadHc2S3NONDlRMnRIU2pOV1gyMEc5N05peUVqazJlTzZQd0UyOGhnd1ZKYjJvZ1l4cFhodTFGSWpFaHN2aVR2bFFQVTRZSy02V0hoYVBpZVlfWXNqTWVZOHdZd09OeDdXdjdUcFQtWjVoWVMtQ2kyQnhMQ1RPTlgzRm5SZGFtZms?oc=5",
-   "source": "Le Figaro",
-   "domain": "lefigaro.fr",
-   "date": "2026-09-17T07:00:00Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike travail forcé",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Nike lance une édition limitée d'Air Force 1 : nouvelle pression sur les collections, à anticiper pour les sorties produits en boutique.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E2"
-  },
-  {
-   "id": "8a52cc9996bb",
-   "title": "Nike : les résultats du premier trimestre pourraient décevoir le marché face au ralentissement des ventes, selon UBS",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcVpEUnFkZW0xZHZES3FDRXVZTEw4ZlM0akdGY1pUdVFUekhwbXN4aUotU2hwaS1yZTN3WGhnbXFiOEI1U2RJTVRLck9abkRlME94NC1Mc2RXM1o4OUxuU3V3MGFJNEVfdS1KYjlFYkhqeXVpTzlkcmQxU2dpU3Y0U3A0WmlaeHlManNwc3BWVVl1OVZnem1hSVBQdHFQUWlONGxEczBLY0dNc01nVHFkZ29CT3M5VjJCdUcwTmdjR1BzYVRIQjdfS3FSZHdJLTQ0WnI1OEtZNGo5QWVmeFE1c3d5R0xKMFhkVm01Sl9MQQ?oc=5",
-   "source": "Zonebourse Suisse",
-   "domain": "ch.zonebourse.com",
-   "date": "2026-09-17T07:00:00Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "UBS anticipe un ralentissement des ventes et des résultats décevants : risque de tension sur les investissements en distribution, à vérifier aux résultats.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-19T12:12:46Z"
+ "ai_updated": "2026-12-19T17:09:48Z"
 }
