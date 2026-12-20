@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:18:29Z",
+ "updated": "2026-12-20T00:58:11Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 11,
+  "added_last_run": 1,
   "feed_errors_last_run": 3,
-  "rejected_last_run": 362
+  "rejected_last_run": 358
  },
  "items": [
   {
@@ -2116,7 +2116,13 @@
    "score": 3,
    "signals": [
     "blessure"
-   ]
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Retour annoncé d'Alcaraz, joueur Nike, peut relancer l'attention médiatique sur la marque et les tenues en magasin ; date et état physique à confirmer.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "113f573b727f",
@@ -8787,6 +8793,28 @@
    "ai": {
     "r": 3,
     "impact": "Nouveaux droits de douane américains jusqu'à 20 % visant l'UE : risque de tensions tarifaires transatlantiques pouvant renchérir les produits Nike et compliquer la politique de prix de Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "7eb712038313",
+   "title": "Jannik Sinner opéré du genou, le numéro 2 mondial entame une course contre-la-montre pour retrouver les courts",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVDJ6WFBzaU45WE5XejFLOHdINEhCVnpHSy15ZGhjaHNkSWM3eVRVV3pLdXNrQnlCc0h1RXBrVDNoVTZmU3FwS1R1cTEzeXpWRW5YMzlTSzBaNDFBQ1NDVnM4cUo0QUNvRUFwdjNrbC1qTy05VzRRVUxiX0lFUW54ajBXWHk4NDBEbTk0aV9sN3pjQTUtVzMtcVAxSEY3b2ZvSDN2ajlnejVKYTFHQVk5cDRnWW9hZHZ0XzloMGtjc0s5c2pzeGxkT1NCcnp0SkxRTlVqaU1hTWdqTDJrZXJONm1mVk9Jc28?oc=5",
+   "source": "Sud Ouest",
+   "domain": "sudouest.fr",
+   "date": "2026-11-25T08:00:00Z",
+   "first_seen": "2026-12-20T00:58:11Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Absence du n°2 mondial, joueur Nike, pèse sur la visibilité de la marque et la demande en tenues pendant sa rééducation.",
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
@@ -33965,28 +33993,7 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "e4d596659006",
-   "title": "Kylian Mbappé quitte Nike pour On : qu’est-ce que cette marque suisse qui attire les stars du sport ?",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPbzEtTXZmN1pJYWNpbk85b25YVXlMRHpBODVXaXMwM1pxMEJfMktMT0w2TFRPQ2RvcDdialBWMUdXaFlpR0hya3o2Tm1HcUx1bGUyRG5CSm1VX001TGNOenVWNFZMcTk3UlVwQl94SEs5VDVSelhkWVJKY0NiNVdTTnBTNDVGRDFKbS02Q0EwQlhKa0VveGYybEFrTGN4MnNuc011X29GZWE2X3laNk1RVy1WckdBbTIyLTBkMnhkUnVUTnFiN05ibEtVSmUzR2JvMDIycUNTSDJuRzFJWEtWXzJ1QTREbF9Jd2xvRnlsMDRqcFJwYVp1b0RObGJON2NHSkNOc2JjQU8tWFZDZHhqSjFwTWd5enBPcVE?oc=5",
-   "source": "Ouest-France",
-   "date": "2026-09-18T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E1",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Nike perd Mbappé au profit d'On, marque suisse en progression ; pour Tie Break, signal d'une concurrence accrue entre équipementiers sur textile et chaussures.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-19T21:24:11Z"
+ "ai_updated": "2026-12-20T01:04:01Z"
 }
