@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:05:25Z",
+ "updated": "2026-12-20T23:34:22Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 5,
-  "feed_errors_last_run": 2,
-  "rejected_last_run": 364
+  "added_last_run": 3,
+  "feed_errors_last_run": 4,
+  "rejected_last_run": 359
  },
  "items": [
   {
@@ -125,6 +125,29 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "883cc229f138",
+   "title": "Zverev regrette : « Nous aurions pu prendre le relais du Big 3... »",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZW1lNVB2c2dEWUlvQ2JYNklQOTVFS1NnZGJNcHdTeVdOQTR5QVBhY0xsTC16RU5OMGlURkdnRktCc1BMazhHTC11X0Q5TmlJLWNMNzJKOFVKLUNOT3ZQcGRZeTd2SUNnclNYblA0RWMtVG5RelpXcDJpVFZnSDl0ZlBOckZRRlp2ZEJPUVM0dGU0Zw?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-20T08:07:12Z",
+   "first_seen": "2026-12-20T23:34:22Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Le titre ne mentionne pas Nike. Propos de Zverev sur la succession du Big 3, sans effet direct identifiable sur les ventes ou l'approvisionnement de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "b99388583831",
@@ -2887,6 +2910,28 @@
     "r": 2,
     "impact": "Des visuels de chaussures d'Alcaraz pour l'Open d'Australie 2027 pourraient anticiper une demande client et influencer le calendrier de commande Nike de Tie Break.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "f980cfcfc128",
+   "title": "ATP > Le principal souhait de Carlos Alcaraz pour 2027 : \"C'est ce que je veux avant tout\"",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40QkJoakhMRm5ZUkpGY3VNQmRqa1hOUllCNlh6WXFGVlQ3eEFtY2pMdlJyYXZKaHdqSDk5aHNDUUUwemNEN3hhRjFPeThTZw?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-13T13:52:00Z",
+   "first_seen": "2026-12-20T23:34:22Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Le titre ne mentionne pas Nike. Objectif d'Alcaraz pour 2027, à suivre seulement comme contexte du calendrier tennis et de l'intérêt client.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -5752,6 +5797,29 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "df569ce51053",
+   "title": "Zverev, Sinner et Alcaraz rejoignent deux trios légendaires du tennis",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLVdLblIxR1RoNXJXXzBLTm42TTdxT3VnRFd1QVN0UGdYTkRvUHd2YUdfb2puTDNWNmFZeU4yZHk2eUpBaDBMUUctaXdIaDhlNUctXzVlTTQ4dkNCc0hWREZzakFnWHJIRnYtS0VUTmJ0RlFDLUVPZVFjai1FbHhhc3JmSEN5R2IyMTNVWA?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-02T08:00:00Z",
+   "first_seen": "2026-12-20T23:34:22Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Le titre ne mentionne pas Nike. Référence à Zverev, Sinner et Alcaraz dans des classements historiques, sans effet direct identifiable pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "83860667b210",
@@ -33942,74 +34010,7 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
-  },
-  {
-   "id": "c791111cd2b9",
-   "title": "US' Nike unveils custom speed suit for Keely Hodgkinson",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVmJ6R2YtWWdLc2lJTVJ6M2E0OGc4dEFXN2NIakVrR0dBX3diaXIyTFByWFJDdUxvd0lNRUN5Y2xVeWRYU1BxVUF0YkRfUFJnZFh2UDNqTUJDQ1huSTBWLVl6dGg4bjNTeURiWmlwNU5sd2c2YkJNMUpNdmpTM2tfRDFQcG1sLWNkYVZFa2J2VkNKSzdESXlwRDR3cWZCZ2l2Q0dCNHFORU5IaE43REF2aURqX3FZWGtIN3Z3M3MzYmo2ZjQ?oc=5",
-   "source": "Fibre2Fashion",
-   "domain": "fibre2fashion.com",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-17T15:35:40Z",
-   "axis": "T4",
-   "lang": "en",
-   "query": "Nike sustainability",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Combinaison Nike pour l'athlétisme, hors tennis ; aucun effet direct sur les ventes de Tie Break, mais illustre l'innovation produit Nike.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E2"
-  },
-  {
-   "id": "c2612813e13a",
-   "title": "Converse pulls ad after backlash over ‘racist’ imagery",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ2ZkREdnWlp4b3dyQlQ3ZUZTVHJGcUZnbHRkUGktYlV5a1NROXhwSm1KdXdSbXlHR1FfMng3ck1RZ2ItRk80VEFfbjVaQjVxY0xzOUo4TnFGS25VMzE4Ym41ZkRBOTBEc0NRdmVIX3l3MGlVSVJtX2c4Tm9kdjNkSWxn?oc=5",
-   "source": "CNN",
-   "domain": "edition.cnn.com",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-18T18:38:42Z",
-   "axis": "E1",
-   "lang": "en",
-   "query": "Nike political controversy",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Converse, marque du groupe Nike, retire une publicité après des critiques sur une imagerie jugée raciste. Risque d'image pour le groupe, à surveiller côté clientèle de Tie Break.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "eb8b0a92b1bd",
-   "title": "Converse apologizes and pulls ad that critics said evoked racist imagery",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaW9SSzYtTHJOd0ZrYmM2UU5FRThLQktPc1g5ald2cDJNVUZFTWt6SUpoWkVMaVIyZFR4M28zWjNocWVaaG1ENXJROGpJMEtwNDFBQkR4RjI4QkdrWVZwRjJ6VHhONVpVRUtyQ2VvUEI4QUJxeEhjTVEwRGhSdTBFbU9tNWttSUpURmc?oc=5",
-   "source": "The Guardian",
-   "domain": "theguardian.com",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-20T11:37:27Z",
-   "axis": "E1",
-   "lang": "en",
-   "query": "Nike boycott",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Le retrait d'une publicité Converse après accusations de références racistes illustre le risque réputationnel du groupe Nike, avec un impact probable limité sur le tennis.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-20T20:09:47Z"
+ "ai_updated": "2026-12-20T23:39:52Z"
 }
