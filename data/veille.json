@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:32:54Z",
+ "updated": "2026-12-20T20:05:25Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -10,9 +10,31 @@
  "stats": {
   "added_last_run": 5,
   "feed_errors_last_run": 2,
-  "rejected_last_run": 362
+  "rejected_last_run": 364
  },
  "items": [
+  {
+   "id": "41676a4d451f",
+   "title": "Tennis de table - Tournoi national de Parthenay. « Un honneur de jouer à domicile », l’entraîneur et joueur Morgan Richard n’a rien lâché",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNRG9LRmFWN2w2RTk1dVpUNUV0NnJhMExWOWNtY1ZyVW16R0dUdUhSeEpFX29zblRfU2NTUUdqb0xucF9mUHdJRXZfNFZ5bnBYaVprVUt5T2lHYWpRMndNRkhCXzU0NG8ybXRxcFhHNXFzaEZIdzhheWV2YnhuTjNWQVhCS0tqdW1EN0ZZZlluWVJsby05Q0dTeXVvRGVrYTNnd0FCamtPWFhRSXl6YWRZbjA3cEF0d0hCY2duQXQ0NDYtcTRQcVoxeDZzS2RkdlBNbDBOVnBNSGxVSjAtMk1Za04zdkdjTjIwdGVnM19vLU1ub1c3aGZEbXdETnRfdHZPQlhLS0FSQ3I2cXhETllJS290aHpJdFJPSmthR1RUQVRob19hODJpdHJDTl9FWlpXX3pXQTh5OXhkZw?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-20T14:57:09Z",
+   "first_seen": "2026-12-20T20:05:25Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "47abb55b68e4",
    "title": "La Six Kings Slam 2026 a son tableau : voici les confrontations d'Alcaraz et Djokovic",
@@ -34,6 +56,51 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "834d773a5232",
+   "title": "The 2026 Six Kings Slam has its draw: this is how Alcaraz and Djokovic's matchups are set",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV3k0QWVRRGVqRE4xMjRLLURNQVhNc0pTanFJMXBJc3lzeUdoelY4S2M1dXZZT0NPV1c4X19YQlhLWDN3WDB0WDJZMnNBUXpxMm5vbVVHUWdFRWlRUURPbW1FOVpIV1pwWlBNMjc4X0RUNWZCaGZjcm4zUlN0ZnF3NURlSVEzM3doamFaX0o4Yk1oeVVrWFlhQldFcTBPVG42aUU3SG4zZndla09hbEhod0I2VFMtMnQ0V3h4a29LUk9fUl84alFzYm9B?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-12-20T13:19:16Z",
+   "first_seen": "2026-12-20T20:05:25Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Exhibition soutenue par l'Arabie saoudite avec Alcaraz et Djokovic, deux joueurs très visibles ; effet indirect sur l'image du tennis que Tie Break vend.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "f5d12160b3fd",
+   "title": "Kyrgios compare Alcaraz au Big Three : « Il a la mentalité de Nadal, le talent de Federer et la capacité de Djokovic à briller dans les moments décisifs »",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdFc3Yl8yQ3JmUktoZ3ZNX0d2QkRlMnFhbTFlem4xWnBvSHM5NnlnMkNiNlB1RC1WMVJtX0pJdFBrcW9uWmk2UThicW9hbWVxc3I3OHdJb2JWd25xREhWY1ZnNGRVT3RPOXBqT3BCbjlDaWEyY0wtQkxiNmo0RnBSMllsa1NlR3JDY2NJ?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-20T12:26:15Z",
+   "first_seen": "2026-12-20T20:05:25Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Opinion d'un ancien joueur sur Alcaraz, sans effet direct sur les ventes ; peut servir d'argument ponctuel en vitrine sur la figure Nike.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "481e5c609cea",
@@ -58,6 +125,29 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "b99388583831",
+   "title": "Nadal-Djokovic, la finale de Roland-Garros 2012 qui s'est terminée un lundi : une histoire de pluie, de records et de revanche",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLTFMemRxSXVjNG11R3JwX3lMdHpFRFdEU0JvNjh5a183a18zMEN0ampheFNCSDg1NGxRbnFTQzVyM0xJWlBDOXNzbW9zczBHUkZYdGFaUkM4NzBVMDZOWThYd2pxZUNYV0R6YTRfVjRjY2theE1qZl9KNXh5VE5UNi1sZ1NkNU5mdGhfVmVjTU1uaHc?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-20T03:09:01Z",
+   "first_seen": "2026-12-20T20:05:25Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Rétrospective historique sur Nadal, ancien athlète Nike ; utilisable comme contenu de communication en magasin, sans effet commercial immédiat.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "4e0674f06c03",
@@ -6369,6 +6459,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "1d27e995ea03",
+   "title": "Coupe Davis : on connaît l’adversaire de Monaco (et ce n’est pas la France)",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdnRfaXc0MkFhMERmOEE3bGpucGJDSm1VcmFkMDRMMy02UWdoQmVfTlRlbktZNzJTWno0X0Q0UkgyRjNJUUJhT3VPZmVpV3JJdU53WVlDT2RXdVYtdXJ0YVhRWG14RUFxeGxLeUpzSDR3WFRxdUQxUmtuWmU2QTkyd1N5Z254cWc3VUVtTTlRTExsN1NKZ3FJdkFFQjY3SFhvZ0VZZnVmRDFDX0V3X19VMXJuNkJIUGhVU0ZoMg?oc=5",
+   "source": "Nice-Matin",
+   "domain": "nicematin.com",
+   "date": "2026-11-30T08:00:00Z",
+   "first_seen": "2026-12-20T20:05:25Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Actualité de la Coupe Davis impliquant Monaco, proche de la clientèle niçoise ; pas de lien direct avec Nike ni avec l'approvisionnement de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "9877c1110bfe",
@@ -33897,115 +34009,7 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "cd307d63ef7a",
-   "title": "Converse apologizes and pulls sneaker ad that critics said included racist imagery",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tSFktLURlZVExWDQzOVFQOFdwUVJCVGJfNkNCM0hOcllfazNOU2hEb0tIMVhPT2R0REtPRGdkcGpObS1ULWVrd3RRLXdiWmY5M1IzRE91RUQ0RzloYVNqdXRmcFJkUmVNakg0cVln?oc=5",
-   "source": "CNN",
-   "date": "2026-09-20T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E1",
-   "lang": "en",
-   "query": "Nike boycott",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Converse, filiale de Nike, s'excuse et retire une publicité jugée raciste ; risque d'image pour la marque et le groupe Nike auprès des clients.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "1cdea3c241e5",
-   "title": "Coupe Davis: déception pour l'équipe de France, éliminée par le Canada et privée de phase finale",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOR04xNlNGdTVmaEZoY2NMXzJpNzBmUGU2bjY4dkRWWnM5WWhocVBoTHpqS05MUU10ZXFySjRZVnc4eDJrX1QzNEREeFNxYVlpaENPaS1RNnFyc3lweGJ5X2xCS1Y5bnhkVzFJMDFjQkNnUlowUHUyQmIyTGVzLWZFcmNHdkZXNDFvaDFlNDdja3dMU2pTbXVvZUFBaThIcGZHYldtS1RNRjBRMUM1Y1E3aFJhOUxOLTFiZXA1ZmRraTlSeDNDNlFpUkcySnYyN3Jub3pTbjhHbmQ2bXVFT3k4OE9qTGRrVmlhNU1JalFQRTdlWEk?oc=5",
-   "source": "RMC Sport",
-   "date": "2026-09-20T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "marché du tennis France",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Élimination des Bleus en Coupe Davis face au Canada ; effet possible sur l'engouement du tennis français, sans impact direct démontré sur les ventes.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "cfe224d29fc0",
-   "title": "Tennis : Coup dur pour les Bleus, le Canada élimine la France en Coupe Davis",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUlZYNkltaG1UNjVsS0oxQldBaXlrMGt1TkR5VUNzOHdualZXVC1BcHJ1aXVSTTdnaF95MURWTWVNcWozMWx0akh5VVFhYVRQSUN4S0lMQktsMjcyNkp5TVBVTUlqbXNlRkUtM1dvTmxSRVZQNndsNXBNSzhUVjd6S2hsS1NDVFg3bzdFNFNkZUJjNmVPTEowYzBSWlU3UUk1bENrdlpwbW9nakExNFdr?oc=5",
-   "source": "20 Minutes",
-   "domain": "20minutes.fr",
-   "date": "2026-09-20T07:00:00Z",
-   "first_seen": "2026-10-16T09:24:30Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "marché du tennis France",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Élimination des Bleus en Coupe Davis face au Canada ; effet possible sur l'engouement du tennis français, sans impact direct démontré sur les ventes.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "572ef055c666",
-   "title": "PIF launches Tawrid platform to expand supply-chain financing",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWFh3TVdkcGhWN0dEVVN4VHZSQjR0MlZqM3dLU2dRNkFwTEpkZ1ZWazdGOEZsMzZ4WDgxclFMWUxnWTVfMVdwZV9jWEUxNUNqWVFHTDlOOUk3aEdocTZkNVBJaEtKbXRmRnEyektydjNJTlRSVnNVWkJEamtKUWI2a2pZVzgxLWJleTBLSGJiQ3otSnlRQlFrazNzVzZhMWozVW9ieWFn?oc=5",
-   "source": "Arab News",
-   "domain": "arabnews.com",
-   "date": "2026-09-20T07:00:00Z",
-   "first_seen": "2026-10-17T04:26:43Z",
-   "axis": "E3",
-   "lang": "en",
-   "query": "Saudi Arabia tennis PIF",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Plateforme de financement de chaîne d'approvisionnement du PIF : lien indirect avec le sport-power saoudien, sans effet identifiable sur Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "23c118b9a0fd",
-   "title": "Coupe Davis : le Canada de Félix Auger-Aliassime élimine la France",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdGlsTkVvcmdYdzRIZ2ZVNXJzNlh5LUUtTHNSMTBfVUxJVE9YeXgxUFpOMmFYa2VWX1kwNmZROE1peG9mMFdXOTc5VjQ3UUFLZ2lBR1Y1T3dCaUtudVhqRFhsWTRWNzlrRjNIYndzRHN1SnBVM1pKaEpJS2lBSDczYUs4VDZhX21YQVl5ZlZnZk0yNUZIN1hCTXozRUptaGRHNElhNjZhVnB3MDA?oc=5",
-   "source": "Sud Ouest",
-   "domain": "sudouest.fr",
-   "date": "2026-09-20T07:00:00Z",
-   "first_seen": "2026-10-17T15:35:40Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "marché du tennis France",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Élimination de la France en Coupe Davis pourrait peser sur l'engouement local pour le tennis et la demande en équipements.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-20T14:37:27Z"
+ "ai_updated": "2026-12-20T20:09:47Z"
 }
