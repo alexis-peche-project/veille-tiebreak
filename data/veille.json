@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:10:34Z",
+ "updated": "2026-12-20T14:32:54Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,57 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 3,
-  "feed_errors_last_run": 3,
-  "rejected_last_run": 359
+  "added_last_run": 5,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 362
  },
  "items": [
+  {
+   "id": "47abb55b68e4",
+   "title": "La Six Kings Slam 2026 a son tableau : voici les confrontations d'Alcaraz et Djokovic",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2ZlNjhONVhiSm5iZktPa2Z0T1hwVEs4cFVkc2pxeGo3cjM4MmM3R3VUbURXREx6Q2xLNm0xaTFvY0E4TGFPSUtFMXJ2eUVpMWZoS1B0Yzc4djhPYVR3UGtUQURndU1iN2tIVGdnNUNCU2E5V0h3X0hrVTB1bjJmclBDekp1U2loNlVJYTJ1ZGtqNWVpNFpSTDR1M1N3U2JYQTNicEFYMlV0eEF6cTVMYWZUdUN5ZFZNb3NCSg?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-12-20T13:19:16Z",
+   "first_seen": "2026-12-20T14:32:54Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Exhibition financée par le PIF saoudien avec des joueurs Nike : alimente le débat sur le sportswashing, effet direct limité sur les ventes.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "481e5c609cea",
+   "title": "ATP - Blessure: Jannik Sinner sans béquilles aux côtés de Zlatan Ibrahimovic",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1BERFRCZE03UTB0VVJZbXZra0NjTXBFdlhwZEsxeDloWWdFZ2c1NUV5clI4eVNDQ201bmxuSHF5UlQzeFluelhKRFVzdXpLTVg2cXZxeklyZkJqWXk4ckN2bHdjYkZQeFNra0kwUkVCdDBGUTVWR0VLRzBwckJLakwzbUstcC1TY1V3eEtEN2xjNWdEX2RHNkRNUnpxZThxMlRGT3F3NFhqcnd4NE9GXzY5bFQydTRD0gG4AUFVX3lxTE1uQldvVDNuSlVvRnBxUWNTeEI0a1lEZ1JFVE1RY1VJUW9qVmdEWEoyaE5zQkpjV3VnX1poOGVBUjNMNl91cFJwV3RqZk8xYkRpaDZGTnhzYlQyZzZmaU83aE50S1owcFBfd01mSS1fMC0xNXZXUE9ueWM1X0RoZFVvbnVTRWxldElKMDlTUkk0b29DOGRzd19HOXQya1lHY25zWVV0THpSTFBJVVFRMElBajl4V0NvN1c?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-20T09:05:00Z",
+   "first_seen": "2026-12-20T14:32:54Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Blessure de Sinner, joueur Nike phare : risque de moindre visibilité des gammes tennis en début de saison 2027, à surveiller pour les commandes.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "4e0674f06c03",
    "title": "ATP > Rennae Stubbs très inquiète pour Jannik Sinner : \"Sa situation est un peu différente de celle de Carlos Alcaraz, qui souffrait d’une blessure au poignet\"",
@@ -126,6 +172,28 @@
    "ai": {
     "r": 2,
     "impact": "Exhibition Six Kings Slam avec Alcaraz et Djokovic : à relier à l'axe E3 (tennis soutenu par l'Arabie saoudite) pour l'image et le discours en magasin.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "a5048efadbfe",
+   "title": "Six Kings Slam: Alcaraz et Djokovic fixés, le programme et les infos à connaître",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTEplanZUTzg4b3YxcFU3X3Rod0tyUzVTRDM3aW8xS2t1LVE3LVNNcXhRcjA3UUdLMjhuZXk4dzhhLUFKQk1ralhxamFlQnR1Sm12bW5aU3ltWGx3WklpbU9jU0p4QXpINE10NGRFdUUtMXdnaWJXZmlVSmR6bml0TVNic0hQekdZSGFMemgtMWJicGFWazU5SU9lWUJqOENsR2lEOENsdGNyRkkxc2gzSlJQVGpwVzY4S0xuSGd3c9IBvwFBVV95cUxQZVA3dUNtcjJlZzJ5cUZadFBaWG5KN2RZeGJZX1B2b1BGVHc4c3hFekpOT0Z6Mnpvak1URUJsbkdITWVMRlk2eGwwZmhKQUxiMUxnOGhSWUpkQTU5clBGT0pfeWdQVEtJZkRZSFFBTUVaa1o0R2VhUnNMNmpRVDNGVHBlUThyQ0k2YzFOMnBfNGdTNTFXdEtQV1ZrVGtFdlg3Z0QxTm1FTGFWOWR4ekZzSWJ0OGswSk1fWVY5eDF3Zw?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-19T09:33:00Z",
+   "first_seen": "2026-12-20T14:32:54Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Même tournoi saoudien : programme confirmé, utile pour suivre la visibilité des athlètes Nike et le débat sur le sportswashing.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -263,6 +331,29 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "811e9f85a253",
+   "title": "Vidéo - Roger Federer surprend le public brésilien en s'essayant au revers à deux mains",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdV8yNVdYV0M2emZJTXR2YlNRQlFZazlBSDctdGNfYWVULVRKT0Q1ZGVMb2NCWEpPUG9vTFVULWJiNDVQVFROSEUtNDNNU2tUSGhQQ0kyRVJLME5wUkNwWjZCNlFBUVptY2NPT0ViRUc5SXFKbXVBbmk3N3RtZlhSZE45YzVQT1V3ZWtSU3pRVjk?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-18T20:20:02Z",
+   "first_seen": "2026-12-20T14:32:54Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Vidéo sans lien avec le portefeuille Nike ni la distribution : aucun impact direct pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "cf3f62b62428",
@@ -11425,6 +11516,29 @@
    "ai": {
     "r": 2,
     "impact": "Programme et diffusion de l'ATP Finals 2026 ; fenêtre de visibilité en fin de saison pour les joueurs et les collections tennis.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "bee76d3b931f",
+   "title": "Djokovic s'approche d'un point de non-retour : \"Je veux jouer jusqu'à 40 ans\"",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOajN3TkRKcjhVUGU4d2pLdXA5anhVZWJoVTBPS0k0RTB3LWRQWHV4N3hvQ2lpRU4tdDQtMUw1dzgyNlB4STgzczFjdlctdkctUmNQSmNRRFE2WlNDUWNxUU5ValFQcG8tUm52YjR4bUltdFJVazhObl9RZ3N5aGVSeWVDd2UybnlScUp4QlNla1VCeFliOEJyV3k4YXZnLVBZOG1YRnlub1BJS3dVNU9J?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-11-21T08:00:00Z",
+   "first_seen": "2026-12-20T14:32:54Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Djokovic n'est pas athlète Nike : pas d'effet direct sur Tie Break, seulement un contexte sur la longévité des stars du circuit.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    },
@@ -33891,113 +34005,7 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "05721b9fe5fa",
-   "title": "Kylian Mbappé chez On, ce que ça change pour Nike et les Bleus",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdmZQTlpicG10bmMyUjNNTDc2R0hxTVVNNmtXcnZyeVM1M0UtMS1MVjBtOVJDck5UZGp1MlR5WTBVZ3dCSnQ2SWFqT0dISVgyd3AxODM5QkI1c2kzcHIyZUFqMmkwTHUwRGIyWW5PaWEzZXB6VWdHLWFISXNVbXhsbmdoZFNLcXBvZmRwV2ppV0sxYUJmazFIWmZLQzUyQmJsTG1QOXk3S2lIWC1SUm9XYjJaRnNubVNMX2R6UU1DSjg1dHhDUHV3SW9zbzMwemFtMDlj?oc=5",
-   "source": "L'Équipe",
-   "date": "2026-09-19T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E1",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Analyse du départ de Mbappé vers On et de ses conséquences pour Nike ; pour Tie Break, lecture du rapport de force entre marques dans le sport.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "d8fccf069d69",
-   "title": "Converse pulls 'deeply upsetting' advert after backlash",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12UEx4ZXdmY1ltNXJMYjh2SDNjWXJIeEZPUnhNS3FLT09ybk5DemxPdEI1YzNnazdZaWhRdnRBNDM4MldNdWltQy15dUtuU3hqXzVZUDJ4R1dySUk?oc=5",
-   "source": "BBC",
-   "date": "2026-09-19T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E1",
-   "lang": "en",
-   "query": "Nike boycott",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Converse retire une publicité après une vive polémique ; risque d'image pour la marque Nike, à surveiller dans la communication vers les clients.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "4c5c20b13fa8",
-   "title": "Converse Removes Ad That Drew Comparisons to K.K.K. Imagery",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qX0FSdFNFOEw4RG0wS21IcE1Xb1lWemlFcjRKUkJWaXFLd3RMbFM2aVoyNi1wRktobWdYeHJHbTVIZzJETHZQdzV6SVJ1Y1hSeUotRlp1Y29wMWJJaUFTR3k2NnQtNGczZGxYdmFCLXp5WG03REtJcGFXLUo?oc=5",
-   "source": "The New York Times",
-   "date": "2026-09-19T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E1",
-   "lang": "en",
-   "query": "Nike boycott",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Converse retire une publicité comparée à l'imagerie du Ku Klux Klan ; risque réputationnel pour le groupe Nike, à suivre pour l'image de la marque.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "4a62b04336cf",
-   "title": "Tête de série numéro 1, Moïse Kouame éliminé en demi-finales du Challenger de Phan Tiet 4",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSWxXU19qS05ZYTJKaHBvMFlxMDZqeVp4c0dIUUhFOUZ3aVluNHZ1X0phRzJ6VDhsVmJwNUtabmxnaG9fVW5xZmlxVWpHRW1MeERHQ0RXbmtXUVoyQVp3dDRHX1oxQUE4azllV21FMlFBamcyX3VWdDdkM192VU9rNG1BTHkzakpmMUtDWGkySGJtb1MwRmpSVWVPOTFOX1BnLVl5YXBpREpSOE1XSmNZSUZZY2FJTFE1RnE2bzZIdkxvME4wX0ZUcm0xcWs4ZWhJNFlF?oc=5",
-   "source": "L'Équipe",
-   "date": "2026-09-19T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "PIF ATP WTA",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Résultat d'un joueur français en Challenger ; contexte lointain pour le magasin, sans lien direct établi avec les gammes Nike.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E3"
-  },
-  {
-   "id": "e3bbd93a7e9f",
-   "title": "Un 'Six Kings Slam' féminin verra le jour à la fin de la saison",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaW1PdTZ1MFhReVVCSXhfT0t2bm9LMHBNX1lpLVVFTGJTMXFCTkpvcVVsaWRsR0VrenlXZ3RBRFBhM3lacmVndkltZnNUNEEzUnprVEdJTFNHcF81aWFVVlVFcUpVODQ1bkJpMVRtXzY1MGhuZVVLMDRNbVRFeWlfRmhOM0pqWVpqMV96LWR3aw?oc=5",
-   "source": "Puntodebreak",
-   "date": "2026-09-19T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Projet d'un Six Kings Slam féminin en fin de saison ; à confirmer, il pourrait élargir le calendrier et l'offre d'exhibitions tennis.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-20T08:15:44Z"
+ "ai_updated": "2026-12-20T14:37:27Z"
 }
