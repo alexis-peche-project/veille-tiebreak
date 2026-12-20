@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:58:11Z",
+ "updated": "2026-12-20T08:10:34Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 1,
+  "added_last_run": 3,
   "feed_errors_last_run": 3,
-  "rejected_last_run": 358
+  "rejected_last_run": 359
  },
  "items": [
   {
@@ -375,6 +375,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E1"
+  },
+  {
+   "id": "2acc6666daa1",
+   "title": "ATP > Daniil Medvedev : \"Si Carlos Alcaraz n’avait pas été blessé, Alexander Zverev serait-il numéro un aujourd’hui ? Très probablement pas. Mais dans le sport, il n’y a pas de...\"",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZm1jRjIwVHM2UXh5Mmh5X0p3YlBoRllDQk16M1BxcXI0RmNPcDRMQktydkh0aFV1ZDJmWkJNZEVDcGpXbUZnUUJ1N3pDSlVUdUVYV3FYM2I5RmY2WGZWSGZDSW5saXQ2bkhTLTVFOGg4ejV1OWVJaWZQT1NQZTJLTFJYU1pxbFRUbnFRNW4waHV6MVZTSndyMHdZNl94WU5RLTZJVF82MmRPTVB6VEROc2l6NmpURkU1QlZ1UUFfYXBhaXhqNnh2b1RrdWFpX2lobV9rZ2J6S0lzU2FqUy1vNE5JbDMyNTVPTTR0WWgzQWx4ODhYNkttdExicFRCbDUyM2xiN3c3eEJhMFVHYmpDa2p1ZW03eDlhRm5Z?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-18T16:57:42Z",
+   "first_seen": "2026-12-20T08:10:34Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Blessure d'Alcaraz (athlète Nike) citée dans le classement ATP : la visibilité des produits Nike et la demande en magasin peuvent fluctuer.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "2387fd1ba83d",
@@ -4436,6 +4458,28 @@
     "r": 2,
     "impact": "Révèle du coton d'origine chinoise interdit dans des produits américains, sur un secteur différent. Illustre le risque de traçabilité des matières textiles.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "0d6874d43e59",
+   "title": "Emeis : le futur départ du directeur général chez Safran refroidit la Bourse",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNN2Mwb1QwSkVBampBMTBkSFc2ZmJCaVViODNUcHhhaTZzVXZ1YWZ0YmhSR2luaEx0S3E5bGRncFlkSl9JdU1OWGh2WHY2MEZTR3NzVkVBVkp4cFlLeFBnZXdZNHhxM3NVTVNqeDBIS2Yzb2Z6V2JtV3l3QUZEODVKRll3ZTJqUjlsbE5uWFN5aDhnTGxPNmVPZGFoTzBobVFIRWxIbWdKUFdsRU13TjBsTTlQVmFkVkhUQjcwTzVTOFRaem45d0IzcEUyNDBaclRpdGsyTUJTNHozNFVYWjhCZg?oc=5",
+   "source": "Investir Les Echos",
+   "domain": "investir.lesechos.fr",
+   "date": "2026-12-07T08:00:00Z",
+   "first_seen": "2026-12-20T08:10:34Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -10887,6 +10931,29 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "86adaabb1ae4",
+   "title": "Des prix de Black Friday, sans le Black Friday : Nike passe plusieurs paires à moins de 70 euros",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdUVlblplRzhBM0h4aGVidlNXckJ6U2xwblVmckFJX19uZ0Q0TTlQYkFINGJtT1Q0azZsbm1wX3h4Q3V2SU90bldnYTEzZUEwVEVJcWF2dUxKWXZ1dVhqTDVQUjlYQ2x2cDY5ckZBWTcwTzhtTFhOVFc3UFRGbmUyczNMMUk2NmZlYzlZSDBZSF82RnBUekhmSm1vNlYzMWgtVkZKbkhsbE12RzllZXVPRmhaRHJaUXhwWGNzdG1qOFpVb0RUU2tLdDY1M3lMMEliWFRud3FiQWhJUQ?oc=5",
+   "source": "Le Figaro",
+   "domain": "lefigaro.fr",
+   "date": "2026-11-22T08:00:00Z",
+   "first_seen": "2026-12-20T08:10:34Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike travail forcé",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Baisses de prix Nike en France hors Black Friday : pression sur les marges et sur le prix affiché de Tie Break en textile et chaussures.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
   },
   {
    "id": "15c622aae3d0",
@@ -33930,70 +33997,7 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "f33d61ac0e6a",
-   "title": "Carlos Alcaraz vs Jannik Sinner net worth comparison in 2026: Career earnings, Grand Slam prize money, en",
-   "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOMWtjZzkzZmtVc1pfN3JCczQ4Ri04bWxvRjFmN3RhNHctUVRvN0ZudUpKbTdjMlp0aVlDOUtjS0c2WHJIY1NSSFlIY2lUc0ZuaXktQS05NEZpOXdCN01QODdKV2dWdUtZOHNpaENVMDQwWUNLcFUxc2tMUklWbkMtSVJCV2FDdkJyZEFPbkg2MUVTZDJ5cWJ3RlpyOWdqdzdIeVBBbmNyTmhMcWJiZ0M0NWVtYTFTX1o3SXFSbU5SVkZ2ejhXa2FsemhZamM5TEdqQ3VieVRTOGdLQno0QW5hQVY0bS04eDJyQVF3Vmg5TGZRWVpSei1fZEFManlrQml6NFo4SWJpVmw2bDdPbk9GZDJma3BaektrUHNaaDlUYW1NR084TXktbTM2WS1fWHBMbDdPajkxUjlTZXI5Smp5UUpaUUYzbGV4MUMtdW1MWVdaWU9IOTBrMDR1bUMzMGpjbVpkUWxuM3d5WXJMU1VB0gH0AkFVX3lxTFB4NW1uTFllWk9td2p5SXpwbHRBanliWGM3ZXNiX1FFaVAwei1DbXlXQTdiRFFFb3V1c3paT0Zrbk1Gck5UcG5zUWNELVByT0xWdmZVcndHRDBHa2ZuMG1Ra29JZnZLd3FHRVJMY0VTLXN2UVpHQy1HS0lPMVY3cmJocGFwajByTkVJbmVSTkp2VGU4TWVjem9hTFJzRm1MLUhjS01iMnUwY1ZTSkthYzFFMmFiei1lOHVZYUhpRml5R2UtSTNUT1NQc3EtQ0gybkFoTlczWF9YMnRsLWlja3RUVXIyaHgwRUtnZC1jamM4QmpZRUVOT2txVUJ3cVJ4bGd5RTEtVF9EeTFibkZrT0gwNmI5ZHFXNHNuTlVnRnJnSklxUGJnZVBFNGlFTGtueG5tNmJlaUdSZUZlWWpfZExrVV9kRTJocE1wRmhPVlRxQ003cXEyWWZfYmtMS2F4WU1BRW0td2p0Tmt6TnMzYWJRUElYYQ?oc=5",
-   "source": "The Times of India",
-   "date": "2026-09-19T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "en",
-   "query": "Sinner Nike",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Comparaison des gains de Sinner et Alcaraz, athlètes Nike ; contexte d'image des joueurs, sans effet direct établi sur les ventes.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "c144f01cd9fd",
-   "title": "L'équipe de France de Coupe Davis très mal embarquée contre le Canada qui mène 2-0",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNi1najdVN1ZkRVlYZC1idFVSWGl5U1hsRUJSQ0UxRHB2Yl9ZS2RpdThUTDlFcm04eDBBTWQ4bFo2aHBnckVXQkxxRmk2bWhSaHh5UmNFeGVKYVpIMEtQUE9ZTzAzMFE2ckNJTk9wTnBzSi00dTd3dkJiLWRXRmQ5MlQ1N053MmRSZmI5T0NtOVFMNXU4ZXkzTGJtd3JpMWRtNnhqSU5VRzF4cHI4bU1xMDdWVHJNV2x3TU9JMzZndVFBN1MxeTdnNnc2TEZObklvYkc1QmFWUHRwRDV2eHpaTQ?oc=5",
-   "source": "franceinfo",
-   "date": "2026-09-19T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "marché du tennis France",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Équipe de France de Coupe Davis en difficulté face au Canada ; contexte d'audience du tennis français, sans effet direct établi sur les ventes.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "ba670129b2b5",
-   "title": "Parcé-sur-Sarthe. C’est la fin des marchés d’été",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNFZZbVlMN0haMWJPR2NYVGI2eXlFbWNhcXA0WndqaExTT3pDS0RZd09haWxhMUtwdUhMemg5WjkwRXRHVVIzVFhUN05peDlaX216eDJXTVpvN3ROclZGYXVwNC1ZLVB6STFkX3lYYWFiZTd0RW1yUDlyQ0pFSUJxV0N3UHhVQlJ6clRKVXlnSDN0UXVTXzBEZ2NSenNQVG9mZm5tU3VDNjhPSmFBcTlHOWZKMVUxZGlJQ1g2SGRJWGxZbjJUWXFfd0N5dTJ4NUlvZ1FaWURtUWdXMWlEdXlSbkdlZ2U?oc=5",
-   "source": "Ouest-France",
-   "date": "2026-09-19T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "marché du tennis France",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 0,
-    "impact": "",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-20T01:04:01Z"
+ "ai_updated": "2026-12-20T08:15:44Z"
 }
