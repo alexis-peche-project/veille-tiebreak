@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:40:41Z",
+ "updated": "2026-12-21T15:21:49Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,198 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 2,
-  "feed_errors_last_run": 2,
-  "rejected_last_run": 358
+  "added_last_run": 13,
+  "feed_errors_last_run": 1,
+  "rejected_last_run": 355
  },
  "items": [
+  {
+   "id": "06bcd5c98081",
+   "title": "Nike’s New Bear at Williams Cites ‘Shakier’ North America View",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTXNIS2pDaWZCMFpPdzZqM2xGRXhmeVNWVXdvM1lCajh2emVsRzh0WXdoRDFUcS1sMnJqaGI2MENZSDhjTGtsM3ZmX1l5M2RzVGZqZ3hvalNZRGdUeVE3UlcxQ1VDX0JzNDNSTnRLZnJ6YzVYS0QtNi1LR1VQU0pOTzRNdnVLaE5SUTY5QzJkY2dyTG80MHEyUHNZS0ZWR3VVR2RfbzFuQTFuZWVyVXh5dw?oc=5",
+   "source": "Bloomberg.com",
+   "domain": "bloomberg.com",
+   "date": "2026-12-21T13:57:51Z",
+   "first_seen": "2026-12-21T15:21:49Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike tariffs",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Un analyste baissier sur Nike cite une vue plus fragile de l'Amérique du Nord, ce qui peut peser sur le cours et les choix de réassort européens.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
+  },
+  {
+   "id": "19576d6b1b3a",
+   "title": "| India-EU FTA: What India's top textile & apparel leaders think",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNa3ZTRmI3MTZtNzdzd0ZkT0Q4Wko5Wm1CQWYzLWYySXFBenJJTmstX0syZ0JxTjdYQ0Nhdi01SGJPUFRraV9VYmZSYmNleTNLVnE0NndvUjlvWUdJVTM0dWJiTFJpaHR0dTZ6c0Z3bFZzSWhNWVpOaHVVNlNTSlhEeXRyTGxpTEUxa0dILUVrYU5rYnFkUmxadTFXODNzcDg3UThJT1l3a1JuYkJHMHI3VTdER3VEMi1MMC1yM1p6WGVVMjg0RXJYM2l1eU1hQjRmV2tneG5IVVBNYVpN?oc=5",
+   "source": "Fibre2Fashion",
+   "domain": "fibre2fashion.com",
+   "date": "2026-12-21T11:54:40Z",
+   "first_seen": "2026-12-21T15:21:49Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Un accord de libre-échange Inde-UE pourrait modifier à terme les coûts et flux d'approvisionnement textile, sans effet direct identifiable pour Tie Break à ce stade.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
+  },
+  {
+   "id": "f6048039e3b7",
+   "title": "Baisse et doutes lors du Six Kings Slam",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOE84MnhmUHBXckdOenJvVTZIeThGYWVfcnIyY3RhejM4Z2NPZ3NNaXdveElCRUhtSlNSYTctRjJUZEdSa2NJMWI0Y24xbVhBeXphalhlNnVYQXYyZjJwYUw3cHBtYmRSWElPaU1MM3pWUXAwR1k4M1A2TWdPT1N3WWJLQmZ4MHdXNEE?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-12-21T10:53:18Z",
+   "first_seen": "2026-12-21T15:21:49Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Forfaits et doutes au Six Kings Slam saoudien : événement de visibilité affaibli, utile pour évaluer l'argument de sponsoring sportif de Nike en magasin.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "cad7c6da6d22",
+   "title": "Drops and Doubts in the Six Kings Slam",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWFByb0FOaEs0ckNhVktEcDRrTklNY1J6dVhwNUt2R1o0ZmJOQktwak82ZC0wSERPVHRNRDY0VUVCTW5HXzJBTDN4ZFBHNlFkc2pLblFlVkVoVGlzTGlvUnp5ZzVMOWpkSW5uOVZKUFhlWFRiUVdaakE2Vm5nMnFnemR4elA5aFpm?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-12-21T10:53:18Z",
+   "first_seen": "2026-12-21T15:21:49Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Forfaits et doutes au Six Kings Slam saoudien : événement de visibilité affaibli, utile pour évaluer l'argument de sponsoring sportif de Nike en magasin.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "60d5c0de3136",
+   "title": "Taylor Fritz Pulls Out Of Saudi’s Six Kings Slam Amid Reports Of A Second Withdrawal",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeXRvejBGcTdtQTFQUDN5V1R1bFFJbnU2UWZ1TndxLU85djYzRlFVSGpQZUdhZ0RLdElwd2NPZEV0LWZiV2FVaTJ6Tm42OHYwUXNZMzctTUtqQlE2UFpZcnppVEkxYnk1ckEwVVl4djdVSDQ0am9wRWs3cjF2VzhKY2Zna2NBaDRZbzExOGFJTlliYXhLMFhfSFg0b3V3NmRrQnNBbFhWZURJMXlKMExLVklDTUhSU0VBb1E?oc=5",
+   "source": "ubitennis",
+   "domain": "ubitennis.net",
+   "date": "2026-12-21T10:02:09Z",
+   "first_seen": "2026-12-21T15:21:49Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "withdraw"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Le forfait de Taylor Fritz, suivi de rumeurs d'un second retrait, fragilise l'attractivité du Six Kings Slam pour la communication autour du tennis saoudien.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "2bdc61bbe0e9",
+   "title": "Six Kings Slam: Blessé à l’entraînement, Taylor Fritz déclare forfait",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc2kzTHk0N3lvOVc0SXZ2czlLMTU0SmptaVJJXzE4bWxrSjRjZ1k5aVVUVnl1elE2V21NbDVhN0d1S2E2Q0N6bFA4TFRETW9DQW5TMVNYdU1SUVFLbV9iY29nS2RNOXhsVnNsVWNZVUpSV2NmWFlxN0V3eUhtblBpZjBhV25VTmJuLWRpMndtaVZUUnhHaUhBU2RiMXh6UTVSQUFvSFVOODhUVzlKNFBjedIBsAFBVV95cUxQbXk1LU5DZnpBQ2V4clNRMmVCczc1dkk4OVVJd1dMSVhNaFFPcHdpZTZWSloyTWdZdnczVVpDMzQ5cHVaVVhrdFJqaGhZbVQ3ZktMS3hHMVpDX0dfNzRFeXM0Rk5LNjhUT3UzeUs3OU9hSS1GdXRYUk56ejBBb1FtSGstR3FwRldYZEFDbTdqaDhTd1lRWFA2WEt0WFRJaE8tbGMtRlJqSkJqTWZwN2x1MA?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-21T08:05:00Z",
+   "first_seen": "2026-12-21T15:21:49Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "forfait"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Forfait de Taylor Fritz pour blessure à l'entraînement, au Six Kings Slam ; effet direct limité pour Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "fc226cd7b8c5",
+   "title": "ATP > Après Sinner, un autre gros forfait dans le Top 10 : \"Je me suis blessé à l’entraînement cette semaine et, en suivant les conseils médicaux, je ne pourrai pas participer à ce tournoi\"",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQM0Z3MWZVOU5oM0ZHR19GamNycUpYSVZFM3hoXzBWVUt2ZHoxVHhGWnVwYUpFSnFaMTJmQ0ViU1Z2cDB5REFNbjJseXZBR2NTSkc3ZDNDTThCRXVoZDhLRnh6dG9EektDd2JHMmZSeUlzLUFKcFlfVFdWa00zaV91SlAyUnh5bUFZWG9FaWxjdHRYanFZS3pKSzFzU1NWeTNQME5xVWx5TzlCRVZOeld5OWxUN19lNUFaTlMzcEpkQTJSLTZIMTV4bktxOHlkdzN0VU9XUFBkaG5XTjczZUxVSlMzS2xQalVCbHJoM2hpaWJtNE1RRVgxTFI3M2pUYlFGNm1IQk45Q0dzU0RvdnJldURsWjIwVVdrSUw2QTZmNEpTN2VGaWEzUWNBNlpFcVFl?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-21T07:55:00Z",
+   "first_seen": "2026-12-21T15:21:49Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "forfait"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Après Sinner, un second forfait blessure dans le Top 10 réduit la visibilité de joueurs phares et peut influencer la demande produit à court terme.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "284f4b1a5724",
+   "title": "Six Kings Slam : Musetti annoncé pour remplacer de Minaur, Fritz également forfait",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVIza1pfc2dtaWxrVDBSeEt6WnJ2eElrSDdlaVhNaWU0TDJsaUlkU3BCV0x1WUlCNV90QVlEN0VUVVJ5RWp5aDV3QnpoVV9zQjJCa185eU1BcndLWXhTVkl6U0IxNHY5X2hDaG1NcUpLSVpVRHJsNDh2UjEweEdIS3RlZWVQM2lWSHI1SU1XV3Y?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-21T07:14:50Z",
+   "first_seen": "2026-12-21T15:21:49Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "forfait"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Musetti remplace de Minaur au Six Kings Slam et Fritz est forfait : le plateau se réorganise à quelques jours, avec une visibilité modifiée.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "41676a4d451f",
    "title": "Tennis de table - Tournoi national de Parthenay. « Un honneur de jouer à domicile », l’entraîneur et joueur Morgan Richard n’a rien lâché",
@@ -1891,6 +2078,28 @@
    }
   },
   {
+   "id": "7c7c5da40653",
+   "title": "ATP - Stockholm: Le tournoi a refusé une offre de plus de ... 13 millions d'euros",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS1ZpUUw5bm5CTXk3UzdmQ2pGSFA4Q1BfQVBUMlVEYkdmT1RkbGZTLWhFWm9rUVg4TlhSZmxWYWotcU82ZFdleEJydnhMaktlVV9XZEViQ05xNzlHOWVEcm1tYzFrTWFvc3Bfck9GMFZUWkt1UWV0czhmcDlYNTRUd1JBeHZaN1BaamZJdm4wbDYxdHNOMERwcVVmYkFBNFd5WWZFemE2bjZQY3Vtc0hJc3pjMzdxQl8xN2fSAboBQVVfeXFMUG1mMnVQanozY0VMMEc2LU1XS2M0V3llYnptM1AzVXduQVFOa3VLM1l0ZlZtWEZRVU5zY1FzWVFjd2RiUWNzcXBLdnlyNnF1Ui1LUUNEUXVWeVBBMjN6aUpja2diWjRXWUt1T0NtMURrdzBoWVdJNFplclc4R0JKYlUtaERBNVFRTHJRcW9WeVZIYU4xSXAzSVh2VGpWVXV1UGtmanZlVXVkN014LXpUemxzYWFXRzBKQ2d3?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-17T08:33:00Z",
+   "first_seen": "2026-12-21T15:21:49Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Un tournoi ATP refuse une offre de plus de 13 M€ ; indice de tension sur les droits et partenariats, sans lien direct connu avec Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "ba5cddd4e48f",
    "title": "India-EU trade deal: What the 'mother of all deals' means",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZmMxTkhOb3E5RXZzNDg0VkhsbXh4VEh5dlNNTzNLRFJXUjY3eGpjclpGMndUSVUtaXNZazJkeDNkYzk0WGZxT1daRmFoYlQ4czJJbVpaeXpvUkk?oc=5",
@@ -2802,6 +3011,28 @@
    }
   },
   {
+   "id": "9fe5e968e479",
+   "title": "ATP > Carlos Alcaraz : \"J'ai compris une chose importante cette année\"",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYnA2NzhJOXM5Wk10eEdUSmVEZVE2aUpBSUtiREtyVUY3OVQ0aEpBTmpiZnNJZlJTUTE0TTg4MU1JUi0wYU9XbUI5QTFzeDJaRGtpak9BcWtLREVCcWZ5X0tzNF8tRWpRX2Nhelg2TC1tREQwMHNGcElsX1JuZE8wY2owRXhkTU1oQU95MnJaQUxGOHZyd0E?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-14T07:54:50Z",
+   "first_seen": "2026-12-21T15:21:49Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Propos d'Alcaraz sur sa saison 2026 : matière pour un discours athlète Nike en magasin, sans effet commercial direct à ce stade.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "e7a8f84fa3fe",
    "title": "Jewellery, garment exporters big gainers from Canada deal",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQ1VWN0RkNzJMRmd5V2N6UWI3Z1p0TWo3QVFZd2FOUUQ4NlJDRUotTm5icnprUjE5cTFqMk1KanlMb3hHV2dVVHdEcTgzWENMUkozSUt3NVNzcTNtLWQwZWh5R0NGNDBhZ0ViM3hXVGZqNXl5Y1pITHhPT0tzSkV1Y0t1Mk9qUTB3SnpoUUVlVjc4VzNweVdNNURxU0ttemhkNktZX3RiTURyakM5TkhveHVYSHluMHlnTHA2NHFYUy1CLVktQTVxQkV5RE9uNFktb01sS29QNDZMUdIB3wFBVV95cUxNVlpZUzRfdlZCTHo4RFZ2U3ZkcWlQdUllb1pyRmYxTzVfSWUwTDJ4YW43cWxZbVoxanpNeHlqNFpXY1Z5MWRMc0tTLUVnb2tTOE53MzczNmZESFI2SmRhZjF6a3gxZlRhTW5CYlBRZUZCMmpjSXFONHptTHg0RnE5R29UR05WZXBpVjFraU1CVklXMmI0ZUtXTEFNNDRQblBiRlp5UmdYWGRBSFJXZjhBSVU3QUJLS0Z1MXdZM0tsWUVtOWpXekdqYm9USTM1dmNXLThyX3o4NUNXM2E2NHRZ?oc=5",
@@ -3271,6 +3502,29 @@
    "ai": {
     "r": 1,
     "impact": "Calendrier d'un tournoi WTA 125 : utile pour planifier animations et visibilité locale, sans lien direct avec Nike.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "4e0f5438ca3c",
+   "title": "« Oi Brasil ! » : Alcaraz est arrivé à São Paulo pour son match d’exhibition",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcVlMSEkwaHpZVERuaFFvV0V0ZXRrNHFoZGZFX2N4dFh3OHhCbGt0a19SeUw0SG1KbmlVdHpoMnhSQ1hsaUc0M3p0MVVmd3hTanZLNEh6UmVtdVluSkJ4ZWs4UXVyZ0NDQmxrTUduRmIxQ2hIZmNrSVBJaG5xZlpNS0g2NHU1WFJkZnJEVlZrMlgxUQ?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-12T08:00:00Z",
+   "first_seen": "2026-12-21T15:21:49Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Match d'exhibition d'Alcaraz à São Paulo : visibilité athlète hors calendrier officiel, impact direct limité pour Tie Break.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    },
@@ -5320,6 +5574,28 @@
    }
   },
   {
+   "id": "ce6ca67c7e2a",
+   "title": "ATP, Vidéos > Le Top 5 hallucinant des plus beaux points d'Alcaraz en 2026",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTjNWSFJRdG5ONi1VWGZJaHV4ejBIV3RIcmExZnM0RkpUb2xoY190TW9zSlNCRmhRSTRDbVQwT2JpYnNlS0lidUVrUlc1UGlDVW5tUlRCaU15RGhkRUVWNy02bW1SQVBOSmdNWjRld1h0azFSLWo2MG8wUEJ0YXlVb0VWRVlaV3JZcWRSRUFzNnhtUmJBblE?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-04T08:00:00Z",
+   "first_seen": "2026-12-21T15:21:49Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Montage vidéo des plus beaux points d'Alcaraz en 2026 : support de communication possible pour la vitrine et les réseaux sociaux.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "406aebe1d281",
    "title": "Moody downgrades Nike on prolonged turnaround , weak cash flow",
    "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
@@ -5865,6 +6141,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "2c911aedbdae",
+   "title": "Inditex réalise des résultats record sur les neuf premiers mois de l’année",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQzZ5WjdiNVdsRXI5ZFMyTHVoVHVQeTd4SlJpYjJHTmRyT1M0M0ZSNUIteV81SnhPMDlmSGx0OThwMXlNcWJWY0F6NnNDU2JJOUJpeGJzYk5ieEhrLVVEVWFBc1ZDaE1YOWVaa0pqdzJRbzk3NzhvclVZVUhVSUtEcXNRVWIxRFNiSU03QmltX2FrblQ1Q0oyWjRxZGd3QXRzMnNmeWQxYXhtSzJKeDVFRnR6SXhZV0VLNUFubk44NA?oc=5",
+   "source": "FashionNetwork France",
+   "domain": "fr.fashionnetwork.com",
+   "date": "2026-12-02T08:00:00Z",
+   "first_seen": "2026-12-21T15:21:49Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike résultats trimestriels",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Résultats record d'Inditex sur neuf mois : signal de santé de la distribution mode, concurrent indirect du textile vendu par Tie Break, sans lien avec Nike.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "83860667b210",
@@ -33721,294 +34019,7 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "4d2401848a42",
-   "title": "Converse retire une publicité et présente ses excuses après une polémique liée à une imagerie évoquant le KKK, selon ABC News",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVUE2WXAzd05lV2djcW0zOGl4WTQ5Ykt3X1pjVWpwQm0xaGR1RXMwc1l6WFFNaUx0VG41NjIzUlpXSUR3REFjeG5HdEhndDd5NEM4alVsbFhMcmRHZXlCM3dxdUY4VmVoRUZRYVJGdFlWc1FzUXZpZWZ1X0dQek9aMTEyam15UnNsY1RianEwWUVINXQySWpFLUxraVVQUWpwdi01eThhYnA2Y0pWLW1RdXNiOTFaMDZmLWg1eXlHWGJrM1RVUnI2cDBtcnVaazZqeU53dWg1MTJDQzAxcWhwSmpQbExmMzhSRlpYeGptY1Eydw?oc=5",
-   "source": "Zonebourse Suisse",
-   "domain": "ch.zonebourse.com",
-   "date": "2026-09-22T07:00:00Z",
-   "first_seen": "2026-10-18T04:34:45Z",
-   "axis": "E1",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "polémique"
-   ],
-   "ai": {
-    "r": 1,
-    "impact": "Polémique visant Converse, filiale de Nike non vendue chez Tie Break : impact direct faible, mais possible effet d'image sur le groupe Nike.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "31565f57c1e5",
-   "title": "Converse retire une publicité accusée de références à l’imagerie du Ku Klux Klan et s’excuse après la polémique sur les réseaux sociaux",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOMEpNMVcxekdXSFBFVUpkN1dqN1RzeWdtUU9wbXpTdDE3SmI2cHJ4ZmRaMEhUTjRXSWlKUjdHdW4yQ2NPb0Q1RzB3OU1VcE5KVU52blBOOEpPWmNXNzRLREk4dDYtWUJDYUNGTkNwOEhaS1RNejlOSHRtYjVfa0xlcEhkNllfVXJfV2szU21HVkx2NXV6NVJJNExrXy1QZHkyQW5sUTNabFRmamszOGRfZ0hsTTNsZG5pUFhTcnY1WmZKVjdMby12bEFuTjkwekNMQU92eHhCbXlsdkJUaXhYcDhOcTZLa3FHVUp3b1ZtaDg5OXEydXA2emNRZzgxWXpBRWNDeDY0bUdnRGhQTlRzQTRkamFsU2EwaTcwUVg1SzN3b2lqZ1pGcHVhdk1ncXp6Tk5V?oc=5",
-   "source": "Le Monde.fr",
-   "domain": "lemonde.fr",
-   "date": "2026-09-22T07:00:00Z",
-   "first_seen": "2026-10-19T04:41:19Z",
-   "axis": "E1",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 4,
-   "signals": [
-    "polémique"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Converse (groupe Nike) retire une pub accusée de références au Ku Klux Klan : risque d'image à surveiller pour la marque Nike.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "4402e40ce0f6",
-   "title": "On ouvre un nouveau chapitre dans le football et s'offre Kylian Mbappé en ambassadeur mondial, au nez et à la barbe de Nike",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxONnVGR1Zhbm9UVVFsSjZEakM2X2dCekFXRlYxQ09xMnYtZzBnQWUyMEF6N2ZvTlF3VExEVVUyR3pzMUZET0hhYWRhWEpackFGcUtSOC1ybFNneG9ub1g2Q1F6XzQ5Qy1SMVNDVkxhOWdXZXQ0NEJTbWh3ZDNNdklUYXBCb3JuT1VLV2ZhcVdnX1RfZ19Tazl3MnJBYmhOWlRfdzNYbzRFWTRRNlRVLWR4d3RhVXBYOVJjVUQ2dHdRM01yak9VWmNRdGFMbENLWUlka0ZnWVVTbGM0VUtUSW4wVVN0YmJ0Y0ZPbkUtV2FmQjVnaGRCU3hqZ3I4dVpMRFBhOE5TQ21nM2FmbGNCaDhCNG83RFp2VFVwa2NZUzU0aw?oc=5",
-   "source": "Investir Les Echos",
-   "domain": "investir.lesechos.fr",
-   "date": "2026-09-22T07:00:00Z",
-   "first_seen": "2026-10-21T23:19:59Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Signature d'un ambassadeur mondial de football au détriment de Nike illustre la bataille des marques pour les athlètes ; effet direct faible sur le tennis.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "e57f8bb58c59",
-   "title": "Mer Rouge : un retour timide et fragile",
-   "url": "https://portsetcorridors.com/2026/mer-rouge-un-retour-timide-et-fragile/",
-   "source": "Ports et Corridors",
-   "date": "2026-09-21T08:00:00Z",
-   "first_seen": "2026-10-14T08:00:00Z",
-   "axis": "E2",
-   "lang": "fr",
-   "query": "sélection vérifiée",
-   "reliability": "C",
-   "score": 3,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Un retour des porte-conteneurs en mer Rouge pourrait raccourcir les délais Asie-Europe, mais le titre le juge fragile : les retards Nike restent possibles.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "8b7739cfe843",
-   "title": "Après sa signature avec On, Mbappé a masqué la virgule Nike sur ses chaussures pour le derby de Madrid",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOOWdCUU51bTR6VGdQcmttX0I3MlpweUhUQ3BGczVsVHNlOWtObDM1N3pLRzJEWGdKWGtZeXVIYVZTRy1FLW1ZVy1KTDFSLWlyeGVuWnhyTWdvd0tCTWNCVzh2LXQ5NkhuWDBIWHpnZktpYmlJTWJGWG1OM1JGOV9UT2ZvdVNiYWpxeGRybXh4RGNyWGlSSEhyUFg1YXJYdUhBczZNVWFaMWY1bFotazFyQ1FBMHpacGdUUlVHb1RnWHcwZmtSSEtWc3lMQUstQVIwRVRFMmx5dnBVSUlheGFvY2pVal9xUm9BcXpKTERKbEdaMF9SOTEyQk9KcUZoa3hUaHc?oc=5",
-   "source": "RMC Sport",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Un athlète quitte Nike pour On, marque en essor dans le tennis : à surveiller pour l'attractivité de Nike auprès des joueurs et des ventes en boutique.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E1"
-  },
-  {
-   "id": "51b7591ed60b",
-   "title": "La marque Converse s’excuse pour une pub rappelant le Ku Klux Klan",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYi1USl9nYVc1cGMxX0lsal9kRTN2NzZ6TWNuZFZWNEZOaE9PeFpfemxxM0Y3ektSUFY2WWJId21TUGI5WDVYV1E3cENWOHJzejBLRkpEUTVCMVBtVUZRQU9vMVRhbF9CYTF0Wm90X0xLVHVpc19fRldfOE5OcURLZW0wd3gxVHF6Y2lIWUdVcnptSlhOOER5dldZcThDMWNWU3l0c1RvZGR4YWJEX20tVTJOM1AxVjBHb284?oc=5",
-   "source": "20 Minutes",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E1",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 4,
-   "signals": [
-    "rappel"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Excuses d'une marque de baskets pour une pub jugée raciste : crise d'image, à rattacher à Nike seulement si le lien de groupe est confirmé.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "22a2ce84f04d",
-   "title": "Converse pulls ad, apologizes after backlash over alleged KKK imagery, ABC News reports",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa18wWnRxRmowSGlQSUtxX0FMYVFZSVQzUzBLaVlRZUEtMHBoaGZITndna200eTFDMUNBVUV4YWRieFlMRlY4amdNdEVaUHVuWUwwaWZ3S0FPQ2xMTGpMcU10SUZsMURiQkhid2toZll3RHo2TWx2RXF5N2ZTeWhGYWhSTzFNWDlUaERYMmU1azRVSWVXQ1Z4NzZUSUgzNGh4UzZpVVdmdF9tRE4yUG82NXJGTUJJZlIwd2NnM1hKYnMwX1BnVHhWLThvRW93bGxMSkE?oc=5",
-   "source": "Reuters",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E1",
-   "lang": "en",
-   "query": "Nike boycott",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Même affaire couverte par Reuters en anglais, ce qui confirme une portée internationale et un risque de réaction des consommateurs.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "dd8c5630debc",
-   "title": "UK should 'team up' with Canada in new Europe alliance, Canadian minister says",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Jak9BM1ZPbkFqRFpQaFd4TzhWNHE4dER0QmR1WGQ1OWR5WDZBeFJtVWRiRE1rWmpFMzBGQU1naFROa1VBcW5yNFN6b2VOUmlhM0pjbTNOcVFQWVU?oc=5",
-   "source": "BBC",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E1",
-   "lang": "en",
-   "query": "EU US trade war tariffs apparel",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 0,
-    "impact": "",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "ab7e7bcc2d04",
-   "title": "En Asie, El Niño alimente une saison exceptionnelle de typhons « intenses et de longue durée », qui désorganise le transport maritime",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQMWIxNEc1RWxxUzhwcjlvRGxHWlE0UzlSWUl6WVFCd0JETnNaV3NNaURFZzR0a2k3WDZXcnpZNlltSFBIZ2l1YVg4M3lxdU4wUlZaaVdjNXBZZWZoR1lpOWJqbjh3UERnTDFQVVdMcHpZLUhVMU5yZGlPSnJpRnEyVWRNTjZrNUFpQmpsYVl5VURXeWs4QXplcF8zX3RZUXlEOEVpdHR5YVdLTmEwWllqNXFwRk9URmRha1Q4VHdpa0xzcW84cFRvNEgtWjBWdDgxYi1hb0ZHRHJyWFhkSEZzbVdNaEV4MnZ4ZnR2Sl9Cbkw1NENqRFRDUDVVQkJHbnhDZURsQm1ZTi16aWdsOHF3dEgtemxkRGt3UEtRUFhhN2Fidw?oc=5",
-   "source": "Le Monde.fr",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E2",
-   "lang": "fr",
-   "query": "fret maritime Asie Europe retards",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Typhons prolongés en Asie pouvant retarder les conteneurs de vêtements et chaussures, ce qui aggraverait les retards de livraison Nike déjà subis par Tie Break.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "2deb46d28c8f",
-   "title": "Equipe de France - Kylian Mbappé livre ses vérités sur son départ surprise de Nike pour On !",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUmpiTlRETHlHT0R3b01MRUg0UjZobWRvRnFlbzhFcHZIR2k3RTFmUUkyeWpVVkZCVDkwVEl4VVlhTUp1WHFBOVNaMGFweHh3T0FLdjI1a3E5QkN5ajhIekdaVXBoalphR21VcGFNbVd0T2lMWkppcWt5LVNISGd3LTVjcTBFY2F5QjlCcUVORjhXTnBwNC05NWozU3NUdG5FU3QxSmE0WGd5ZzBmOUI4OUZ2V3NBS3lvSk1meHJvOFFkYWpKOHZQRUNpeXA2LTFlVkZJX2dILWRkeEdQODVUdTlnMA?oc=5",
-   "source": "MadeInReal",
-   "domain": "madeinreal.ouest-france.fr",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-16T09:24:30Z",
-   "axis": "E1",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Nike perd Mbappé au profit d'On, marque suisse en progression ; pour Tie Break, signal d'une concurrence accrue entre équipementiers sur textile et chaussures.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "3464a3ed65a9",
-   "title": "Adieu l’Air Force 1, cette P-6000 est la basket blanche Nike la plus recherchée de la rentrée",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQkZBeUVTeWN5QXFJbnB4VW0xbHJCR0ZjVjFjeVJQOFlUSEpENmdVeFVlbnJIenhhd3dMR2pWVDkwcnVGbW50dFVfVlMwTHFaZE9VTG5nLXZNX3F2VFVWczNETmMxQ2dtNGVWVk5uMGFsZXF6N2ttV2J0WlVxWTV5bUJsQUZNYTB2U3ozSnpHVXh4UXk4aG5zX3VJUE9UOVE0MlVmN2h6RUFSclpQbkEzNlViWHk3N2lqOVVQTmY3T09MOGZhZlRLejQ4TFJzeHRYc0E?oc=5",
-   "source": "20 Minutes",
-   "domain": "20minutes.fr",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike travail forcé",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Une Nike blanche présentée comme très recherchée pourrait soutenir la demande lifestyle, sans effet direct évident sur la clientèle tennis.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E2"
-  },
-  {
-   "id": "b0abe6383932",
-   "title": "En difficulté, Nike sort du club des 100 plus grandes sociétés cotées aux Etats-Unis",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTmJzN1lDZ0tEU3UtYnBJQ3pfQzluYWJFYVhGeWVoRnVFZ3hsUEpwWDJkU2RDT3g0dTlvUGRSTlFscnhEa1VndnVyRnhVOXVETkpZbVptR3RMTUpsYWpOWGFlclY4SFFnN2N5UmZhVGlIeGVJMWpHalRJTjJZV0R6Q3FTcmgzMnBUTHV3ek5MRFd0ZUlCNzhzRHdHdU85dnM3cVo0T0FzN0VzcDRrYWM5dFdpRmpDZ0lUYWxCY1J5Y3VOTnFVbWRIYW1EYXg1QkpTdmIzNC1sM0UtV244cjFBTkQ3T0FEcU5w?oc=5",
-   "source": "Les Echos",
-   "domain": "lesechos.fr",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Nike sort du top 100 boursier américain : signe de difficulté qui pourrait peser sur l'investissement produit et les livraisons vers les revendeurs.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "197637e99975",
-   "title": "Nike sort du club des 100 plus grandes sociétés cotées à Wall Street",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdE1CS3E4RmxpZjg0TURVYWZIWV9LdWt4TmNXZmhWRExHVnVwUTRFZUQwZ05PZmpWRExaX1VnOXVxSUJ5STc0enhnejBYcG9YRExyUnhZMF9LOVBHWE5zUEZGdk9mS3pITEpwdk9FLWNPTE05c1lYNl9BQmlYRjJidldMSE9SeTBkMTRBbFZnd25UVWZYM0x6WkRjNlhSZUkxX0NvOXRlcllMVi0xZl93?oc=5",
-   "source": "Le Figaro",
-   "domain": "lefigaro.fr",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Même information que Les Echos sur la sortie du top 100 boursier de Nike ; confirme la baisse de valorisation signalée.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-21T05:44:44Z"
+ "ai_updated": "2026-12-21T15:26:36Z"
 }
