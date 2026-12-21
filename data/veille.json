@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:34:22Z",
+ "updated": "2026-12-21T05:40:41Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 3,
-  "feed_errors_last_run": 4,
-  "rejected_last_run": 359
+  "added_last_run": 2,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 358
  },
  "items": [
   {
@@ -2466,6 +2466,28 @@
    "axis_original": "E1"
   },
   {
+   "id": "780a56dc5812",
+   "title": "Decoding $500 bn India-US interim trade deal: How India benefits from 'historic' agreement - explained in 10 points",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNSWJuLWpKckVGVE9MMUtMd0xFc3I0UG1LWnVQTDNEeEFvaGtndmtxZzFlWWM4TmRMaFZkLXV6eC1mbE94UHF3REQyRFZNeWNhcnVhdk5HLUhMZ3VjZlZiUGZyYUVKTWdtZk9DMW5Yb3Z3bUM5enFPNjR4LVNZZ1MtQzZHWXFzU3NNcUZiLUFjSFc4U0M4RWt5a1p3a0JGQmt5LTR0ZVpXUWo2TjJ5SGs5ajJrRVE4bUtWLXZkSElMMTgwVzdkREdueFdobEVDeTA1LTVzcU9RUXkyclp4LU1rU2dYR0haZXNWQ1cxWElFZFNvS1ktdGktdktYSUN4VWNoRWl3aXpGS2lXYVdIbENQblhyb2VkMmhUcmJVOTlaSi0?oc=5",
+   "source": "The Times of India",
+   "domain": "timesofindia.indiatimes.com",
+   "date": "2026-12-15T07:15:00Z",
+   "first_seen": "2026-12-21T05:40:41Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Accord commercial Inde-États-Unis sans lien direct avec Nike ; contexte de négociations tarifaires utile pour suivre les tensions commerciales transatlantiques, sans effet immédiat sur Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "c3cc0f9c4a7e",
    "title": "La toute nouvelle Nike Air Force 1 imperméable isole vos pieds de l’eau et du froid, et elle croule sous les commandes ce mardi après-midi",
    "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQdjY0NUNscXotSkdyLTBSYUpRNWdjTEFKWUhfOGc4QTJVam0yNEdVWHFWSU1MZUdxR0ZsaHRSejctWThCR1FqczRvWTQzRWpJMmoxLTAyYTdEQzNUQ1IyYjBGMDBvc25va1g3UnprTGV2UTFEWDY2MndPdHRMbHBCc3hmbnpxNG1FbHA4QjBKdzhaYWR5enUwLXQ4NFc3S1dQS1FaX2YzdkplNzFmMDFKSDdlM25yaEUyOVdVNTNweEJaZ0NnOXVoUm9ZbmZ1ZnNIQ05oc0pPM2MtXzUwQllkRms1MGtHckRDT09uZDlwX05YeTlFMkpjaklGcHdZM0VIb2piS3VCc3dreUJ1UVFHdVdUamd1eXMzTlROVTVCa3ZzQWNLeGxVakFBYlVvMUlMc2hLRW5zSVk4a00?oc=5",
@@ -2623,6 +2645,29 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "cbd80cc3c8c2",
+   "title": "Alcaraz-Fritz, Djokovic-Zverev... Les cinq matchs qui ont marqué l'année selon l'ATP",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQci1wZ1dGTVNka190YloyMlNqY19ZTDg4X1VuWWE1VE14TmZhRWRucWJJMjRlNXpKVVRDaExoeExyeXloRXFBaXFMMmNIU1A5azFCS29XVUZxekZGd0EyNUUwVWthRUhDZm13czd0Smx5RXJhQTVPdlVNNnYwWVF1YkZRSnJDb1lXaldKMktGbnM3Zw?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-14T17:25:01Z",
+   "first_seen": "2026-12-21T05:40:41Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Le titre cite Alcaraz parmi les matchs marquants de l'année ; si le joueur porte Nike, cette visibilité peut soutenir la demande en textile et chaussures en magasin.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "ae35301cc7c3",
@@ -33963,54 +34008,7 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "07467e90dcc2",
-   "title": "Converse : polémique autour d'une publicité qui évoquerait le Ku Klux Klan",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObWZ6RWpQLW56NTJacTBXbXJfNUxPaTZoNEYxZDhJZWcwTUVEOEl1VkU0U3cwems5Mm5YRFN2REt5UWE0TEFtR1cwZXhVUnVUcTN6YXhlTThFR0pDTWhUNkNFeWE4Z2FQMEFwT19yd2FEdmlrdXlLLTctWVFTeFVSanVkM3g1MDBTUTU2YkZWOHFrTzY3MXBhZGVueE96MGJVbEFCOVV1c3YyZ3doQW90QzVHYU1KS0V4SGlaTA?oc=5",
-   "source": "FashionNetwork France",
-   "domain": "fr.fashionnetwork.com",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-16T19:33:35Z",
-   "axis": "E1",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "polémique"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Polémique sur une publicité Converse, filiale de Nike, accusée d'évoquer le Ku Klux Klan. Risque d'image pour le groupe ; effet direct limité sur la gamme tennis.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "84d50a6a0218",
-   "title": "La raison pour laquelle Kouamé est directement entré dans le tableau d'un tournoi ATP",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZkkzcjktVUhYZFFGbExzU255cjg3OWY4WkVoZ0YxM3VLWmdGSVhMNHR6RDFReDlTdnFCVnVBT1NQVkhycC1VUU1zNWhCbkZIODVMWmlKNlJpS2xEbmdKM2NVYnBCb2EtWWFNaWJFcWo1RUpNZ2FiMkdyR2EzZ1lEYURwODgwRVNxWnUtOUEybUZ1UTZhQ0lDd05HY0Y2elhrN0dZUTBHV2piRlliX2hnOFFSd1g1aEJRdHc?oc=5",
-   "source": "Puntodebreak",
-   "domain": "puntodebreak.com",
-   "date": "2026-09-21T07:00:00Z",
-   "first_seen": "2026-10-16T22:52:00Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "PIF ATP WTA",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Entrée directe dans un tableau ATP, sujet tennis sans lien Nike établi dans le titre. Utile seulement si ce joueur est sponsorisé Nike.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E3"
   }
  ],
- "ai_updated": "2026-12-20T23:39:52Z"
+ "ai_updated": "2026-12-21T05:44:44Z"
 }
