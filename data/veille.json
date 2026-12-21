@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:21:49Z",
+ "updated": "2026-12-21T23:01:20Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,34 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 13,
-  "feed_errors_last_run": 1,
-  "rejected_last_run": 355
+  "added_last_run": 6,
+  "feed_errors_last_run": 4,
+  "rejected_last_run": 352
  },
  "items": [
+  {
+   "id": "113203f08914",
+   "title": "Nike gèle les embauches et réduit les déplacements pour compenser le recul de ses ventes",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX0RNTEU5dUE5Q1NzYURGRTNSSkxfQVBLaDRyWVJFVUtCcklwWjk0eUllaktWbXd2WEpRazRtRzRjRFM5UXUyeS1BQlZiUGRpY21OVEEwX3NCdEpDY0w3Z25JQ19CSkh3ekFfc251NjlaZlRIalVhWnlIX2VFY0lORkNGYmxBR3U3MTBRTHhZcFBPWUhPSUppVXB0cndsMHlZdXNFalVqRGx0YXdCOG9mdmdzRU5XZFUwRDEzVHlaaGtyckVDS3VFVzZvMGhsLTVDVXc?oc=5",
+   "source": "FashionNetwork France",
+   "domain": "fr.fashionnetwork.com",
+   "date": "2026-12-21T16:55:00Z",
+   "first_seen": "2026-12-21T23:01:20Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Le gel des embauches et la baisse des déplacements de Nike peuvent réduire l'appui commercial aux revendeurs et fragiliser la fiabilité des réassorts de Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
+  },
   {
    "id": "06bcd5c98081",
    "title": "Nike’s New Bear at Williams Cites ‘Shakier’ North America View",
@@ -201,6 +224,28 @@
    }
   },
   {
+   "id": "e95596c924e1",
+   "title": "Castanet - OM : la marche était trop haute pour Castanet... Face à des Marseillais appliqués, comment les Haut-Garonnais ont craqué en 32e de finale de la Coupe de France",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNM3BNc0FvazhvYlRGZ05GWTVJRWxqUy1Ca3U5bF9FSmF2LXE5RmRqSmFzZnpYWGhjUnNiNU9VWTFaNm81NjEtLWpZS1l5LUZaR2tlUnVpZjRhdmZDX1VEaVE5LWc4T3MyTEFjMHhRTzA2TFhXenJxOFo4S0gtakNxZGFfdUVDcGwtRWpnbnBibVVkLWxlb2dmLV9fVzVYQ0otU2ZQUnVXOEFkY21tcnJFUTZYVDYwbVlPYlg3blJ6ejNnUmp4ZFpfeXNYQUlsUmo0UEk1WU5YZU5vTGpYdkIwQnRzOUo5YlFkRm5LX0RKZVVxcGdzaXpJczVZOF9LczFIQWQzeE1lNm1QOUJjTHhEN3NhMWUweFAtYk1uOU5SOV8?oc=5",
+   "source": "ladepeche.fr",
+   "domain": "ladepeche.fr",
+   "date": "2026-12-20T17:04:00Z",
+   "first_seen": "2026-12-21T23:01:20Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "41676a4d451f",
    "title": "Tennis de table - Tournoi national de Parthenay. « Un honneur de jouer à domicile », l’entraîneur et joueur Morgan Richard n’a rien lâché",
    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNRG9LRmFWN2w2RTk1dVpUNUV0NnJhMExWOWNtY1ZyVW16R0dUdUhSeEpFX29zblRfU2NTUUdqb0xucF9mUHdJRXZfNFZ5bnBYaVprVUt5T2lHYWpRMndNRkhCXzU0NG8ybXRxcFhHNXFzaEZIdzhheWV2YnhuTjNWQVhCS0tqdW1EN0ZZZlluWVJsby05Q0dTeXVvRGVrYTNnd0FCamtPWFhRSXl6YWRZbjA3cEF0d0hCY2duQXQ0NDYtcTRQcVoxeDZzS2RkdlBNbDBOVnBNSGxVSjAtMk1Za04zdkdjTjIwdGVnM19vLU1ub1c3aGZEbXdETnRfdHZPQlhLS0FSQ3I2cXhETllJS290aHpJdFJPSmthR1RUQVRob19hODJpdHJDTl9FWlpXX3pXQTh5OXhkZw?oc=5",
@@ -309,6 +354,30 @@
    "ai": {
     "r": 3,
     "impact": "Blessure de Sinner, joueur Nike phare : risque de moindre visibilité des gammes tennis en début de saison 2027, à surveiller pour les commandes.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "832e0b05cf6e",
+   "title": "ATP - Blessure: Jannik Sinner était sans béquilles aux côtés de Zlatan Ibrahimovic",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa2l3cHhIaGFwUzJBWFB4UHJsb1pIYWdZeFpfN05zUWRWc0VkWHotZjJEbFM5dnFTQk5xRzczX0U0UFF0d2wyVzhEaV9DYUtkOVlkX3hEX1NncEU3TXNGS2NEWVN6eE80QkFRaW1XaURmSWdYdmpnNWxPZVhWWVBBTURDY0FPVHRBS2tJSEdyYW0xOUdvX3piZDRwZ2VYTTFlUzNBUm1tcGx3OGVKVnM2WVVSNEoyd3JfMHdHZ3pXSFTSAcABQVVfeXFMT1dieTAzVks2Mm5Jbm9QNlE5Z1lJOHZrd2toYk1YZTJDbDNrV21mNENGRWVaNXNtX2pRSTVGMFBDQXg3SHF6c0k3QTBTUVRFb2pPVkJtR1pSVVRBSjNVX0pKZExDX0xZT0MtRFRkZGpoTkJ5RVZBdzRuRlJYLUc3cUNSczhkcWtYeEhzLWYyY3RiWjRvNDgzVVRKcjdVYlhFU0MzdTdiRHhHZXdlU0d5VmJOcy1fZlpOLXZNOU8xdWwy?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-20T09:05:00Z",
+   "first_seen": "2026-12-21T23:01:20Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Une blessure de Sinner, athlète Nike phare, peut peser sur la demande pour ses modèles et sur la visibilité de la marque en magasin.",
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
@@ -2697,6 +2766,28 @@
    }
   },
   {
+   "id": "5d6e9a0f7c02",
+   "title": "Au G20 de Miami, les Européens font front face à Vladimir Poutine",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdUpOcUxwbDFxTkxtMkU2a01faGJJZXh2U005eDVyNjBaVnMxbFpHTkxaRTdfX3ZIaktWcnBmYktibl9TbkVwWVlwMzdIdVpZOFl1QzBTOXBPYk1RbEVhVUpRSDEtTVQ4RlMxR1hKRTZ4ZDcydU94S3huTi1FMmhFWm9sdVFLN05kc0hKX1VvSkpocElRRjd5TlhMN1VPS1dpSFVxWFQ4TVA4bkZtQVIwZWJKTUZOV1lqTm1hV3pMaXliQQ?oc=5",
+   "source": "RFI",
+   "domain": "rfi.fr",
+   "date": "2026-12-15T07:10:22Z",
+   "first_seen": "2026-12-21T23:01:20Z",
+   "axis": "E1",
+   "lang": "fr",
+   "query": "guerre commerciale États-Unis Union européenne textile",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Les tensions entre Européens et Russie au G20 relèvent du contexte géopolitique général, sans lien direct avec l'approvisionnement ou les ventes de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "c3cc0f9c4a7e",
    "title": "La toute nouvelle Nike Air Force 1 imperméable isole vos pieds de l’eau et du froid, et elle croule sous les commandes ce mardi après-midi",
    "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQdjY0NUNscXotSkdyLTBSYUpRNWdjTEFKWUhfOGc4QTJVam0yNEdVWHFWSU1MZUdxR0ZsaHRSejctWThCR1FqczRvWTQzRWpJMmoxLTAyYTdEQzNUQ1IyYjBGMDBvc25va1g3UnprTGV2UTFEWDY2MndPdHRMbHBCc3hmbnpxNG1FbHA4QjBKdzhaYWR5enUwLXQ4NFc3S1dQS1FaX2YzdkplNzFmMDFKSDdlM25yaEUyOVdVNTNweEJaZ0NnOXVoUm9ZbmZ1ZnNIQ05oc0pPM2MtXzUwQllkRms1MGtHckRDT09uZDlwX05YeTlFMkpjaklGcHdZM0VIb2piS3VCc3dreUJ1UVFHdVdUamd1eXMzTlROVTVCa3ZzQWNLeGxVakFBYlVvMUlMc2hLRW5zSVk4a00?oc=5",
@@ -5005,6 +5096,28 @@
     "r": 0,
     "impact": "",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "d87c9ab2ff67",
+   "title": "Banned Chinese Cotton Found at US Drugstore Swabs, Tests Show",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX3RqdTM2WGVRUzByazY4OGlxcEFZOWQybjRlUy1yVlZ2UkI1TzM5WXc0cUk2bkNhLWV3WW8tbDNLTmZLMGoxOWpjZEI4X19ycGFlZmtmdTVfMTdyZFprekk1TEZyeC1CaW9LeThnaVVSRGdmRi1TMVF4N0pscFlISG5ad3lzSkpZUnF5LXdWLXhtMU5Sa1FROVlIR0lOY09pUzlaOWNlRkJYanM?oc=5",
+   "source": "The Business of Fashion",
+   "domain": "businessoffashion.com",
+   "date": "2026-12-07T08:00:00Z",
+   "first_seen": "2026-12-21T23:01:20Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Xinjiang cotton brands",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Le coton chinois interdit retrouvé dans des produits américains illustre le risque de traçabilité du coton pour la chaîne textile de Nike, dont Tie Break dépend.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -11568,6 +11681,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E2"
+  },
+  {
+   "id": "e33771efe60f",
+   "title": "ATP - Finals > Justine Henin sur Carlos Alcaraz, qui fait déjà mieux que Rafael Nadal : \"Ils ne sont pas nombreux à avoir remporté les quatre tournois du Grand Chelem et le Masters\"",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPaGpVQ09aV29hcDFWdmEtcE41TkFiMVJiX1FKMUxIX2dFTTFfTlVzSzd0QjR6NUZmeUJuSjVzdmtZbHpySkotWTlGZFkzaFRSSGFRaTJKWTZYZFBxcV9VZUQ1bVF1UHY4a0pObDU0WEVmaURNT0ZjOElKXzNERmdKalhqVm1hdlcySTNuZ25JSHgxWGlDUWdHX0JzRHNKZVVEd0x0R3BYRjVmNnNqWGZpZTdYaXpiVS02OXpOZFFfaWhTdDFWTGpCTnoyMVhzNS05VkxMTkhTcVVDQWxaMDlmVWxWMzI4b2NMY3A3bDFPUmZsLVZuNmtWdW1IeWFybHNFbHZlYW1hSlRaZ3QzRW5aa01IdlNWTVZZWTNXOXhlZ2VOel95Y3RnaTRSVEE?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-11-22T08:00:00Z",
+   "first_seen": "2026-12-21T23:01:20Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "La performance d'Alcaraz, athlète Nike, renforce l'attractivité de la marque auprès des joueurs, sans effet immédiat démontré sur les ventes.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "15c622aae3d0",
@@ -33888,138 +34023,7 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E1"
-  },
-  {
-   "id": "484dac14761b",
-   "title": "L’Europe doit apprendre à dire non à la Chine",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYWM2YTEzMFFWRDBQdjRMNnFhcEVweU5maHpHcmtVNDYzd2NYM0VpblBTVHdRaU1CVm51RDc5WWtxaG9ESmgxanMzZUQ2SHBNTFpQUDFINUppVUJNUHNWUTJKUWdJWS1qMjhKZXMxTExfUVhPbHR0NGYzRUU2Z3Q5RV9mcE5RSFBmSjh5OVBZYTk?oc=5",
-   "source": "Le Grand Continent",
-   "date": "2026-09-22T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E1",
-   "lang": "fr",
-   "query": "guerre commerciale États-Unis Union européenne textile",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Le débat européen sur les relations commerciales avec la Chine est un contexte lointain pouvant, à terme, influencer les droits de douane et les chaînes d'approvisionnement.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "e21f78e0ae7b",
-   "title": "ATP Chengdu 2026 : le tableau avec Vacherot, Davidovich Fokina et Kouame",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPenU3V1NlN2NhOE4wN2FEQks1QXBVaWZGWk9SemxJeEhGZ3VxRHU0akVGOW1YMzVicUROdkFHSUlIeGJ1M2FvUmpwQWdsaWRaV1JMWF9VUGhrR3Z3YWtSVzg1djBoRThjSGczVDNqT0ljRGhQMUhXcU1TYWc2U2xlN3Fkblh6VzZYWUEzSzRFd3BuRExOVDBkUGdYWGZvUDg4QlpIemJtd3U1eFRnZ3hKVFU2WGtZRW5ESXVHNWZOaW4zcDJkdkpQS2lyV3phMzdheEJmWjE4ZENZM1p6X2dEUDR3dE02SzR3?oc=5",
-   "source": "Univers Tennis",
-   "date": "2026-09-22T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "PIF ATP WTA",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Tableau d'un tournoi ATP 250 sans lien direct avec Nike ; contexte de calendrier et de joueurs sans effet immédiat sur les ventes de Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E3"
-  },
-  {
-   "id": "b8fef7445cda",
-   "title": "Quelle est cette marque de sport méconnue en Europe, qui se place au 3e rang mondial derrière Nike et Adidas ?",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQVXlQZ1dQNzJYeFNGVXBRdHA0UUgzNkM1NDZoSC1rVlp5YjR5MGo4RWR4aHppUGh5ZUthY2ltU1RvcDBPZGZxREFqbkdCalFnWjlHOHd6eHplQUxPTHRvdGRqR0txdVZjUG54UHF2T3RsczRwUVBIUjNVd0ZDcU56aDlNRmNNbXZ2U0JNek9wTXNJU2pWZWZnNFdFOXdJMllkYVQzb3VybkczTXFveFJfdERGYW02Z2xpVVpGU0hVcUgweDFMYWFOeThvY3JtelNXZC0zZzVDRzJxaGRWMVRzNEN2SS0zTDRtVkFRVFNGUWFPWGZnek9ISEZtRzBSa2x3bXRENWVOQnBVamN4UjBFS3lVOUFqMzMwLVYzNU9RZDFlaWg5?oc=5",
-   "source": "Ouest-France",
-   "date": "2026-09-22T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Alcaraz Nike",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Le titre ne nomme pas la marque ; il signale une concurrence sportswear, sans lien direct identifiable avec Nike ou le tennis.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "T4"
-  },
-  {
-   "id": "73e47f99ef4b",
-   "title": "Nike dévoile la première chaussure personnalisée de Zheng Qinwen",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkUzeldvalZ3amhpSnhjTHloUDdGSnl6Q2Q4RXY5QzIwRmlVY2NEMTN1MllPUllUNWV5M2lBbm1YTFlVeFJRNUpHTkVPaUNRd1FNWEpmcE50OXNRaVVsMGtsTW03TkJFRHlPemNKX0xQS2tkdTZ6X0toZko2M1l2SmdKbjgxRXl2T09TSU5BUHQzZWMwTVFXWEJvV2tyck82dEZOQWdLZV9rdw?oc=5",
-   "source": "Univers Tennis",
-   "date": "2026-09-22T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz Nike",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Nike met en avant une joueuse WTA avec une chaussure personnalisée, un levier marketing possible pour les modèles vendus en boutique tennis.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "0e688d17f97b",
-   "title": "Tennis de table. Face à Bruille, La Stella La Romagne empoche un point qui fait son bonheur",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNM0dHdy0wbTBOQ1phZzRsbTE0VmlwbkRjN2xEbjZWbXJLWWhhd1NoUk5pMnNTTkZZVzdmLWxMVEtjcHM0NHZhN2VmV3AyUkpLZWRabFdOYWtWTm9WNURFRWFmMHFMZ1kwVmlXTFNqWUZrRjVncnRYWXYwWGlncmkwT05EWDZrMlhJRGFkRm5scHlmUkpONnpfR0xCNERHLU1BY0IteHVMUFpjakNuUWtDQjkyN3RoTTQyN1Y1M3ZwMkR1bUxreWhoMktMN0E3Y2R5R01yaXJyX0FXWVFpNFliUVBGY2Vad3lHWnR6dG5QOG82TzEwUDJIZnA3SEpILTVzZ0ZPTmRXbFBNcE80QmtIaDZ3cWRRbUFLYzdqODh3T19xV2J0cjdZ?oc=5",
-   "source": "Ouest-France",
-   "date": "2026-09-22T07:00:00Z",
-   "first_seen": "2026-10-16T09:12:33Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "marché du tennis France",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 0,
-    "impact": "",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "8f82815a97e0",
-   "title": "Converse retire une publicité et présente ses excuses suite à la polémique suscitée par des images présumées d",
-   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZ002TDJVMFNlQV9CYmVVQ29uaGtnOTF0Si12NDFJcUFnQ2RIdU5jN29MNTY0UmZlRWlkYm9LSmlDb0ZXUS1vU1lDcnpVZzdNc1BMRmlqbWpYMmF2SnpUMXVObklRVVY1V2Z5Nk1Sa1NVb0RGZWMtTDN2eHhXMXFUcGRzRGZiS1JaUld3SkJ3cldMeUh4VjRzRmpCWFNfSDdwWm1pT05OeGpYZ3JBc1J4czc1WTdTd1dtVHdJcG82bFBrVTlPak5JTjRERlQ4UFB6UTJ1dGxCempTdXROSHZTSEpUcjdoczBpcEkyRzVmUG1McUR2NDE2Zm5CSlc4UmFCUUhfUGpGT1lrSjczTlBYMDhfbjF2M0NWLTRYNVVSU1RMdVlObTBvS2hLU0tKY1pMcFJGLXlB0gG7AkFVX3lxTE9GOThSLU5JUlg5U0Z0RjFMQjh5OTFzbEh5X1R3aFpvZ3ozcFpTNWtxMEpBRDFLaXJTTG5FUGwwS2EzYUJRSTlWME50OUt0TElFRTZrQTJud0x6X3Q3S1NUaVlIdmg3bW5uRFljUnRhUE9NSjNmVTJCZVRTT0NDdjNfUEI2TXJkWjlxZ1pHSzNPbFdodVhwMjZLTURQcW9kQkl0dGlNQ1h5NXU0aEgxMy1YQVZNWEQ3T3RpRE1xdnJsc2FWYVloVXpuZWxGcDF2UUZJWWlmZjd1QnBOUW0zWHk5Wmd0SmFxbDBRTjFWQ1lsR3VjYzQ3MjFTWFhwcFF4WTFBRXFPcFNUdUdDYnZ1akVocV9QVVFuSnM5RThzVkZpMzVMd1RDOXNKYzFGU3kzYVRkYjRPbXVmcmROcw?oc=5",
-   "source": "Boursorama",
-   "domain": "boursorama.com",
-   "date": "2026-09-22T07:00:00Z",
-   "first_seen": "2026-10-17T10:45:01Z",
-   "axis": "E1",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "polémique"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Converse, marque du groupe Nike, retire une publicité et s'excuse après polémique : signal d'image à surveiller pour la communication Nike.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-21T15:26:36Z"
+ "ai_updated": "2026-12-21T23:07:22Z"
 }
