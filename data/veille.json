@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:01:20Z",
+ "updated": "2026-12-22T06:44:01Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,55 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 6,
-  "feed_errors_last_run": 4,
-  "rejected_last_run": 352
+  "added_last_run": 5,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 373
  },
  "items": [
+  {
+   "id": "ee21bae28dc1",
+   "title": "Fashion Learns to Live With Uncertainty",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVUJMaUZ5bE1CdkxRQ2ZpT2JBVWdiMkxvVE5pblhENTh1SlhWc09rZ1JJeGhvYWtPSjVmZ0lZTUEzTWloemZPeFI5Q1J2WU9JVGt4d2hQenRLQktVbGl5cGJzYVE3TEtkSDlfRWZ6ZXNIblJ3Z0kzeU40elBVb1haM1RCaEVpLTQtQ0UwaGdhVWNjZDgxTUVadmVZdWM3YmM?oc=5",
+   "source": "The Business of Fashion",
+   "domain": "businessoffashion.com",
+   "date": "2026-12-22T05:30:00Z",
+   "first_seen": "2026-12-22T06:44:01Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Titre général sur l'incertitude de la mode, sans mention de Nike, du tennis ni de droits de douane. Contexte à surveiller, sans effet direct identifiable.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "7d4158afe1ab",
+   "title": "Taylor Fritz, Alex de Minaur join Jannik Sinner in missing Six Kings Slam",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX3o1elk5ZVc5NDlxVkRlSlhPOXNCVUxZR0pTV2dEc2ZsVk5mb2FZdGZTUzdPazVGeFZ6Njk0Y21vQ184RkhCMVRiVFFZWF9wZFdEVm5pNTZEbzd6X0RzTVA1VTlCMWVSVUFXVEdndVBnOHdhSEZnZ3BnTUVUelg5ZncwTGtHOF9iUmlrZzVld1FxcDVYQUhoaWNldXQ4azFvd1BIZ2RDTTZ6akRhbXhmNUpfLWNwOG5sMGNnNTNkMzFfN0NidWo3eVNFaXNFbG1mZU9F?oc=5",
+   "source": "Tennis World USA",
+   "domain": "tennisworldusa.org",
+   "date": "2026-12-22T00:50:22Z",
+   "first_seen": "2026-12-22T06:44:01Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Sinner, Fritz et de Minaur absents du Six Kings Slam : un événement lié à l'Arabie saoudite perd des têtes d'affiche, ce qui touche la lecture de la gouvernance du tennis.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "113203f08914",
    "title": "Nike gèle les embauches et réduit les déplacements pour compenser le recul de ses ventes",
@@ -35,6 +79,29 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E1"
+  },
+  {
+   "id": "ce731c156be9",
+   "title": "Tennis : Next Gen ATP Finals : résumé",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaVhCTnJ3NGxIdVNtTkhvNDZTN0hEVXVmd002OTFJMGhKUXM3aUQxVm1ha2t3OGZoaGJiUnVTQV9kU1QxVmp6azNwWDRFZ3lta2xLTUpvUHRuR2wxcjBjN0lDY1lnbDZ5V2RLcEFpY1R5SnZvNm0zd2pCdi1IOGNjbkJFbFlHUVJydXg0N05HYjlTTjl5QjNWUTMwUHFHM1ZoNW9NNmdadmdKQXhpSFc0V1dYSjU3YVJ2d0lkektPVlVFVHM?oc=5",
+   "source": "Programme TV Ouest-France",
+   "domain": "programmetv.ouest-france.fr",
+   "date": "2026-12-21T14:12:46Z",
+   "first_seen": "2026-12-22T06:44:01Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Résumé télévisé d'un tournoi ATP juniors. Pas de lien direct identifié avec les ventes, l'approvisionnement ou l'image de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "06bcd5c98081",
@@ -10240,6 +10307,30 @@
    }
   },
   {
+   "id": "f674c86b0fc0",
+   "title": "La blessure de Sinner remonterait-elle à sa chute sur le gazon de Wimbledon ?",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSGlHbFdaV3ZiQzY5aVhsTFVEOWV3MjZ0NTI2cnVFLTBSaG90S3V4b1pxWFJZVzBnTmt0LV9tZW9vVUF3RWdZVGZPOTRHdEtxRm9lLUFIUFhSN19mQ1RlY3JST0VObzBMWTM1eUMyUWVNWmNYUGRzM1JWd3VhT3hUQTV2ZEEwWDFweGJadFhSOHk?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-11-24T08:06:00Z",
+   "first_seen": "2026-12-22T06:44:01Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Hypothèse d'une blessure de Sinner, joueur Nike, liée à une chute à Wimbledon. Un arrêt pourrait peser sur la demande en produits Nike.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "970572dc311f",
    "title": "Coupe Davis 2026 - Tableau Phase finale : calendrier et résultats - Tennis",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRRDVSWkQwbXpIOHM4cmVUUzAyZElLajBBdjdUTmFkN2RFVDhsMnlISlE3ZFNORnBab3RJckxDanJuVnZlSzlIUHhFWWZVYktvQWhNR216R2xqU2MzZmdXc1dsUWRDc0w2MXFJMmpRbHFUazc4M0E?oc=5",
@@ -10491,6 +10582,30 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "4e84b15672c7",
+   "title": "Jannik Sinner : sa blessure cache-t-elle autre chose ? L'analyse d'un chirurgien",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa0YzQ3RFWkxaQmVKMEVLMGNaTEFHWGxsQU1qb2VmcXNJcHROVm9hbzRVeTFfVkt6MkZSQnJEQnczRDhlRC1HaW9Fb1Ric2kwTXpTaFZ4Zl8zTWtqbEJKX2VVVTVaLV9idHByMURhSEpyeVBibjluUE14S3ZtM083eEgwbV9DRkNUck5KWEotY3ZFQ2VCVld4ZVpXWW1pRkhwdEFIblM3LUpQY0RHQk1Od1ZWRi0?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-11-24T08:00:00Z",
+   "first_seen": "2026-12-22T06:44:01Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Analyse d'un chirurgien sur une éventuelle blessure cachée de Sinner, joueur Nike. Un doute sur sa forme peut affecter la visibilité de la marque.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "9b36bc113844",
@@ -33913,117 +34028,7 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "c98e3f34263a",
-   "title": "Aujourd'hui l'économie - Pourquoi le géant américain Nike ne fait plus rêver",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSTJIMWZxSDZmMzEtRDQ1V281bXE2YjY2UVU2enZPRzZkV3lSMm9taFB6NHotbGoxdk5pNDlOSU95T1JCeHk3NlFma1RvT3Q0NXRoSmUyRm5uZklPRFZwRGFDT0MzSzV2NW53TWJPYVJsSFlCRllCZUhfR3FDNmVuZ3JoUUYzTTkxUWhOQTFoSzZyZUUwdEJMNTZvUGgtQW5paHRwalZJcGZBTV9rQ0JabWItQnZSZ2hxUksxak52RDFnZi1Ldk1IT3VxT19tOTA?oc=5",
-   "source": "RFI",
-   "domain": "rfi.fr",
-   "date": "2026-09-23T07:00:00Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Analyse du recul de l'attrait de Nike auprès des consommateurs, utile pour évaluer la demande future des produits Nike en magasin.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "5e7d0b428d1e",
-   "title": "De Sydney Sweeney à la dernière pub Converse : du sexe, du sang et du sport !",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxON2xmdkpVTVFwUHo3dk5ScFNlNWtjOGNUeE81MHhJVWVXSndTTnRyMk1yVGxTa012QURkX1VpMGJTWkJ4YS1LdmJTNERlUHBrcl9qTmtELUNNX2R2S3R3b0hhR0R3TFROcjk0TXZaT3NZTktOZWJSeW1QYV83cF9nVXBVeVpveEhhRHhITmRiTUN4M0RJUmhYR1JLQmFDckRBYlUySE9Ddmp3MXZyNVZTRS1Id3ROOWNEbGJGbnZrOXkxSUlzdk9iU2RZWHltMmRVVTFPa01yeXRlZVMzZUNFWnB3?oc=5",
-   "source": "Radio France",
-   "domain": "radiofrance.fr",
-   "date": "2026-09-23T07:00:00Z",
-   "first_seen": "2026-10-20T11:37:27Z",
-   "axis": "E1",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "La polémique autour de la pub Converse, marque du groupe Nike, peut affecter l'image de la marque auprès d'une clientèle sensible aux questions de communication.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "00fbb6175783",
-   "title": "The Trump-Xi summit: Why Europe has so much at stake",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYVI3N2tlb2VyUnNVUHBhM1FfcW14VVo1NEZGQ2pfR09ua0tFTHFnTE9lVkxRMW1sOHRGZmttZFJYeEJ4NzIyaVZIRzBjM1VlN0hWTE5YSWg5aXM1Z0V3ajQ0LW1kVjRPM0EtX2RsYy1zMGpNMW1UQWcydElGd3k5RWQ3b215Vm5FT1UxLUxwNmQ?oc=5",
-   "source": "Euronews.com",
-   "domain": "euronews.com",
-   "date": "2026-09-23T07:00:00Z",
-   "first_seen": "2026-10-21T00:37:34Z",
-   "axis": "E1",
-   "lang": "en",
-   "query": "EU US trade war tariffs apparel",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Un sommet États-Unis/Chine peut modifier droits de douane et coûts d'approvisionnement en Asie, avec des effets possibles sur les prix Nike.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "a66067772083",
-   "title": "Tennis : absent depuis Wimbledon, Jannik Sinner prépare son retour sur le circuit",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcjZlY01OVlJ6NHVNQVAwR2NXM25RN3c0emNjWm1CNjlXVEtmM1Riajd0MG9Pa2QtS3hPLTBvUWhqeG9tTGVQTmpMNFV1Q3pCdjFrdlowd2pleFoxZk1sUW9Rckp1cG9mV0FMQ2l1d3hfSFRTc0Y0Qmp3RktJTmYtdC0wZHljbUduRk9veTNuc0JGSGJvYWM1YTEwaVZnaGVhbXBZbnVVeGpmamhmekZoZGZWSVg1YmJrREE?oc=5",
-   "source": "Le Figaro",
-   "domain": "lefigaro.fr",
-   "date": "2026-09-23T07:00:00Z",
-   "first_seen": "2026-10-22T21:36:09Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Sinner blessure",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Retour prévu de Jannik Sinner, athlète Nike, pouvant relancer l'intérêt médiatique et les ventes de la gamme tennis en magasin.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "988bb2eccb4f",
-   "title": "Lâché par Kylian Mbappé et reléguée à Wall Street : pourquoi l’empire Nike vacille ?",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWDFkTjQtVzVWSXNiZ2ZZRENRVWhsTmNDNWxtM3dvTmxuVlRtakpxT1hGNlZUYVFqVjNpVUdmSHJsaWw5SG9RekRjZWI5S2tSM3RNRlIyUXVjdzd5OWxhakkyMkhkRXhSbWFPT0NOSnZWY1dCZXB0YzFyY3BmZU15ZHdXXy05MTNrdWoxd3UzTGM4TjJjdWRDdklEZklmYTlYME5SdnJhdVNZZE5HdFRhUDNlZTlhTGFtREpaZ0hqX0h2Zw?oc=5",
-   "source": "Nice-Matin",
-   "date": "2026-09-22T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Article régional sur le recul de l'image de Nike après le départ de Mbappé ; il peut influencer la perception de la marque chez la clientèle niçoise de Tie Break.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E1"
   }
  ],
- "ai_updated": "2026-12-21T23:07:22Z"
+ "ai_updated": "2026-12-22T06:49:20Z"
 }
