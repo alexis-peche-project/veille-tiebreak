@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:28:13Z",
+ "updated": "2026-12-23T02:20:42Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,57 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 17,
-  "feed_errors_last_run": 1,
-  "rejected_last_run": 376
+  "added_last_run": 6,
+  "feed_errors_last_run": 0,
+  "rejected_last_run": 386
  },
  "items": [
+  {
+   "id": "a60a146658ae",
+   "title": "Le tennis impose la deuxième plus grande peine pour dopage de l'histoire",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRWZBRFhFWGROSjBVckV3aVp6VUplZUdueUM0QmRuWHRwaHJzdzRrbjc1Ymc0VEotYUpQQjFya20yVl9LR2xTWXBWYkJabjR0QmdmR2pJVWk0ZEthVUV6MVNTeUhhWEZqV3Yzekg3LUYxVlctU1YxOVgxZE5wQTlyaFIyS0dMcGpzb0xob0JrZndsWnZXZWxKQmxpck9iallpYUpxQkRBUEwtUzlG?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-12-22T23:13:46Z",
+   "first_seen": "2026-12-23T02:20:42Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "dopage"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Sanction antidopage majeure dans le tennis : effet indirect sur la crédibilité de la gouvernance du circuit, sans lien direct avec les produits ou l'approvisionnement Nike.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "892bafd12ba2",
+   "title": "Durant “le cœur brisé” après que Nike met fin à son contrat à vie",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOGhzZVRaRjZSb2hZQUxLQ1VRbzJyWnFBaHpfR1Fjd1FaOGFFTjFXVzNQTklFcUN1dWQ5ZU1mMDdOTHZWeHdpN3BOZHd3eDNtUWc5UWZNcEVTamFGeUN5X3ZPcWprb0dGWWc5cVV1cVg0MXZiN2dlekQ2THJ4QnE4TV91Mkdid3kyd3lRbXpEclh3UGRPcHo2eERSN0tKT2pnLWo2QXRlVTJBcHdRSk1ldnlweGFHc2JsNEZZSnI2M2xhSWhSS3NMQkRBN2FrRVJucmVHcGlleHJrUdIB3wFBVV95cUxQam5nM0JQN1R4cXBIT2JHZU9tbkJrM3JkVlVqR09fSnhOUmF2NC1WVkM3YkxjdlFVUjliTDRndFFVdXVBUmdtMWhvRmM3dE15TFZoMVY2MC1HV0VNaGE2NTVhR05YaWx3a2ZSMW1OUzBycm9GOF8taDU0RlhwNXRwWXZHOWViWEd5Q1RsYnFEdE12QTlHbmxMelNXdE51dklMQ0tvRmpzVHJMNmNLSlZGZ21MaHBwMkVlN09mVEpwci05UXFWaFc0M2xoMEtON1dMVG1EQVFJaGUtcTZLS3hN?oc=5",
+   "source": "Boursorama",
+   "domain": "boursorama.com",
+   "date": "2026-12-22T21:28:12Z",
+   "first_seen": "2026-12-23T02:20:42Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Nike met fin à un contrat d'athlète basketball ; signal indirect sur la politique de partenariats de la marque, sans effet direct sur le tennis.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "06e3bd3ea4a9",
    "title": "Ruud replaces Fritz at the Six Kings Slam: the full Riyadh field and schedule",
@@ -107,6 +153,28 @@
    }
   },
   {
+   "id": "fa3eb0281cd6",
+   "title": "Ruud replaces Fritz and completes the list for the Six Kings Slam",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcWZKb1FfbzdLWTBZaVZBVlktSkFlb3VkVWRySWgxaHR2VkVLeVFQTmpDMmtKOGpiVUk2LXh1VldQVk1pVXNldU85Q1hzMVlHOWZvZkF0T0xDcnVndFhYVmF0a0JEeHFTT0ZjNDVHOGhLdmt3NTBsNzZPeV9qLVdRUXRNQ2Q0a1NZMjJBcV9PaWNham00WU5iLXE1ZVlESWNhVGxmQ2F2NkpzU29N?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-12-22T17:01:59Z",
+   "first_seen": "2026-12-23T02:20:42Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Le Six Kings Slam, exhibition soutenue par l'Arabie saoudite, reste un événement médiatisé ; il alimente le débat sur le sport power saoudien que Tie Break devra garder en tête.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "4779a4e8d75a",
    "title": "Exhibiton: «THE SIX» : le Six Kings Slam au féminin se prépare à Séoul",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObUhETGdJbFpwUlJyaklOWTFGMWtmNGJjM3F1MXF6SjZhWHYzSkk2NktDMDAzSFR6akdTQktvUTFMOHJfOHFCZnROVEtQNXQzeEFIZlFmd0pIOWc2WjVUaE1NRzFFU3gwWWpqRWNTeE1iNGk0RERPNXBuRFI3NUdqTkdFMm5ub2NXSF9qVDRiSzhoRTlpenhPOG16M0pxbk53NDFmczBGdlJTRjR5UEHSAa4BQVVfeXFMUGx6VFVTVWFKOWM2d0IxbnV5N1FzbzVaTXhIVmhFS1FIcm02RDRpOWIyZlZBVzJ1aWNxWXdoX3FFMlE3ZkVaSEdCbnItUndwSGY4bVptSUpHYWwta3ROOThINUNZcHJIRV9nQXlPWXhTQ3BfY1pNLTNtWUY4NWlzRkk0X284RmM4d0RrMk90RVFsZGlqZzFvRWN1VXlzNy1lMFpVY0VEaG1mVTlseFJR?oc=5",
@@ -168,6 +236,28 @@
    "ai": {
     "r": 1,
     "impact": "Remplacements de De Minaur et Fritz à Riyad : contexte d'exhibition sans effet direct identifié pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "4db0328fa24d",
+   "title": "Six Kings Slam : résumé",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeHhkOUdyeXNZVENmeFBiTWQzOE9Hc2ZpQ0NzdkZrUXAxR0VnVlFxNy1rZnpObjhSQzJ2VWo3TFdvNzc5T2lWcGg0NndFY284cy1rcHphaEd3SFNEWklPQW9uS2t0QVU3Wmh2ck1hakd0ZnlMVVgxTmFlUUZFcF9wdUFPcUs2MXBYM2hGeDlhc0VWbzE5alNOTnFvX2JlYzlpUzFN?oc=5",
+   "source": "Programme TV Ouest-France",
+   "domain": "programmetv.ouest-france.fr",
+   "date": "2026-12-22T15:48:14Z",
+   "first_seen": "2026-12-23T02:20:42Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Simple programmation TV du Six Kings Slam ; visibilité accrue de l'exhibition saoudienne, sans effet direct sur les ventes ou l'approvisionnement.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -522,6 +612,29 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "d0219cb55d47",
+   "title": "« Nous lui souhaitons le meilleur pour la suite » : Nike annonce la fin de son partenariat avec la star NBA Kévin Durant",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPZWVPcVR1NVF2eUV5WG9RQTZ2VXh4d000Y1FPRDZJTHRRQkZldWphcjdjWXFDY3QycEtlRC12QTFpNjlIR1Fla1FWTXJBbTJlemlVS0ptdDlDbWhvempwaGJ6aVhBckRLMFV6UDhvSFRsSHptSVdYNjVYcU96YnJaMmxPQVdfOWduYjFuLU5BNzdUUDI5QjNUWkhZTjVPeDJORUdNcDJBNHU4T3drdFhiSzMxMkVrNGpjTEVtU1RkVFkxUzdTQ1EzYWpmMktJcGZoWjFwNjhnNU15WnZna3BkaVJLUUl0Z3VCQkVkYXRIZmhuN3hfYkJfeDVGQTlBZWJsa0lMLXJiV3BFUlctRVRER1BYem9BUkc4Z3hTNlFUWWF0Zw?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-22T06:21:21Z",
+   "first_seen": "2026-12-23T02:20:42Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Fin d'un partenariat Nike avec une star NBA ; illustre des décisions de portefeuille d'athlètes de la marque, à surveiller pour l'image Nike Tennis (ici sans lien direct).",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
   },
   {
    "id": "ee21bae28dc1",
@@ -10456,6 +10569,28 @@
    "ai": {
     "r": 3,
     "impact": "Absence du n°2 mondial, joueur Nike, pèse sur la visibilité de la marque et la demande en tenues pendant sa rééducation.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "3ee5c4890417",
+   "title": "ATP > Carlos Alcaraz sur la grande décision de Jannik Sinner : \"Je pense que son équipe a fait le bon choix. Je suis sûr qu'il reviendra encore plus fort, encore meilleur\"",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQTVGdl9rUkNSVXhUM29iQS1qR0p0OVpiYWx1N3BMdnpfRENhanFUckppZTJmNzM3aWhXVnpLZzktcGxzS3JGVkdJelpZc2xXcmVDeWc5dnZYYVY2ZWZyV3IydGtVMWlkT3pKbE9LR01vQ3NnNF9NckVxZi1FRDg5blRRei1aZVl6VUtPdG84MzBldzhtLU9PcUh2bkJid0tCQkxqTTAtYlNjMjZYQU9LbjFtNzZQZW4zVnNLTzRDUFEzbld6Zm83WnpHOWgxNmhDQXBOQnBFaVRtVEs3aGpWSUxkak10eHd0NFZzbDhNaXhHVUdsZ1VkWGF4S3M1OWlMclM0WEFhSHRuanRuVG5XRTZsR2hfaHFjTVE?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-11-25T08:00:00Z",
+   "first_seen": "2026-12-23T02:20:42Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Décision de l'équipe de Sinner, joueur phare de Nike, évoquée par Alcaraz : possible impact sur la visibilité de la marque et la demande en tenues et chaussures Nike au magasin.",
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
@@ -33914,141 +34049,7 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "cb798a54ddd5",
-   "title": "Le départ de Mbappé, dernier signe de faiblesse de Nike avant la contre-attaque ?",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa0x6LUxvdWhTYThTdXdVcFlQekZXYWg3cVRmbUJQeUl1RDBhV1hWd1NNQl9aR3A4RkE1OGVpZzhYUVZXSDB5bVhRc0I2VC1HVWRIUl9FRXZ0c2RWekItVEpRVXpFSzJmanZKTDBrR3p4LVVfZ3R2Q0FyVW4zbDZicGx4dW9MdWRFenRMaGhHNEw2ZGlMMDIyT0N1ZS1QMlhTV21rSmtQeGlIUzRqbFE4RUNibURHaE1hNVotQndYV2pnLXFOSlE?oc=5",
-   "source": "20 Minutes",
-   "domain": "20minutes.fr",
-   "date": "2026-09-28T07:00:00Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Le départ de Mbappé du contrat Nike concerne le football ; son effet direct sur les ventes tennis de Tie Break paraît limité, mais il alimente le récit d'affaiblissement de la marque.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E1"
-  },
-  {
-   "id": "2e4c963047d1",
-   "title": "Mauges-sur-Loire. À la découverte de la marche nordique",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSXVZeGs1YjdRM1M2R0N5V0htWEF3bHlaZG5PWWx1RGU1Q1pjeFdwd253ZnAwaVJNQ1pCMnJpNEhCeFo3Q29fcjFsTTM2QjRMRWpOcmdaSlVsOUVNbnY1TXRBZ0Y1RjFlTHRwRnp6dkRxUTZBbi1yemJWbHpnNHBxcFQ3ZVRRZjFESFFmNzcyY2dnYWRYM2hEd1ZGS2RmYUI4NVBJdm1nWWh5NU95SWxpOV9lWF9JZl9lMk8wajRxT0tHV3RJa2tMa1VVYkMxZ1ZDS3EwcUgwZm9TR3hSNWlRclB1WlhraE5HRTM1UGxEOG0?oc=5",
-   "source": "Ouest-France",
-   "domain": "ouest-france.fr",
-   "date": "2026-09-28T07:00:00Z",
-   "first_seen": "2026-10-17T10:45:01Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "marché du tennis France",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 0,
-    "impact": "",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "ed530634ea05",
-   "title": "EXEC: Adidas Sees Broadening Growth Via Localization, Product Innovation, and NA Expansion",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOEZ1enN3X3JneGpkck1lZzRXUW03Rjh2ZW81dEdNSGQ5SnNiWkthV1NjbzJHX2daMXBkVTRIVXJmd2VZZ0MxS1d1YTZEVWo2ZnVQWHFJNk41bl9OQzFKOUZvT3BZa1hadmxKMG1DZGtZRVQ0MTJGblFTamRLQ3BGTF9mb0taWVdmbFZRWUxJOXVnQzh3R1M1WGZVYll3eDVVLXVFT182enJJaEpjOTFZVUwzWjcyUDhIZHpNMDhVRW9pMEdJV2ZWRQ?oc=5",
-   "source": "SGB Media",
-   "domain": "sgbonline.com",
-   "date": "2026-09-28T07:00:00Z",
-   "first_seen": "2026-10-22T17:10:59Z",
-   "axis": "T5",
-   "lang": "en",
-   "query": "Nike wholesale partners",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Croissance d'Adidas par localisation et innovation : indice de concurrence sur le textile tennis, sans lien direct avec Nike.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "dcb2f5dce7cd",
-   "title": "HSBC abaisse son objectif sur Nike, qui doit \"faire ses preuves\"",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeXRpX1lIdF9GMlh2UFJoSFJ1QU1QX0pzb2VGa2laUy1NaGxTY3o3WGVXWjM3TmVsRzd6TG5tRGxpcGU2QURIcjVDOEZvUkhUbWNtTldMVlI2Ujk2S3JQQjNaR2hYSU5sNDhlanA2bDNmeXR1VUxVY0tvMExQeFpQdlFPdEc4Z3VNdEMtMzk1UUVaaVBVZU43Xzh6Rjdtejl0YU9adHNkNWVtMWlWbDBLUVF2ZlZmSnlRTHJCY2FR?oc=5",
-   "source": "Zonebourse Suisse",
-   "domain": "ch.zonebourse.com",
-   "date": "2026-09-28T07:00:00Z",
-   "first_seen": "2026-10-24T22:29:03Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Baisse d'objectif de HSBC sur Nike : pression sur la performance et la stratégie wholesale, donc sur les livraisons et collections du revendeur.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "123ea0f8ef48",
-   "title": "Air Max 90 x Léon Marchand : Nike ravit les fans avec ce drop inédit, voici l’astuce pour se le procurer",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeDZSTXdoWm9FS21XcHBqTkVqQzRLelFRVWtGOHh6aEJxTkZmc1FycHplVTdtbURYWWhVZU1ROTV0bkE0cmJhOEEwa3czU0dTRHJiNmFBY0RHa0RnLTQwUlNCcXZodUFzX2JjWXRCXzJoRUdMd3BmSFJEUzRtMDhLUklJZ211a1J1WFI1YmhTMHlZd1NsMU5tTlZOczU5aWpYZ0FqZG9DU0lpc2p5X3pxZFJWNU9PT2lNT3h2bEw0dlFkWVJESW9IVl9VMFc5UmZGWHhla09OLTVDTnRU?oc=5",
-   "source": "20 Minutes",
-   "domain": "20minutes.fr",
-   "date": "2026-09-27T07:00:00Z",
-   "first_seen": "2026-10-16T19:33:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Drop lifestyle hors tennis (Air Max 90 x Léon Marchand). Peu de lien avec la gamme tennis de Tie Break, mais exemple de drops à distribution limitée.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E1"
-  },
-  {
-   "id": "4083cb589d59",
-   "title": "ATP, Laver Cup > Carlos Alcaraz : \"Des petits problèmes finissent par apparaître...\"",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNGtMR3BzZHlCek5lUGFoRmFpU0NzLXJZa1FlV3JLakpVMXdqWUhEWnRsVXZLQUxtR3E0dHdIcHR4c3dQUmEwSE12bzNlUlVzejN1LTFyaUhuTWJ3V0owakx0VjMzNS1XVUJXSk9MY2NnRzJpd3dTdXlHeVY2VFpnZmFLczdPR1UycFFzT185OFFwdmMxQVN3?oc=5",
-   "source": "We Love Tennis",
-   "domain": "welovetennis.fr",
-   "date": "2026-09-27T07:00:00Z",
-   "first_seen": "2026-10-16T19:33:35Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Carlos Alcaraz, athlète Nike, évoque de petits problèmes apparus après la Laver Cup. Possible effet sur sa visibilité et la demande pour ses produits, à confirmer.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-22T21:33:33Z"
+ "ai_updated": "2026-12-23T02:24:46Z"
 }
