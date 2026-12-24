@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:15:55Z",
+ "updated": "2026-12-24T22:55:19Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,35 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 9,
-  "feed_errors_last_run": 3,
-  "rejected_last_run": 385
+  "added_last_run": 5,
+  "feed_errors_last_run": 5,
+  "rejected_last_run": 384
  },
  "items": [
+  {
+   "id": "bf7a78abee74",
+   "title": "ATP > Jannik Sinner inquiète tout le monde : \"Cette blessure ne me semble pas grave, mais plutôt très grave\"",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRDFSUEJxaU9zRF9WODBxMDhTQVVOcHF6dTZLLXhBS25nYW4yR050TGpTVy1nWDFmRk9PSkhjZV9aOVFxYUt0RWk2d01NTUxCNWFhVldzdVRMOVFWN2Rva2ctRFl4Q0g4Z3VFSTNFZ25PdDNidXZwZ3BhaTlOZkRCUDVXeEZWRUd5emFpTFFacTNjRHB3QzRVdEFGbmNIR1NIeFRqYXVxdDliaXpxcER0S3lidEUtQlJkYWFDWE0wZ3hEVVJCUzZHdQ?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-24T17:48:00Z",
+   "first_seen": "2026-12-24T22:55:19Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Blessure d'un joueur sous contrat Nike : risque de baisse de visibilité des collections tennis et de la demande sur les modèles associés en magasin.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "172b9d8ddfed",
    "title": "Six Kings Slam : comment Alcaraz et Djokovic peuvent gagner 6 M$ en deux matchs",
@@ -263,6 +287,28 @@
    "axis_original": "T4"
   },
   {
+   "id": "e4df8430e039",
+   "title": "United Cup 2027 : prize money, points ATP et WTA, les barèmes",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTmM4Qi1LZFpSakR5U01FMU9SbHRWd2prbE01Zm1nWjdjSy1oMDZRVHcyXzZ6U24tRklXenQ4bWpfakxxWlktejhKcjI3eVpXT1l1Q05nQUNUUnhtbkloWGtlQWsxVkNSMVozLW9aWFNwSURNdjRFZ1FBcFJfQzBFbmRCcVplc0tMbDFQbg?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-12-23T17:33:14Z",
+   "first_seen": "2026-12-24T22:55:19Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Information sur les barèmes de la United Cup 2027, sans effet direct sur l'assortiment Nike ; peut décaler les pics de demande du calendrier 2027.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "dc8ad3e4fdab",
    "title": "Voici comment seront les Six Kings Slam 2026 : calendrier, horaires, argent à répartir et favoris",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcFpUNEl0Z3BuUW83M2cyMTU4TmNfMElrY3A4ZnU5eU5LSmtCQ1JoLXJkekMxSk9qUHJOZl96TEZvWFhmU0VTZ2lJVWFlN28tLVV1NU9lWDhqTWdUMDAxb0RadnhJOVY0OGxIODFWd1BCb01zTEUwRWIzZ3JNUDRKYmFwOURsVTJCUThnaHdHcEFzbk1fZnNOWWxkLUJLaWZyUUhoRnc5ZzVsdFJ4SnB0M3UtT3Nxd2piUXF0VC1seThNeGM1?oc=5",
@@ -374,6 +420,31 @@
    "ai": {
     "r": 1,
     "impact": "Sanction ITIA contre un joueur : rappel de la fragilité de la gouvernance antidopage, sans effet direct identifié pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "a21a6b937d49",
+   "title": "Dopage: Suspendu 4 ans, un joueur a aidé l'ITIA dans une autre enquête",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXp1aWhvT1NXYS1fWjc3MmVXb3VIV2NPc01FS2huaWl4a1dzd1VFX2wtbV9GWTlvdmxROW85NEJCYmYxZXRqU2hHaDVxYzJOTUV5YXpHZmJ5cW9kNmhVN1VUS1YzMDAyUl9Wekx4QWtBNjNXQjlFTEN5S0VIZEZ4MF9lSU51RnhEWVJ3TlI2TDN5MmRmWFdEN2ZsWUYtbkJhQml1dzlUOU9fOE1fN2dwcGJn0gGyAUFVX3lxTE5KQnNkTjVrVlB3SzROaFpWLV9IZGcwNzdUeHVKd2RydFhOSEZ2NnpXX2NrVk5PaVQ3N2FrZ1QzQVEtcmZZeEZNQ3NJQ3Jqa3lsanNlQWFCcjYxV0JXMGQ3VDM2NUYxSHpvaDFZcWJIcWlmNzBSbzJzSjVMTEFDYTQ2YWRqOTVSNFd5Rk15THJzMG4xR2hGQUNRS0hIZ19zTWJURkpUV01oZXpZVFRTX1A4WGc?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-23T13:36:00Z",
+   "first_seen": "2026-12-24T22:55:19Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "suspendu",
+    "dopage"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Affaire de dopage liée à l'ITIA, sans lien direct avec Nike ni avec la distribution ; contexte de gouvernance des instances du tennis.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -557,6 +628,29 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "f7336ba8fe9d",
+   "title": "Nike mulls cutting ties with LeBron James, Bloomberg News reports",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOXI3ZFpSOE1CaEJUUllrWVpyam1EY2NVektFaHJsWVVZODVCSmQ4RHItTFdCWGFaeXBtbUNpcE9sODhHLUNVNmx2dWI5OVp1Sy1mUUdOVERZTHJmWWxOQkNmbDNIWXlHcWY1SlNkOF9scE84TGw3bFNNaVlKUHhoOUdzSUhtQmloQjA4bHpYOWQzWXQzZzRhVWZ6WGZ0Y2hMS1dPTTU0VGdaN0U?oc=5",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "date": "2026-12-22T21:48:24Z",
+   "first_seen": "2026-12-24T22:55:19Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "Nike sustainability",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Nike envisagerait de rompre avec LeBron James : indice d'une gestion plus sélective de ses ambassadeurs, sans lien direct avec le tennis ni le magasin.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E2"
   },
   {
    "id": "892bafd12ba2",
@@ -1129,6 +1223,28 @@
    "ai": {
     "r": 1,
     "impact": "Remplacement de De Minaur par Musetti rapporté par la presse : contexte d'exhibition sans effet direct identifié pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "35bd376dd2bd",
+   "title": "Meilleur site de pari tennis : notre comparatif des bookmakers",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NSXZ1NlZiWFU3WTJpNGEzNGhNWmdfREZmYk4xN25mTk1EbC12LXdvNGNuQkY3VGZhZjNidzJ3UXB0ZEN3Q29aeE05RzN3NzNSY1ZHX2drUFFXNUZzX2xGUWVIaHhxVGtjZkRLcHNkWQ?oc=5",
+   "source": "Eurosport",
+   "domain": "eurosport.fr",
+   "date": "2026-12-22T08:00:00Z",
+   "first_seen": "2026-12-24T22:55:19Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -33955,117 +34071,7 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "56e088801336",
-   "title": "Nike recule en raison de prévisions de chiffre d'affaires annuelles décevantes et de résultats inférieurs aux",
-   "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPUGVfV0FPVkl3cC1BUVVyN0JHTEhhVlVqb0p1Q3JSN3BGRGVYa2FmWC1wRnktM2xxT0p1VlZEaFRaV0tsVktJaWJ2eWhNTEQtNUl5bjRQNmZnQndTTWt6dEhKV29ZXzlKajllUlZtZHJYRVc1UHZhVGo4V1V1UjFfekpWRW5VLS1obXFGNnRDR3lLSGxlSmljdFBELURVaER2MVpkSDItZWlQcTExR2lqdkhPcVp1VHgyMktUVlRJdkNzNXc3U0xKVzhLT1UzaE8xTzJNeFdGRnk4MDVRcjBNUTZCWVhIaFhGZEZMMHF6TWNaWFpQTFUySXMwcWY3WWN4NXlJSWszQU1EZ29fSTBKOWdWNDkyV3BBTFBOd0t2TGpHQnF0OTV6YzJ1YkFPT1pDUkVfN2Nja0JGdHVLaFHSAcMCQVVfeXFMUDl1NEZpczVUT2hRZEtaMXNVMlVqd3lRYm11NUZvek1NX18tbXpMeTVCbHpSZU9CbHhmZnZpaWpEOXNGOFBUM2lPR1B5RV9lelB0czAydE1ibThxOWMyTVVaRTZOZmpLSWJkb3VCS1FqU1F2Ql9ZaTlWdzBUdXBiZUpIUElBS0Y1UlBxTkluR2hnbXRCbG1QVVNPZGNEN3FIZmZramxkZ3JqSHpWWjJqLUxZaVF5RmFjLU04OTZpcHM3ZEZIdndLX1g3TERQZDNsRkpFdFNkRXFhWC1Oc3RPTzJjRXFsY0k3OF81OURDQlFnV2dMUlBLZzI4QkxnYVFKVUNIWHp3RnpkRDFkOHh0X0dzbHBfZkUtcmdWeHRCNHhSQVE5Y0dSdzBwZEpQUk5KRFdyeElVY0E1aTJRUXpCY0t2dTA?oc=5",
-   "source": "Boursorama",
-   "domain": "boursorama.com",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-18T04:34:45Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Prévisions annuelles décevantes de Nike : pression possible sur les conditions wholesale, les allocations et les collections accordées aux revendeurs comme Tie Break.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "4402fd3058df",
-   "title": "Nike, Inc. : UBS conserve son opinion neutre",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONVJlY1VHSVlVOHpVR1VKNDRnUGY1UXBzX2JDNWVGV19xUWpNbGlzNGcyYkxCMFZDelltU2p2YTZTRUlhMGFOb294Z24yalVlVUlVcDdvVTQ4T3pBU0NsaXNhaDAzNWZqX2UtU1hoOE94a1gzSXRRVk1mNUpBSVJQNEw0LWk2X1dnZEZydFQ0NkNyZzVkQ0tPMndZcDhyMEpJZ0E?oc=5",
-   "source": "Zonebourse Suisse",
-   "domain": "ch.zonebourse.com",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-18T15:52:24Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Analyste UBS maintient une opinion neutre sur Nike : pas de changement de perspective financière, donc aucun effet immédiat sur les commandes de Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "bd33781fd071",
-   "title": "Justice : Bonne nouvelle pour la PTPA contre l'ATP, la WTA et les Grands Chelems",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkVtUVZoS0lhUWc0Ql9NN3AtOG5kd2ZKT0JoM0RfZ1J6dWhOTGJYYldmTFpQVDJfNmJFR0pTdF9CNFV1TGRjTjY2WFJsQlNQVFdxYkYya3Jyb0FtYV9Gc1h2VGZ0ZzdDbjZrdHBUV1BYN19kaTRFeHIwUERGYldnV0cwM1gyc1lSWU1kbDFVcjVweG9sa3VtbjdCUHhZQUJVbEktQzFvLWljOFJBYmd4RV92WEhCZXJrZWk3V1NR0gG-AUFVX3lxTE5BZVV0VVVZOVNYMXFzMmlLQzRid1hpdnBiRmJHYTdQb2lOV2xhQnZOWDQ5S3BRTVNidUZyVDNYZDNtUWxibGVzeUxSUlAtOW9mMWNKblRaQUJXaldjVWJkRkdtZ3JfQUJfd3pQOWxmVVp2NS1LVHRGRjZ1N1pZVktMSnZfcGotQ3c5b2FlLXhjSWNIQUVEazNEU2tVdERLV3FMUERGM0FnZ0V6UFJlOURyN1lnbktNajJSM1kwUlE?oc=5",
-   "source": "Tennis Actu",
-   "domain": "tennisactu.net",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-19T13:16:40Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "PTPA procès ATP WTA",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Une décision de justice favorable à la PTPA contre l'ATP, la WTA et les Grands Chelems pourrait modifier la gouvernance et le calendrier du tennis professionnel.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "6044bafa1096",
-   "title": "Nike, Inc. : DZ Bank passe à vendre",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOXJ0aDdNaVJsR015WFpLenpITHhRRk9qY2FNTWg1MndMd2toTXRINVYyTzNCTWhhOE41YmNsYVJxVmR3MjZpLThrMnNUekNvTU0zbFVtOGlMVHY5TWhuUTFfcFdNWjJtOXl5bHZ4c2h0UjNyYmd3S21CN0lNVUNjSjBzaXRTczgxU0k1NHFjd2s2MHR3d1dZ?oc=5",
-   "source": "Zonebourse",
-   "domain": "zonebourse.com",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-20T21:37:36Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Une banque abaisse sa recommandation sur Nike à « vendre » : signal de prudence des investisseurs pouvant peser sur la stratégie de distribution et les marges du groupe.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "f40b1061f6af",
-   "title": "Nike s'effondre après avoir annoncé des prévisions de chiffre d'affaires annuel décevantes et des résultats in",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPdEpJb25rV3NFeldkZzI4R3EzSUZ6U1k5dWpyUjdIY1QzZjMzdlVsRWdmLVQ2Uk5GN2Q4ZHN2X182d09Md29uZC1sQ1hxWDRRZzJkalBBSTZtUmtCSkpnN09nSkZIYXBacWpjRkZwVHdyVEJHc0J4d3JrcTNMR3hZaWVUTjJ2eFBYTWZCQkdmR3R2Y19rV3lNMDhEVFFjTUxKbDZ5Y09UcFJnV3ZFMGhmQzU5YlltaGxmUU9vTjhWdTBNZWVpWERvdXRXNHFfZVhpT1VNQkFzTVBoVnVJLTVtUnMzQkMyMHVncEVBSUJSZEZ0NUVxVUN4OTFFaHg0UkJiak12akl5RXBVVXhDaXFqZzRjdmVpMXZXcFRueXBOVUozTEktU1VOQzl1MkhyY2xuV3Rr0gG4AkFVX3lxTE4wMGZfRzZ2NWlnYWx3Wjh2NUF6TWFmbXEyTDFPR2I1TEFjVllKTy01aGpmaTdzSVl3U3hnczBFYnFoTTZib1V6NS1WY0xwU1VscUNZY05xbmhobG9yOExTdkJKY2FBODkyeHhiMy1tTl9WLWdIaEdpaVRBMEZOYXRGcFEwTjRqdTBIQWF6SHVEVjYzcHRRdFd4eEx2NWtSbkRIR2ZUYkVNS2ViZmQ3ZE5aQXBGVV81b2diQUJaWGkxQkxFUVI5MWJ5cWhMeXRTUW1PVjFjSDI1NmttWVJ0a0tRTkVtV0VRemIxSzJZNzFzQmdUUFc0MjlhdzBIdzNkS0pGTThXOHh2LW54dlFTRFhlTUlkT0duR1VwdU5rMVI2Y3QySFJ6ODFGYlppdDlCQUliX1ZTeVpBdQ?oc=5",
-   "source": "Boursorama",
-   "domain": "boursorama.com",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-22T04:46:29Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Prévisions décevantes de Nike : pression possible sur les budgets wholesale et les commandes de Tie Break, Nike pesant 70 % de son CA.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-24T17:22:02Z"
+ "ai_updated": "2026-12-24T23:00:17Z"
 }
