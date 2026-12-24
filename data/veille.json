@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:52:07Z",
+ "updated": "2026-12-24T17:15:55Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,147 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 12,
-  "feed_errors_last_run": 2,
-  "rejected_last_run": 389
+  "added_last_run": 9,
+  "feed_errors_last_run": 3,
+  "rejected_last_run": 385
  },
  "items": [
+  {
+   "id": "172b9d8ddfed",
+   "title": "Six Kings Slam : comment Alcaraz et Djokovic peuvent gagner 6 M$ en deux matchs",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcmtOako5eFZtWnluX0J5elpQVEpkSE9Nc3VXdzhaVFo3bHI1R1J3enFWS3JZOHh1c0NrNlhvQ09SOWk2UndCS1VOVzJtWEVzaDlNQkdnQTRNTnRQbjB2V3ZDUnFpalZYTDljcEFqRmFEdGRuZGpab1V3RGV5Wk51TXRpYmV2aDJjVkJjY25yNTNMWWoyZVhvNWh5dW8?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-12-24T16:42:35Z",
+   "first_seen": "2026-12-24T17:15:55Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Exhibition à forte dotation (6 M$) qui alimente le débat sur le sport power dans le tennis, sans effet direct sur l'approvisionnement de Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "35adbae3a743",
+   "title": "ATP - Blessure: Jannik Sinner donne rendez-vous : «À très bientôt en 2027»",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlNBaUNyanRlb21kM0p0NDBZdVlJU0RoYkEyMGdoXzJ6ZzRVbVpFMjdKVFZlQTIzWUw4a2tKM2hJUWxnaTMtZjJvQ2IydGZZZ2xxZ3ROZ2dGQjdHSkkwUnYtMnRUQ3NMekpuZGVLX2dVRXpveHJ0cUdEQjBKd3FtTG9tVDRJZXdCTjRKU0w1Y3owX0VBQzBCSlJDeEJYOGFzUlBDbzB4ZG1sVG1tWGNJb9IBsAFBVV95cUxNSURleExKTW15WmJHSHltWko0T2VvVXFpT2toaTNCSU51MlhKM2dRRDBZMThsUy1sSkcxNGdBTEJ1MjRLUmdNWFBHZWVjSk9XLWFaMEkxMkdNV19NZnQ4dWpBd21xQ1NmX2pSWVE0WUlJT3FIMFpLRW5NLWJyM2w0REZaeXg2cmxXQjRSSHktZTdLV3FKNHczX1BfYnBid2xwUTFYbC10ZHBoSUhkNlBidg?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-24T13:00:00Z",
+   "first_seen": "2026-12-24T17:15:55Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 3,
+    "impact": "Blessure d'un joueur majeur, retour annoncé en 2027 : possible baisse de visibilité et de demande autour des produits Nike pendant la coupure.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "23aea40889c5",
+   "title": "Tennis. L’incroyable défi réussi par Taylor Fritz face au Youtubeur Winston Du",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQzdFQTVIUmZRZkVrM2pzN0NoYmE1b2pZa0xKOXVmenM4SkYxN013al83ODRHMnpld2RVT0doaGVZUzQyX3RWaUpuOXFpV2c3SGczN3d3VEtHV1M5YWl0dE8zNzVjTG9WMGhMUThnbHU4QzRoc1FldVBrbXRINUVxWU8tc2tDZGRQTFlNc09mQXZXOExFOWUwUjdvZ1NhRkhtSmNnR3RkRHJrLTJNMDNYZVpKa0lwZUwyMGdOZ0YzMlZKWGFVLUxJa2JSNHRfcV9VSExoVlBPZHZnMHBNSUxweEVCR3Z2aTllQmc?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-24T10:08:39Z",
+   "first_seen": "2026-12-24T17:15:55Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Défi médiatique tennis-influence : contexte lointain sur la visibilité du tennis auprès d'un public jeune, sans lien direct avec Nike.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "0ec59d7a3231",
+   "title": "« Rien ne change entre Nike et moi » : LeBron James fidèle à la marque américaine après l’éviction de Kevin Durant",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRXVxT3RSd2tLbV9YZHpEOTNJcFpxVEFXSlE5bVRmMlB5QWpSNWJwalI5eFBkdjVzNkRWRWVqN0phM2J0UExONVhUUEhTdTltcVhkZzdkZGR0VFhPZDJrRDZic01qVTByNUZQTDdoLU1qdzJIeUNWdHRNVXRUNWRUT2RndzRLaTU5Q2dweThQRVhIZnVITzAzVXZHN3RtVFJfUnVWZGtXb3NtdEhSaXBhNUhJeUJMelRYSlAwTmxLaHpQSnN3UEo1N21Cdk1MMFVhWC1yREZwMEpYekIwM0hIclhrNmJ3d0tnb3pKZXNHbC11bldrZ19FeFc2R3k1MUZINFFnaG1vSUZaVl85SXk0UVVvZ1Fla3lq?oc=5",
+   "source": "Le Parisien",
+   "domain": "leparisien.fr",
+   "date": "2026-12-24T09:31:11Z",
+   "first_seen": "2026-12-24T17:15:55Z",
+   "axis": "E1",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Déclaration de LeBron James sur sa fidélité à Nike, dans le basket : contexte d'image de marque, sans effet direct sur le tennis.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "578699b37794",
+   "title": "Six Kings Slam: Carlos Alcaraz et Novak Djokovic fixés : le nouveau programme",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0R6TlU4REk4eHgxbWZ0VE9qMkhZcWIzOG44NUZ4OUFhZDNKclJlcHFJbjh4ZHN4TDNpRVQ0QUhxZko3VVpHT25oZVc0eHlERFFnRnZXSlhDRmpkR0k2QXlJNFZmSzA4VnVKV2htRFdqYkd1TzZWeVE5Ylc5QWl5R3JuSFRQVUNIb1M0dm4tWXBwVXF6TUVfdEdCSnN4V2lTeWFwanRvNW15NGxGV3M5eGRWVU1DaGZzWlHSAboBQVVfeXFMUFcyaldnVnNoWkxWTXgxTV9CU1RuN0wzRFdhNlFrQ25oc1BwQWpiejNFWGM5djlvam5nbnZlS1dTaWVqeVJyOGUzOFQyTDMtRmJxbE9MeWtndUtwU1ljWURpdndHSGRpODVWeEJ4VGtqQlA3QV9ac3FzeHdpOURJM3dSTEFHNTh0ZjNEcXdVdzV2Sl9BWU0wZ1lTb0FESnJoYWdxVDBLN0RTU3ZVVmhMMU1hZDZWQ2JVbmlB?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-24T08:22:00Z",
+   "first_seen": "2026-12-24T17:15:55Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Programme détaillé d'une exhibition à forte dotation : marque l'agenda médiatique du tennis et pourrait détourner l'attention des collections.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "db51c474ad40",
+   "title": "United Cup 2027 : dates, format, programme, diffusion TV et prize money",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaTl1anFhNEt2RXh1ZVRZVHhsRWFlUEQ4NnJyYW15S2ZIMEFzdGxQaHNRSS1ic2ZxOVRjZ19SQzlYejg3N1p4eXJiQjZ6Y3dDUTZXNHVJZWhrNl9UQ1FIVXJvUG9EMzFKY2dDWnNES3FpUUUzRjFpUFFmb1VBZzcwZm9iN0doUQ?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-12-24T08:03:04Z",
+   "first_seen": "2026-12-24T17:15:55Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Dates et diffusion de la United Cup 2027 : à intégrer au calendrier des temps forts de vente et d'animation en magasin.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
   {
    "id": "a13116cdfa43",
    "title": "Alcaraz, Djokovic, Zverev… Tout savoir sur le Six kings slam prévu du 27 au décembre en Arabie saoudite",
@@ -57,6 +193,29 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E2"
+  },
+  {
+   "id": "960511afe485",
+   "title": "SportsPro Top 50: Are female athletes seen as less marketable than male?",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFQnZYYjlnSXZVQnhWQWFQYk1tTUZaR2V0SjR4blpWVXZ3Y1ZaclNDVHNkVFpaUjM5WkZpazNXeVhucWJ5WnlPQ25GWDRhRElrTDJhbFN2d1h6TTM1emNseEljMmREUQ?oc=5",
+   "source": "BBC",
+   "domain": "bbc.com",
+   "date": "2026-12-24T06:15:01Z",
+   "first_seen": "2026-12-24T17:15:55Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Sabalenka Nike",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Question de la valeur commerciale des sportives : invite Tie Break à juger la place de l'offre et des ambassadrices féminines dans son assortiment.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "T4"
   },
   {
    "id": "91c0547c21ab",
@@ -122,6 +281,28 @@
     "r": 1,
     "impact": "Tournoi saoudien à forte dotation : Alcaraz, joueur Nike, y sera visible, sans effet direct sur les ventes ni l'approvisionnement de Tie Break.",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "80bbdfec7115",
+   "title": "This is how the Six Kings Slam 2026 will be: schedule, timings, prize money, and favorites",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQem1pMTJLcS1uSk0tdVBjTGpnaUtreTgwWXp0d0FFTEVoS2QwSW9Fc0N0cXh6Y245TWZ5a0NkTWFOSy02WEE0bEJlMENHTmJVN21OdlNlT0dYQWYwWTY1WVdieFZLbXg5SEw1b2Rldno0M2l0ZFoxQS1Ydnltdmg3dkxKb25LX2hzZklwS1o4OWc0dGZoNFBXejVNd3ZQNnFJWDdfRjVDV0VqUnBGbmpud0dHZm9ST19yallvbjBqUzl3a2J6NDlJZg?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-12-23T16:24:00Z",
+   "first_seen": "2026-12-24T17:15:55Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Même exhibition vue par un média espagnol (horaires, dotation, favoris) : confirme la visibilité du sujet pour la clientèle de tennis.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -1086,6 +1267,28 @@
     "r": 2,
     "impact": "Sinner, Fritz et de Minaur absents du Six Kings Slam : un événement lié à l'Arabie saoudite perd des têtes d'affiche, ce qui touche la lecture de la gouvernance du tennis.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "7fe70a62c036",
+   "title": "Mécontent de l’investissement du joueur dans une ligue de basket pour jeunes, Nike met fin à son partenariat à vie avec Kevin Durant",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQZ0RmaENtbjVFR0xVTWZJZEs2LTlWNElwUG81clNjdmZ4RklpbXlYTFU3UlJMbWpfYkFEak9DWFN1V0xyNWlfLUxORmhiOWhiNGQ3SXRneU02OTcxTzdJVzd6djN4M0F6Z0FtT2NieFlsSGxselRlbUZYSGdmUTFhNWowNDg2V09rZTdzZ2VWWVd0c1VyQkEyRExzVjZ5WTkwNEpZVFZiY0ZCeGRjWHM1dDlpZnF6dFQtOWtmYlltbWdIZF9vcTRlNGI3Zk85SXE3eU80OG8xcWpBQk84YmFBdENKQ1RZcFhEX2wzR09mZzg1c2xWdE1QTElzTnNyQjFjVm56bU5tbmswOHhQR2NOdGtQRllJWlRJa0RYZUtudjhxRWt5Vkt3RXB5V3BRbGtDR1RkYjVSNA?oc=5",
+   "source": "Le Parisien",
+   "domain": "leparisien.fr",
+   "date": "2026-12-21T23:40:46Z",
+   "first_seen": "2026-12-24T17:15:55Z",
+   "axis": "E1",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Nike rompt un partenariat à vie avec un athlète pour un motif d'investissement extra-sportif : montre que la marque peut arbitrer vite ses ambassadeurs.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -33862,206 +34065,7 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "2c77347e5b91",
-   "title": "S&P 500 - Les actions à suivre vendredi : Nike, Tesla, Mattel, Synaptics, Disney",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPb2VZa3hHRjFJdWFKcUptT3RCelpaLUdYUVB1ZjQzN3BETGs5MS1lM1BYWW9Ga09ZTjBRdmFMTU5xeDNPVzdISl9UbXdyb2UwR2Z5WDhBdU1lWXowZlAtaTFSWGV0aDUxaTlianhlNkd3Mk15QXprNXp0NkNzZGlJMC1FLXZBdkpnMnRCOElqcmJXQldaRmVmQzQ2RG9YWHpIT0dhaDN3dDJaRld1SlpNdnppT2M0WWNEREt0emlxWVpXVlFYeThpdEFIUTA?oc=5",
-   "source": "Zonebourse Suisse",
-   "domain": "ch.zonebourse.com",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-22T11:53:25Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Nike figure parmi les valeurs du S&P 500 à suivre. Le titre ne précise pas la cause, ce qui peut influencer la perception de la marque et de sa stratégie.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "22f3dccba35b",
-   "title": "Nike’s Worsening Slump Forces CEO to Rethink Turnaround",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa2xYbi1jR2RTb3JHd0d1bEhxa2xHY05TbkluRHkyUDZ5bmNyenpwTWpIaExNakY0ZkhwaTdmSFlodHYyTXYzN29hc29YbG51dzRXbWt1UDlfZzlTc0JQY2lJTF9odTBBbVQ5Wk50c3dkSmt0YVdwWUFUbFIzbzlDcU0xc2FiSnZ4aXh4dFAtajJVR0JqZF9Ld3VxRXhOX0FpVFliZnd6cUNONmdGU3h3?oc=5",
-   "source": "Bloomberg.com",
-   "domain": "bloomberg.com",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-22T17:10:59Z",
-   "axis": "T5",
-   "lang": "en",
-   "query": "Nike earnings guidance",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Le repli de Nike pousse son PDG à revoir le plan de redressement : risques sur allocations, collections et délais de livraison vers les revendeurs comme Tie Break.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "aafbf57a3abc",
-   "title": "Les difficultés de Nike mettent à l’épreuve la confiance des investisseurs dans le redressement engagé par son directeur général (CEO), Hill",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZGwwZ2NEbmF6U0EtZ1dlTzdUaU8wc1poZ0ozelgxTXUzVmU2TUdiNmEwNXBWLTBYVnJoLTQ1OFYyMDZQN2ZFWTFFWm1rZWJ0emJaMFh1M09HRDE5MDNGaVRGcFV0YVVrb0t6ZWJCbGVHeFZ5QU9sT19SVENCQVFneWh6a0pXQXRNTFY2ay0yS09TcmpHckR5T3FRRS00WXFJRXJValFHQ29lSlZ5MnNNNkpRTkNpZ1g2U0FULWhWajNZczRCcDdOUndlTmZiQjMxY1FfMTlzY1ZLS0JUbUtGeng1VnR1ZFViRDlnVlZGanNfUQ?oc=5",
-   "source": "Zonebourse",
-   "domain": "zonebourse.com",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-23T07:33:13Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike revendeurs distribution",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Doutes des investisseurs sur le redressement de Nike : la stratégie de distribution et de collections pourrait évoluer, avec effets sur les livraisons à Tie Break.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "2ef3fb6b8870",
-   "title": "Nike shares tumble on weak guidance",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzVrRTR4d0MwV2k1bTh0NGJia2pEMGEwWXY5cmNVYjRuT2RXUUE5UkoxSmp1OW8yMFhPQVZJRndleFYybXdaMVRPUHNjMlhHZktRczRQdHd4c0hLMUhnT0wwNE9kdExSUC0xUjA0RGdmbmNHLTQ3dVJ0dEpCRllkVFRNU1Y?oc=5",
-   "source": "CNBC",
-   "domain": "cnbc.com",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-28T01:22:26Z",
-   "axis": "T5",
-   "lang": "en",
-   "query": "Nike earnings guidance",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Prévisions Nike en baisse : possible ralentissement des collections et de la stratégie wholesale, à surveiller pour les approvisionnements de Tie Break en 2027.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "ce54fa9d47fa",
-   "title": "Nike prévoit de nouvelles suppressions d'emplois pour relancer son redressement qui piétine et s'attend à une",
-   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQeE56bHlrZ3hJMnNtaW5VRDZQUFhGNDBwWXBrQWZQSjJHQndtSVNKRGN5dFRkcFZsa2MwMzJBc2ZmZ3FrbVR1S2ltUllvejFfZi05R2U1bzh4OEpDcU5JcDF2VS02UGFtVDVqNnZ0OVRRcWVsNUxsQ19YdlIxTWlZSlVacmx0QmRhSk5ma0hHUE5GXzRmbmNMbHFoeTVHQUpSQjhoYWViZGo1NFlSSks5TjlxdXJGN3EyMFEzMWk0WFdWSnRKaExXRnBqWURJX2RRU1RxbllvazJfbjBRQlppVGVaZlU2OXpwRmlhb3hrdGtRSWROMUVNNUllbmQ0S2lmVjJXZFFTR1h3dEdfa3doNzYtNGZzcVJCR1E4czE4WUpiWTdQQXhFekpWZzBjWThVQUhZVVNCZGNTRk5wTm5qN0d1QldSZ2dkMmfSAc8CQVVfeXFMUE1Pa3NsRnBiVXFVWDFYSTR5eTdadHRNM2l6N1dNSzhFU2tucUFvU0w2Zmp3LU1uVTdWT2o2c3VGRVNUVmNld0E5OVhwMWMzRDdVX21LMjcwQmtrUE40R1k5MFBYbE9sRzBleW9mbW5udGFhZFp2RVBQbEhRcTVhVHlfZWE1M2x0bkR2azF6amdjTUZwNm1uOHRIYzNUSXNYY0pUbUxrZk96bEpXYXlnS19aUm45a2R0c1R5YVFZWHA1ZC0wc1dBNjk0WTdxQ2xhekhPMHJsbk5HV0JKOHNzbF85Nnd0el93R1ladzhrblRCeVVIQ2FiaHhfbnN1UEowNG50RDM3b1Y4eGFzbzQ3eUx0X0VEY2V2WnBuQzhhMWJ1emxyQ0pvd2pMcklCVkE4aFYxRUhHamRNX3hFWVBXRnFsR09qeGRzN2NvZWZ2ZkE?oc=5",
-   "source": "Boursorama",
-   "domain": "boursorama.com",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-28T08:33:06Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Nike annonce de nouvelles suppressions d'emplois et un redressement qui piétine : risque de retards persistants sur livraisons et collections, déjà problématiques pour Tie Break.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "01582d73d3ac",
-   "title": "Les tensions obligataires laisseront des traces au Cac 40 cette semaine, l'emploi américain en dernier rendez-vous",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQZmdqcTVhVTVjX1JlV2o1b2xlUzhQR3ZhVXRRUVBTVWtuZUxBMG44a3NmcGxIU3VkVHB2d2lMMzVDRjk5YUlLdEJEaV9wa1JzSzBuOVFUMFhib3k1Umw4U3E2eHM3OUFPck8yenlLRzNoanBwVndwMWZRRTNQdEY5b2NEbzdsaERBUDBrekF4U0R4WmpoOXg0TGJRRUI3QXZybmstV2pyWmZ1cHJtZ1gxY0M4b2VNS1ppMlIxenF1TmU1MUE5RFc2Z3NNMW1UN2tDQ2FSaHBfZkp0aWZvdWNjeE1Rd3BnMHBCQV81T0UtZFptTHZMUDNsSGxRekFKR2k4ZFNEMDhnU2pwTmRmelA3RA?oc=5",
-   "source": "Les Echos",
-   "domain": "investir.lesechos.fr",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-28T08:33:06Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Contexte macro-financier (tensions obligataires, emploi américain) sans mention de Nike : lien indirect avec le cours du titre et la conjoncture.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "02fccdafab94",
-   "title": "Nike Is Burning Cash to Pay a 5% Dividend. How Long Can It Last?",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYTlRcDZuT3pJb3RWMlJTRlE2bkw5aFVXRy0zV0NNa0ZEcG4yb2RrZ0I4c1hWMElCU2EwMW41Y1VxREdfejdSYTR4ZzF6MDJzdGlveFlxNVdJbDJ5Nkg4NmtjaC1ReElqOFlPU1V1bkZMV3Vfb2szVURURXlnbWxPREhR?oc=5",
-   "source": "Barron's",
-   "domain": "barrons.com",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-28T16:38:05Z",
-   "axis": "T5",
-   "lang": "en",
-   "query": "Nike earnings guidance",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Selon ce titre, Nike financerait un dividende de 5 % en brûlant de la trésorerie : risque de baisse des investissements, de la stratégie wholesale ou des collections pour Tie Break.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "d00e27861469",
-   "title": "Jordan, Dunk, Converse… Nike n'y arrive plus dans le « lifestyle »",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUEQxc0E4NDdmbHRUcVZwX0VHcUJoblkzenNJNkE3NnhaWm12eFVGaHh1NzBucTFXbDBuTDNTNHBrMkNrdkxqaUVJNzcwQllOUDhjTkZlVmVfV2VpZkVsRVJfTzFKS0dxLW9XMmV5YnVJbWtUc0Y4Q0VUOFp2djJ5bXVCZ3JHZkdPX2Qta0Q1QTBvTENlYVFFWHlQX0dCa0hJcEk5aUJPTDlGRFViLWl3djNKRHpsOGpzeUtkVFdIc05DMTBDYmRJ?oc=5",
-   "source": "Les Echos",
-   "domain": "lesechos.fr",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-29T23:57:32Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike droits de douane Europe",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Le recul de Nike sur le lifestyle pourrait conduire à réajuster ses collections et ses volumes de distribution, avec effet possible sur l'offre textile et chaussures tennis de Tie Break.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E1"
-  },
-  {
-   "id": "f685009196c4",
-   "title": "Il ne fallait pas enterrer les colombes",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbVBOalM4dFVOME5uZHNlUmR2dXZVeXB5Vkd1VTJQUXJ6aFk0SmUxX2xISzdVMl9nX1hONEJOYWJKSkFaTUczQktQODdyYkdINnR4Y0xocWtmV1FRX3RaV243aVcwZV91VG51Si1zU3ZnOXFrTTJtMkNhYm5GUEtMRkVXcEFrVDRRR0g2cExZMGdhQUlMZmdsel9CT1JwQ1dzbkE?oc=5",
-   "source": "Zonebourse",
-   "domain": "zonebourse.com",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-29T23:57:32Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike résultats trimestriels",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 0,
-    "impact": "",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-24T08:57:29Z"
+ "ai_updated": "2026-12-24T17:22:02Z"
 }
