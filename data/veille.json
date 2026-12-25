@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:55:19Z",
+ "updated": "2026-12-25T05:59:47Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 5,
-  "feed_errors_last_run": 5,
-  "rejected_last_run": 384
+  "added_last_run": 1,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 390
  },
  "items": [
   {
@@ -11831,6 +11831,28 @@
    "ai": {
     "r": 2,
     "impact": "Connors évoque une absence de Sinner d'environ un an : la visibilité de l'athlète Nike serait réduite sur une large partie de 2027.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "8f91ab3a42c5",
+   "title": "LIV Golf: even the R&A is among the creditors",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS25qbFVVUmdFbmJCcXV6dlFZWDRDbXhxTVMwaWJVaWVpLUZtMjVrZTNWZ3dxVXVjTHg5a3NaTnRRdk1lYWpLWkQtaC1QNTRMRjZpMW1iOWdxNkhmaVhtX2xxOUR0R0tZLTZxdEprUjZaSzBBQkVMNEdkeE9OdkJqblZwN05RWTF5TmdGb0laV0RXLUFaNG9BVkxNRzRCM1IzWmtR?oc=5",
+   "source": "Tennis World USA",
+   "domain": "tennisworldusa.org",
+   "date": "2026-11-25T08:00:00Z",
+   "first_seen": "2026-12-25T05:59:47Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Indirect : LIV Golf, ligue financée par l'Arabie saoudite, a des créanciers, dont le R&A. Pas d'effet direct sur le tennis ni sur les ventes de Tie Break.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -34049,29 +34071,7 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "54da256b7517",
-   "title": "Open de tennis, festival de BD, Joséphine… Cinq idées pour sortir ce week-end en Vendée",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWjNmN2Y1X1hYMGlPTWJwalZ6NmhCVXJGUGNCUU9KZ0Y4M3lzTWNQM1d2TjRIZVdzQjNsRTR5Qm81a1BySmxreGxxbHdabzdiWEhvT2lKREdqYTM5Y0pBckprbFlVN0ExWW5yRHB2TXRZTnZucjdhWnF2eVRyU29qaUNiWEFDQXpxOTVfQW9Yc2hLbjRNdFBzQk13UGhIcDU3U0tySTFDUm5zYVRaSjRoVHhHRUdNQzg0V1E1QUdqbF9mZ1dkdzN2aEtjRXUwclo3WTJQR3czWDJBTXdLeUpKYVhiM0V2VDM0dGpyV0JENlRKWW52X19yeEFCVW5VSGpEVmUw?oc=5",
-   "source": "Ouest-France",
-   "domain": "ouest-france.fr",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-17T10:45:01Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "marché du tennis France",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 0,
-    "impact": "",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-24T23:00:17Z"
+ "ai_updated": "2026-12-25T06:05:01Z"
 }
