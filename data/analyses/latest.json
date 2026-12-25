@@ -1,26 +1,26 @@
 {
- "synthese": "Sur la période, le signal dominant est la fragilité financière de Nike. Le T2 de l'exercice 2027 (17/12) est sous les estimations, avec un recul record en Chine [6ea1fc100bd7], et Nike gèle les embauches et réduit les déplacements [fe7485f99e62] [113203f08914]. Les prévisions annuelles sont toutefois confirmées [ab23dc44274d], donc il n'y a pas de rupture immédiate. Côté image, la rupture du contrat à vie de Kevin Durant par Nike et l'appel au boycott qui a suivi [7fe70a62c036] [e08386bd6cf9] montrent une marque qui arbitre vite ses ambassadeurs. Le Six Kings Slam saoudien, avec Alcaraz, concentre la polémique sur le tennis (témoignage d'un proche de détenu, forfaits) mais sans effet direct sur les ventes [a13116cdfa43] [8a0edaf44de9]. Pour Tie Break, qui vend du Nike à 70 % de son CA et commandera chez ACE dès l'automne 2027, l'enjeu est de rééquilibrer l'assortiment et de bâtir un discours centré sur le jeu et le conseil. Aucun article de la période ne traite d'ACE ni d'Amazon : ces deux points sont à documenter hors veille.",
+ "synthese": "Sur la période, le fait majeur est le deuxième trimestre fiscal 2027 de Nike (17 décembre) : chiffre d'affaires et BPA sous les attentes, nouveau recul en Chine, prévisions annuelles confirmées [6ea1fc100bd7][6cf20a95ea43][6aaa2acabd13]. À cela s'ajoutent un gel des embauches et une réduction des déplacements annoncés par Nike [113203f08914][fe7485f99e62]. Ces signaux renforcent la prudence sur la régularité des livraisons et des collections pour un magasin qui dépend de Nike à 70 % de son CA et qui passera par ACE à partir de l'automne 2027. Le contrat à vie de Kevin Durant rompu par Nike [7fe70a62c036] et le boycott annoncé par un joueur NFL [e08386bd6cf9] touchent l'image de la marque, mais sans trace d'effet sur les clients français dans ce corpus. Sinner est blessé et revient en 2027 [35adbae3a743], tandis qu'Alcaraz se dit rétabli [780ea8a7aba8]. Le Six Kings Slam saoudien, avec Alcaraz, rouvre la question du discours à tenir en magasin [a13116cdfa43][ecc3838e34c6]. Aucun article de la période ne traite d'ACE ni du canal Amazon : il faut donc vérifier ces points directement avec ACE avant tout arbitrage.",
  "axes": [
   {
    "axe": "E1",
    "tendance": "hausse",
-   "resume": "Le flux porte surtout sur l'image de Nike : la rupture avec Durant a déclenché un appel au boycott venu d'un joueur NFL. Aux États-Unis, le dossier des droits de douane évolue vers des remboursements et une pression politique sur les marques, dont Nike et Amazon. Rien ce cycle sur un boycott européen des marques américaines ni sur une prise de position géopolitique de Nike.",
+   "resume": "Deux sujets d'image sont apparus : la rupture du partenariat à vie de Nike avec Kevin Durant, suivie d'un appel au boycott d'un joueur NFL, et les débats américains sur le remboursement des droits de douane. Rien dans le corpus ne montre d'appel au boycott en France ni de mesure américaine ou européenne qui vise directement Nike.",
    "faits": [
     {
-     "texte": "2026-12-21 : Nike met fin à son partenariat à vie avec Kevin Durant. Selon Le Parisien, la cause serait son mécontentement face à l'investissement du joueur dans une ligue de basket pour jeunes (version médiatique ; la position officielle de Nike n'apparaît pas dans les titres).",
+     "texte": "21-22/12 : Nike met fin à son partenariat à vie avec Kevin Durant. Selon Le Parisien, la marque était mécontente de son investissement dans une ligue de basket pour jeunes ; Durant parle d'une décision « déchirante ». Aucune déclaration officielle de Nike n'est présente dans le corpus.",
      "ids": [
-      "7fe70a62c036"
+      "7fe70a62c036",
+      "b63807d2d7fc"
      ]
     },
     {
-     "texte": "2026-12-22 : Durant réagit (« déchirant pour ma famille et moi-même ») et le joueur NFL Micah Parsons annonce boycotter Nike.",
+     "texte": "22/12 : le joueur NFL Micah Parsons annonce boycotter Nike après cette rupture (MARCA, source B). C'est une prise de position individuelle, pas un mouvement de consommateurs.",
      "ids": [
-      "b63807d2d7fc",
       "e08386bd6cf9"
      ]
     },
     {
-     "texte": "2026-12-18 : un sénateur démocrate demande à Nike, Amazon, Walmart et Gap de rétrocéder aux consommateurs les remboursements de droits de douane.",
+     "texte": "18/12 : un sénateur démocrate demande à Amazon, Walmart, Nike et Gap de rétrocéder aux consommateurs les remboursements de droits de douane (source C).",
      "ids": [
       "f1a5f5922b30",
       "ceda2264e715",
@@ -28,91 +28,126 @@
      ]
     },
     {
-     "texte": "2026-12-18 : le tribunal du commerce américain juge que l'État doit rembourser les droits IEEPA dans une action collective.",
+     "texte": "18/12 : un tribunal du commerce américain juge que l'État doit rembourser les droits IEEPA dans une action collective (source C).",
      "ids": [
       "c0d413be8a70"
+     ]
+    },
+    {
+     "texte": "16/12 : un titre pose la question de droits de douane européens sur 30 lignes de produits textiles en 2027 (source C, formulé en question).",
+     "ids": [
+      "9ac0cc8714ee"
      ]
     }
    ],
    "signaux_faibles": [
     {
-     "texte": "Un média spécialisé évoque, au conditionnel, des droits de défense commerciale de l'UE sur 30 lignes de produits textiles en 2027. Source unique de fiabilité C, à confirmer.",
+     "texte": "Nike arbitre vite et publiquement ses ambassadeurs, ce qui montre que son image dépend en partie de choix très médiatisés. Seule la presse rapporte le motif, et il reste à confirmer.",
      "ids": [
-      "9ac0cc8714ee"
+      "7fe70a62c036"
      ]
     },
     {
-     "texte": "Le boycott de Parsons vient d'un autre sport et d'une querelle d'ambassadeur, pas d'un mouvement lié à la guerre commerciale. Il reste isolé dans les sources (MARCA, fiabilité B).",
+     "texte": "La demande de rétrocession des droits de douane cite Amazon et Nike. Elle pourrait exposer à une pression d'image le canal Amazon que Tie Break est autorisé à utiliser (interprétation, source C).",
      "ids": [
-      "e08386bd6cf9"
+      "ceda2264e715"
      ]
     }
    ],
-   "risque": "Une marque qui rompt vite avec ses ambassadeurs et subit des appels au boycott peut exposer Tie Break à des questions de clients sur un assortiment très largement Nike.",
-   "opportunite": "Des remboursements de droits de douane aux États-Unis pourraient, à terme, détendre les coûts de Nike, sans effet garanti sur les prix d'achat de Tie Break."
+   "risque": "Une polémique d'image autour de Nike peut atteindre une marque qui pèse 70 % du CA, d'où un besoin de discours neutre et d'un assortiment moins mono-marque.",
+   "opportunite": "Un éventuel allègement des coûts d'import de Nike aux États-Unis pourrait améliorer l'environnement de prix, mais c'est une projection à ne pas utiliser sans confirmation."
   },
   {
    "axe": "E2",
    "tendance": "stable",
-   "resume": "Les signaux logistiques sont contradictoires : tensions en mer Rouge et à Ormuz d'un côté, retour du trafic vers la normale par Suez de l'autre. Côté normes, l'UE durcit ses préférences commerciales conditionnées aux droits du travail dès janvier. Les cas de travail des enfants ou d'incendies d'usines (Bangladesh, Inde) ne citent pas Nike dans leur titre.",
+   "resume": "Les signaux logistiques sont contrastés : le trafic à Suez se normalise, mais la mer Rouge et Ormuz restent des sources de volatilité. Côté normes, le durcissement des préférences commerciales de l'UE et l'écoconception sont annoncés, sans article qui mette Nike en cause directement cette période.",
    "faits": [
     {
-     "texte": "2026-12-15 : l'UE durcit à partir de janvier ses préférences commerciales pour les pays pauvres, avec un retrait plus rapide en cas de violation grave des droits.",
+     "texte": "13 et 25/12 : le trafic du canal de Suez est en nette hausse sur l'année et approche la normale.",
      "ids": [
-      "4b670e2a6094"
+      "fcb05e330d93",
+      "3151b910e1b0"
      ]
     },
     {
-     "texte": "2026-12-23 : Les Echos décrivent une année où le transport maritime a frôlé la rupture (Ormuz, mer Rouge, mer Noire).",
-     "ids": [
-      "ae32d5741f3d"
-     ]
-    },
-    {
-     "texte": "2026-12-17 : une attaque en mer Rouge fait remonter les contrats à terme du fret conteneurs, mais la surcapacité attendue en 2027 reste un facteur de baisse.",
+     "texte": "17/12 : une attaque en mer Rouge fait remonter les contrats à terme sur le fret conteneur, mais la surcapacité attendue en 2027 pèse sur les perspectives (Lloyd's List, B).",
      "ids": [
       "1b5a7bd6001d"
      ]
     },
     {
-     "texte": "2026-12-13 : les transits par Suez approchent de la normale (gCaptain, fiabilité C), ce qui contraste avec l'attaque en mer Rouge du 17/12.",
+     "texte": "23/12 : Les Echos décrivent une année où le transport maritime a frôlé la rupture (Ormuz, mer Rouge, mer Noire).",
      "ids": [
-      "fcb05e330d93"
+      "ae32d5741f3d"
+     ]
+    },
+    {
+     "texte": "15/12 : l'UE resserre à partir de janvier ses préférences commerciales (SPG) pour les pays pauvres, avec un retrait plus rapide en cas de violations graves des droits (DW, B).",
+     "ids": [
+      "4b670e2a6094"
+     ]
+    },
+    {
+     "texte": "11/12 : les marques de chaussures s'inquiètent de la rapidité de mise sur le marché après deux ans de bouleversements tarifaires (source C).",
+     "ids": [
+      "efedba5b1b3a"
+     ]
+    },
+    {
+     "texte": "17-22/12 : prolongation du pacte de sécurité au Bangladesh, enquête sur le travail des enfants dans le cuir bangladais, incendies d'usines en Inde. Aucun de ces articles ne nomme Nike dans son titre (sources C).",
+     "ids": [
+      "08f80204e567",
+      "1b5f35c4fa5a",
+      "a85250ce57cf"
+     ]
+    },
+    {
+     "texte": "22/12 : le déficit commercial de l'UE avec le Vietnam s'est creusé de 18 milliards (BFM, B).",
+     "ids": [
+      "1b1f230cbd98"
      ]
     }
    ],
    "signaux_faibles": [
     {
-     "texte": "Écoconception UE : les marques peinent à sécuriser du polyester recyclé, ce qui pourrait peser sur les coûts et délais. Source unique C, sans mention de Nike.",
+     "texte": "L'écoconception européenne pourrait compliquer l'accès au polyester recyclé et peser sur les coûts et délais des gammes (source C, lien avec Nike à confirmer).",
      "ids": [
       "3341ea39c39c"
      ]
     },
     {
-     "texte": "Chaîne d'approvisionnement : travail des enfants dans le cuir au Bangladesh, trois incendies d'usines en Inde, prolongation du pacte de sécurité au Bangladesh. Aucun titre ne cite Nike, donc rien ne prouve un lien avec ses fournisseurs.",
+     "texte": "Le CCTV+ chinois (Morningstar, source C) vante une récolte de coton au Xinjiang. Il s'agit d'un contenu de médias d'État, utile seulement comme indice que le sujet de la traçabilité reste vivant.",
      "ids": [
-      "1b5f35c4fa5a",
-      "a85250ce57cf",
-      "08f80204e567"
-     ]
-    },
-    {
-     "texte": "Les marques de chaussures s'inquiètent de la rapidité de mise sur le marché après deux ans de bouleversements tarifaires (WWD, C), un point qui rejoint les retards de collections subis par Tie Break.",
-     "ids": [
-      "efedba5b1b3a"
+      "f44b7bdc78c6"
      ]
     }
    ],
-   "risque": "Un fret instable et un durcissement des règles européennes peuvent aggraver les retards de collections qui pénalisent déjà Tie Break avant les Grands Chelems.",
-   "opportunite": "Une documentation RSE et de traçabilité claire sur les marques vendues peut devenir un argument de confiance auprès d'une clientèle de plus en plus attentive."
+   "risque": "Un fret redevenu volatil ou des contraintes RSE et normatives pourraient aggraver les retards de collections déjà subis, avec une marge de manœuvre faible pour une TPE.",
+   "opportunite": "La normalisation de Suez pourrait raccourcir les délais Asie-Europe à terme, ce qui permettrait de mieux caler les livraisons sur le calendrier des Grands Chelems."
   },
   {
    "axe": "E3",
    "tendance": "hausse",
-   "resume": "Le Six Kings Slam, exhibition saoudienne avec Alcaraz et Djokovic, domine le flux et s'accompagne d'une polémique : le témoignage d'un proche de détenu et plusieurs forfaits. Côté gouvernance, la WTA supprime des emplois après la fin de son contrat saoudien, et l'ITIA prononce une sanction record. Les effets sur les ventes de Tie Break restent indirects.",
+   "resume": "Le Six Kings Slam, prévu à Riyad à partir du 27 décembre, concentre l'attention avec des forfaits et un appel public d'un proche d'un détenu en Arabie saoudite. En parallèle, la WTA supprime des emplois après la fin de son contrat saoudien et l'ITIA a prononcé une sanction record. Les effets sur Tie Break restent indirects : image du sport et discours en magasin.",
    "faits": [
     {
-     "texte": "2026-12-23 : un jeune Britannique appelle les participants du Six Kings Slam à l'aide, son père étant détenu en Arabie saoudite depuis dix ans. Les récits de torture sont un témoignage familial, relayé par des médias tennis (fiabilité C), non vérifié ici.",
+     "texte": "24/12 : Ouest-France annonce le Six Kings Slam en Arabie saoudite avec notamment Alcaraz, Djokovic et Zverev. La date de fin est tronquée dans le titre.",
+     "ids": [
+      "a13116cdfa43"
+     ]
+    },
+    {
+     "texte": "19-23/12 : Alcaraz confirme sa participation. Fritz et de Minaur déclarent forfait, Sinner est absent, Musetti et Ruud complètent le plateau (sources C ; le motif des forfaits de Fritz et de Minaur n'est pas précisé).",
+     "ids": [
+      "617dbb4ee92d",
+      "60d5c0de3136",
+      "284f4b1a5724",
+      "7d4158afe1ab",
+      "fa3eb0281cd6"
+     ]
+    },
+    {
+     "texte": "23/12 : un jeune Britannique dit que son père est détenu depuis dix ans en Arabie saoudite et a été torturé, et appelle les joueurs à boycotter. Ce sont des allégations d'un proche, relayées par des médias tennis de niveau C ; l'Arabie saoudite n'est pas citée en réponse dans le corpus.",
      "ids": [
       "ecc3838e34c6",
       "8a0edaf44de9",
@@ -120,30 +155,27 @@
      ]
     },
     {
-     "texte": "2026-12-19 : Alcaraz confirme sa participation au Six Kings Slam. Il est annoncé parmi les têtes d'affiche avec Djokovic, Musetti et Ruud.",
+     "texte": "24/12 : Univers Tennis (C) évalue à 6 M$ les gains possibles d'Alcaraz ou Djokovic en deux matchs.",
      "ids": [
-      "617dbb4ee92d",
-      "c5f9c57bf839"
+      "172b9d8ddfed"
      ]
     },
     {
-     "texte": "2026-12-21 et 22 : Fritz et de Minaur sont forfaits. Musetti et Ruud les remplacent, et Sinner est aussi cité parmi les absents.",
+     "texte": "17/12 : le PIF aurait investi 49 Md$ à l'étranger en 2026 selon son dirigeant (Arab News, C).",
      "ids": [
-      "60d5c0de3136",
-      "284f4b1a5724",
-      "fa3eb0281cd6",
-      "7d4158afe1ab"
+      "c7051a27ff79"
      ]
     },
     {
-     "texte": "2026-12-17 : L'Équipe titre que la WTA, « plombée par la fin de son contrat avec l'Arabie saoudite », supprime des emplois. C'est la lecture du média ; l'explication officielle de la WTA n'est pas dans les titres.",
+     "texte": "17-18/12 : la WTA supprime des emplois. L'Équipe (B) relie ces difficultés à la fin de son contrat avec l'Arabie saoudite ; c'est l'interprétation du média, aucune version officielle de la WTA n'étant dans le corpus.",
      "ids": [
       "530cf5d5467c",
-      "279e86d9f6e2"
+      "279e86d9f6e2",
+      "e27578d2115f"
      ]
     },
     {
-     "texte": "2026-12-22 : un joueur japonais reçoit la plus lourde sanction antidopage de l'histoire du tennis (sept ans, ITIA).",
+     "texte": "22/12 : un joueur japonais reçoit la plus lourde sanction antidopage de l'histoire du tennis, sept ans de suspension par l'ITIA.",
      "ids": [
       "bb50d5c505ae",
       "3752f31d5967",
@@ -151,289 +183,267 @@
      ]
     },
     {
-     "texte": "2026-12-17 : le PIF annonce 49 Md$ d'investissements à l'étranger en 2026.",
+     "texte": "15/12 : une polémique sur l'influence saoudienne dans l'arbitrage français (Sud Ouest, B).",
      "ids": [
-      "c7051a27ff79"
+      "e2465c38f32c"
      ]
     }
    ],
    "signaux_faibles": [
     {
-     "texte": "Polémique sur l'influence saoudienne dans l'arbitrage français (deux cadres visés) : source unique, B, à suivre.",
+     "texte": "Les forfaits en série et les doutes autour du plateau pourraient affaiblir la visibilité de l'événement. La lecture du Six Kings Slam comme outil de prestige et de diversification économique saoudienne relève de l'interprétation, pas d'un fait établi.",
      "ids": [
-      "e2465c38f32c"
+      "f6048039e3b7",
+      "cad7c6da6d22"
      ]
     },
     {
-     "texte": "Le tournoi de Stockholm aurait refusé une offre estimée à 13 M€ (C) : pression financière sur le calendrier ATP, origine de l'offre non précisée dans le titre.",
+     "texte": "Le tournoi de Stockholm aurait refusé une offre estimée à 13 M€ (source C, un seul média), signe possible de pressions financières sur le calendrier.",
      "ids": [
       "92e20fb72d5a"
      ]
-    },
-    {
-     "texte": "Le Six Kings Slam est présenté comme financé par le PIF (Punto de Break, C). L'investissement saoudien relève de la diversification économique et du prestige ; l'effet réputationnel dépend des polémiques, que les sources signalent mais ne tranchent pas.",
-     "ids": [
-      "47abb55b68e4"
-     ]
     }
    ],
-   "risque": "Un joueur Nike très exposé sur un événement controversé peut déplacer le débat sur la marque et sur le discours en magasin.",
-   "opportunite": "Un discours neutre centré sur le sport et le jeu, sans prise de position sur l'Arabie saoudite, protège la relation client tout en gardant la visibilité des stars."
+   "risque": "Un joueur Nike très visible (Alcaraz) associé à un événement contesté peut amener des clients à poser des questions sur la marque, sans qu'un effet sur les ventes soit observé.",
+   "opportunite": "Un discours centré sur le jeu, le matériel et la pratique permet de rester neutre et de valoriser l'expertise de Tie Break plutôt que les polémiques de gouvernance."
   },
   {
    "axe": "T4",
    "tendance": "hausse",
-   "resume": "L'incertitude sur Sinner pèse : blessure, retour annoncé « en 2027 », inquiétudes d'experts. Alcaraz affiche en revanche un discours de reprise (blessures derrière lui, Open d'Australie 2027, retour à Barcelone). Pour Tie Break, le risque est moins sportif que la dépendance de la vitrine à deux noms.",
+   "resume": "La blessure de Sinner domine : il annonce son retour en 2027, mais sa nature et sa durée ne sont pas établies dans les articles de niveau C. Alcaraz se dit rétabli et prépare l'Open d'Australie, ce qui offre un levier de visibilité en début de saison. Aucun article du corpus ne traite de Sabalenka.",
    "faits": [
     {
-     "texte": "2026-12-24 : Sinner donne rendez-vous « à très bientôt en 2027 ». Le 20/12, il est vu sans béquilles aux côtés d'Ibrahimovic.",
+     "texte": "24/12 : Sinner dit « À très bientôt en 2027 » (Tennis Actu, C). Il était vu sans béquilles le 20/12.",
      "ids": [
       "35adbae3a743",
-      "481e5c609cea"
+      "481e5c609cea",
+      "832e0b05cf6e"
      ]
     },
     {
-     "texte": "2026-12-18 et 19 : des experts s'inquiètent pour Sinner (« il va pratiquement devoir repartir de zéro »). Ce sont des opinions, pas des faits médicaux.",
+     "texte": "18-24/12 : des commentateurs se disent très inquiets pour Sinner, qui devrait « pratiquement repartir de zéro ». Ce sont des opinions, pas des faits médicaux (sources C).",
      "ids": [
+      "bf7a78abee74",
       "5b8f3b95262a",
       "4e0674f06c03"
      ]
     },
     {
-     "texte": "2026-12-12 : Alcaraz affirme que ses blessures sont derrière lui. Il dispute le Six Kings Slam puis des exhibitions à Melbourne, avant de défendre son titre à l'Open d'Australie.",
-     "ids": [
-      "8c4e2dae254c",
-      "180d60606ca2",
-      "25987a1159b3"
-     ]
-    },
-    {
-     "texte": "2026-12-15 : Alcaraz est annoncé à l'ATP 500 de Barcelone en 2027.",
-     "ids": [
-      "113f573b727f"
-     ]
-    },
-    {
-     "texte": "2026-12-21 : un autre joueur du Top 10 déclare forfait pour blessure (non nommé dans le titre).",
+     "texte": "21/12 : un autre joueur du Top 10 déclare forfait pour blessure à l'entraînement (source C).",
      "ids": [
       "fc226cd7b8c5"
+     ]
+    },
+    {
+     "texte": "12/12 : Alcaraz affirme que ses blessures sont derrière lui et se dit prêt pour 2027 (sources B).",
+     "ids": [
+      "8c4e2dae254c",
+      "780ea8a7aba8",
+      "73c110a02e34"
+     ]
+    },
+    {
+     "texte": "15-19/12 : Alcaraz est annoncé à l'ATP 500 de Barcelone en 2027 et défend son titre à l'Open d'Australie ; des visuels de ses chaussures de l'Open d'Australie 2027 circulent (sources C).",
+     "ids": [
+      "113f573b727f",
+      "25987a1159b3",
+      "42917d9949c2",
+      "936207bd07f7"
      ]
     }
    ],
    "signaux_faibles": [
     {
-     "texte": "Les visuels des chaussures d'Alcaraz pour l'Open d'Australie 2027 commencent à circuler : levier d'animation et de commande de chaussures.",
+     "texte": "Le nouveau coach de Sinner est salué par Mouratoglou, et le tournoi choisi pour son retour est évoqué sans confirmation dans les extraits fournis (source C).",
      "ids": [
-      "42917d9949c2",
-      "936207bd07f7"
-     ]
-    },
-    {
-     "texte": "La nature de la blessure de Sinner et son tournoi de retour ne sont pas précisés dans les titres fournis ; tout calendrier de retour reste à confirmer.",
-     "ids": [
-      "77780dd55119",
-      "00d81322be09"
+      "8d1728090b03",
+      "77780dd55119"
      ]
     }
    ],
-   "risque": "Un retour tardif de Sinner et des blessures répétées réduisent la visibilité des tenues Nike en début de saison 2027.",
-   "opportunite": "L'Open d'Australie et la United Cup 2027 offrent des temps forts d'animation, à bâtir sur plusieurs joueurs et joueuses plutôt que sur un seul visage."
+   "risque": "L'absence prolongée de Sinner ou de nouvelles blessures réduirait la visibilité des collections Nike au moment des premiers Grands Chelems 2027.",
+   "opportunite": "Les chaussures et tenues d'Alcaraz pour l'Open d'Australie 2027 offrent un support d'animation en magasin pour janvier."
   },
   {
    "axe": "T5",
    "tendance": "hausse",
-   "resume": "Le T2 fiscal 2027 est légèrement sous les attentes, avec une Chine en net recul, mais les prévisions annuelles sont confirmées. Le titre chute, Nike limite embauches et déplacements, et les analystes décrivent un redressement long. Nike vend aussi des Air Force 1 sous 100 € sur son site officiel, ce qui concurrence directement les revendeurs.",
+   "resume": "Le T2 fiscal 2027 de Nike est décevant : ventes et BPA sous le consensus, recul record en Chine, titre en forte baisse, prévisions annuelles maintenues. Les mesures de réduction de coûts et le redressement jugé long par la presse financière confirment que la situation de Nike reste fragile jusqu'à l'horizon 2028-2029.",
    "faits": [
     {
-     "texte": "2026-12-17 : Nike publie un CA de 11,02 Md$ au T2 (consensus 11,09 Md$ selon Zonebourse, 11,11 Md$ selon FactSet) et un BPA de 0,37 $ contre 0,39 $ attendu. Les chiffres viennent de sources C ; les communiqués officiels (fiabilité A) sont référencés mais leur contenu n'est pas détaillé ici.",
+     "texte": "17/12 : Nike publie son T2 fiscal 2027. Le communiqué officiel (sources A) n'est disponible que par son titre ; les chiffres viennent de la presse : CA de 11,02 Md$ contre un consensus de 11,09 Md$ selon Zonebourse (ou 11,11 Md$ selon FactSet), BPA de 0,37 $ contre 0,39 $ attendu (sources C).",
      "ids": [
+      "ae8d29730258",
+      "4d3a6be9cca6",
+      "bca22a3fd925",
       "6aaa2acabd13",
       "6c5359de1fa8",
-      "ec04e2713c43",
-      "ae8d29730258"
+      "ec04e2713c43"
      ]
     },
     {
-     "texte": "2026-12-17 : Reuters (B) attribue le manque de CA à un recul record en Chine, qui fragilise le redressement de la direction.",
+     "texte": "17/12 : Reuters (B) titre sur un recul record en Chine qui assombrit le redressement de Hill, et sur des ventes sous les estimations.",
      "ids": [
       "6ea1fc100bd7",
       "8fbd0a18d070"
      ]
     },
     {
-     "texte": "2026-12-17 : les prévisions de l'exercice 2027 sont confirmées.",
+     "texte": "17-18/12 : les prévisions de l'exercice 2027 sont confirmées (Le Figaro, B ; Zonebourse et Boursorama, C). Le titre recule, avec la plus forte baisse du Dow.",
      "ids": [
       "ab23dc44274d",
       "6cf20a95ea43",
-      "eead1653d751"
+      "eead1653d751",
+      "2387fd1ba83d"
      ]
     },
     {
-     "texte": "2026-12-18 : Nike est la plus forte baisse du Dow après la publication.",
+     "texte": "18-21/12 : Nike limite les embauches et les déplacements pour réduire ses coûts (sources C, plusieurs médias reprenant la même information).",
      "ids": [
-      "2387fd1ba83d",
-      "8fbd0e8c6b80"
-     ]
-    },
-    {
-     "texte": "2026-12-18 à 21 : gel des embauches, baisse des déplacements et nouvelles réductions de coûts.",
-     "ids": [
+      "113203f08914",
+      "e3bf5775f50e",
       "fe7485f99e62",
       "2196724591a0",
-      "a3e9e9ae247f",
-      "113203f08914",
-      "e3bf5775f50e"
+      "a3e9e9ae247f"
      ]
     },
     {
-     "texte": "2026-12-24 : 20 Minutes (B) signale des Air Force 1 sous 100 € sur le site officiel de Nike.",
+     "texte": "18-21/12 : avis financiers partagés : Les Echos (B) estime que le retour en forme prendra du temps ; Bloomberg (B) cite un nouvel analyste baissier ; Bernstein et Jefferies restent positifs (C) ; Barron's évoque une sortie possible du Dow (C).",
      "ids": [
-      "7549519e5d4b"
+      "0d90682ddee1",
+      "06bcd5c98081",
+      "ccde37ba2d4c",
+      "f7649efa4a51",
+      "dd484d2b3aa7"
      ]
     },
     {
-     "texte": "2026-12-18 : Les Echos (B) jugent que le retour en forme boursier de Nike et Puma prendra du temps.",
+     "texte": "24/12 : Nike propose des Air Force 1 à moins de 100 € sur son site officiel (20 Minutes, B). Le 15/12, une Air Force 1 imperméable est très demandée (Ouest-France, B).",
      "ids": [
-      "0d90682ddee1"
+      "7549519e5d4b",
+      "c3cc0f9c4a7e"
      ]
     }
    ],
    "signaux_faibles": [
     {
-     "texte": "Avis d'analystes partagés : un analyste baissier cite une vue « plus fragile » de l'Amérique du Nord (Bloomberg, B), tandis que Bernstein et Jefferies restent positifs (C).",
+     "texte": "Les articles ne donnent pas la répartition wholesale / direct ni les chiffres Europe : le lien entre ce trimestre et les livraisons de revendeurs européens relève de l'interprétation, notamment dans les impacts estimés.",
      "ids": [
-      "06bcd5c98081",
-      "ccde27891707",
-      "f7649efa4a51"
-     ]
-    },
-    {
-     "texte": "Barron's évoque une possible sortie de Nike du Dow Jones (C), indicateur de valorisation, sans effet direct sur Tie Break.",
-     "ids": [
-      "dd484d2b3aa7"
-     ]
-    },
-    {
-     "texte": "Les prix des chaussures au détail progressent au rythme le plus rapide depuis les années 1980 (WWD, C) : sensibilité prix de la clientèle loisir à surveiller.",
-     "ids": [
-      "f7b2f63ddb39"
-     ]
-    },
-    {
-     "texte": "Aucun article ne relie ces résultats à la distribution par ACE ni à la stratégie wholesale. Les effets du gel des embauches sur les revendeurs sont des hypothèses des impacts estimés, pas des faits sourcés.",
-     "ids": [
+      "4d17ece5f268",
       "6f7cb8e24258"
+     ]
+    },
+    {
+     "texte": "Les prix agressifs de Nike sur son propre site (Air Force 1) rappellent la concurrence du canal direct pour une partie de la gamme lifestyle.",
+     "ids": [
+      "7549519e5d4b"
      ]
     }
    ],
-   "risque": "Un Nike sous pression financière peut arbitrer ses collections et ses allocations au détriment de petits revendeurs, avec ACE comme intermédiaire dès l'automne 2027.",
-   "opportunite": "La pression de Nike sur ses coûts peut renforcer l'intérêt de la remise de réassort ACE à 5 %, à condition d'obtenir des engagements clairs sur les délais."
+   "risque": "Un Nike sous pression de coûts, avec ACE comme nouvel intermédiaire, peut aggraver retards, ruptures et collections incomplètes pour un revendeur qui réalise 70 % de son CA avec cette marque.",
+   "opportunite": "La remise de réassort portée de 2,6 % à 5 % chez ACE améliore la marge, à condition de vérifier les délais et conditions de livraison."
   }
  ],
  "priorites": [
   {
-   "sujet": "Fragilité financière de Nike et incertitude sur les allocations et délais via ACE",
+   "sujet": "Fiabilité des livraisons et collections Nike via ACE dans un contexte de réduction de coûts",
    "axe": "T5",
    "probabilite": 2,
    "impact": 3,
-   "justification": "Trimestre sous les estimations, Chine en recul record et coûts en baisse [6ea1fc100bd7] [fe7485f99e62] pèsent sur une marque qui fait 70 % du CA de Tie Break."
+   "justification": "Gel des embauches, recul en Chine et retards déjà subis cumulent les facteurs de risque, et ACE n'apparaît pas dans le corpus."
   },
   {
-   "sujet": "Concurrence directe du site Nike sur les prix (Air Force 1 sous 100 €)",
+   "sujet": "Redressement lent de Nike (pas de croissance prévue avant l'exercice 2029)",
    "axe": "T5",
-   "probabilite": 2,
+   "probabilite": 3,
    "impact": 2,
-   "justification": "Un seul article B documente la promotion [7549519e5d4b], mais elle confirme le risque de comparaison de prix pour le futur site de Tie Break."
+   "justification": "Résultats sous les attentes et presse financière qui anticipe un retour en forme long [6ea1fc100bd7][0d90682ddee1]."
   },
   {
-   "sujet": "Retards de livraison liés au fret (mer Rouge, Ormuz) et à la mise sur le marché",
-   "axe": "E2",
-   "probabilite": 2,
+   "sujet": "Concurrence du canal direct Nike sur le lifestyle (Air Force 1 sous 100 €)",
+   "axe": "T5",
+   "probabilite": 3,
    "impact": 2,
-   "justification": "Les sources divergent entre tensions persistantes et normalisation par Suez [ae32d5741f3d] [fcb05e330d93], alors que les retards sont déjà un problème opérationnel."
+   "justification": "Prix publics bas sur le site officiel, en concurrence avec le futur e-commerce de Tie Break [7549519e5d4b]."
   },
   {
-   "sujet": "Visibilité des ambassadeurs : retour incertain de Sinner, saison d'Alcaraz",
+   "sujet": "Dépendance de la visibilité aux blessures de joueurs Nike (Sinner)",
    "axe": "T4",
    "probabilite": 2,
    "impact": 2,
-   "justification": "La blessure de Sinner est avérée, mais sa durée n'est pas documentée [35adbae3a743] [5b8f3b95262a]."
+   "justification": "Retour annoncé en 2027 mais durée d'absence non établie ; Alcaraz compense partiellement [35adbae3a743][780ea8a7aba8]."
   },
   {
-   "sujet": "Droits de douane et défense commerciale textile (UE, États-Unis)",
+   "sujet": "Risque d'image Nike : arbitrages d'ambassadeurs et appels au boycott",
+   "axe": "E1",
+   "probabilite": 1,
+   "impact": 3,
+   "justification": "Aucun effet constaté en France à ce stade, mais l'enjeu serait fort avec 70 % du CA [7fe70a62c036][e08386bd6cf9]."
+  },
+  {
+   "sujet": "Discours en magasin autour du Six Kings Slam et de l'Arabie saoudite",
+   "axe": "E3",
+   "probabilite": 2,
+   "impact": 2,
+   "justification": "Alcaraz participe à un événement contesté par un témoignage de torture relayé en niveau C [617dbb4ee92d][8a0edaf44de9]."
+  },
+  {
+   "sujet": "Droits de douane et mesures commerciales textile UE/États-Unis",
    "axe": "E1",
    "probabilite": 2,
    "impact": 2,
-   "justification": "Les remboursements américains sont en cours [c0d413be8a70], tandis que les droits UE sur 30 lignes restent hypothétiques [9ac0cc8714ee]."
+   "justification": "Débats sur les remboursements aux États-Unis et sur de possibles droits européens sur 30 lignes textiles, sans lien démontré avec Nike [c0d413be8a70][9ac0cc8714ee]."
   },
   {
-   "sujet": "Durcissement des exigences UE (préférences commerciales, écoconception) et risques RSE",
+   "sujet": "Volatilité du fret et durcissement RSE / écoconception",
    "axe": "E2",
    "probabilite": 2,
    "impact": 2,
-   "justification": "Le durcissement du régime de préférences UE dès janvier est établi [4b670e2a6094], sans lien démontré avec les fournisseurs de Nike."
-  },
-  {
-   "sujet": "Controverse autour du Six Kings Slam et des joueurs Nike engagés",
-   "axe": "E3",
-   "probabilite": 2,
-   "impact": 1,
-   "justification": "La polémique est relayée par des sources C [8a0edaf44de9], avec une exposition indirecte de Nike et Alcaraz [617dbb4ee92d]."
-  },
-  {
-   "sujet": "Ruptures d'ambassadeurs et appels au boycott visant Nike",
-   "axe": "E1",
-   "probabilite": 1,
-   "impact": 2,
-   "justification": "Le cas Durant est avéré [7fe70a62c036], mais l'appel au boycott reste isolé et sans lien tennis [e08386bd6cf9]."
+   "justification": "Suez se normalise mais la mer Rouge reste instable, et les nouvelles règles peuvent renchérir ou retarder les approvisionnements [ae32d5741f3d][4b670e2a6094]."
   }
  ],
  "recommandations": [
   {
-   "action": "Contacter ACE (et non Nike) pour confirmer par écrit les conditions de la commande automne 2027 (remise de réassort, dates de livraison par collection, contact dédié) et vérifier si la date limite du 6 décembre 2026 a été respectée ou peut être décalée. Demander des dates de livraison avant les Grands Chelems.",
+   "action": "Contacter ACE pour obtenir par écrit les dates de livraison prévues pour l'automne 2027 par rapport aux Grands Chelems, le statut de la commande (échéance du 6 décembre 2026 passée) et les conditions d'ajustement.",
    "axe": "T5",
    "horizon": "immediat",
    "destinataire": "gerant"
   },
   {
-   "action": "Choisir une ou deux marques tennis de textile et chaussures complémentaires et lancer un test en magasin sur une petite part de l'assortiment, avec un objectif de part de CA hors Nike à fixer et à suivre mensuellement, pour réduire la dépendance de 70 % du CA.",
+   "action": "Tester sur une saison une ou deux marques complémentaires de textile et chaussures de tennis sur une petite part des achats, pour réduire la part de 100 % Nike sur ces catégories ; la proportion reste à définir avec la trésorerie.",
    "axe": "T5",
-   "horizon": "3 mois",
+   "horizon": "12 mois",
    "destinataire": "gerant"
   },
   {
-   "action": "Rédiger un court argumentaire de vente en magasin : se concentrer sur le jeu, le conseil, le suivi après-vente et la disponibilité, rester neutre sur l'Arabie saoudite, et préparer des réponses factuelles aux questions sur Nike (boycott, fabrication) sans prise de position politique.",
+   "action": "Préparer une fiche de 5 lignes pour le vendeur : réponses factuelles et neutres aux questions sur Durant, le boycott ou l'Arabie saoudite, avec retour vers le jeu, le matériel et le conseil.",
    "axe": "E3",
    "horizon": "immediat",
    "destinataire": "vendeur"
   },
   {
-   "action": "Construire l'animation autour de l'Open d'Australie 2027 et de la United Cup sur plusieurs joueurs et joueuses de marques différentes, pour ne pas dépendre d'un retour incertain de Sinner, et inclure les sportives dans la vitrine.",
-   "axe": "T4",
-   "horizon": "3 mois",
-   "destinataire": "vendeur"
-  },
-  {
-   "action": "Préparer le site e-commerce en évitant la guerre des prix avec Nike.com : mettre en avant les services (conseil raquettes, cordage, essai) et les marques non Nike, et ne tester Amazon que sur quelques références Nike à marge suffisante, avec un suivi des prix affichés par Nike.",
+   "action": "Pour le futur site et le canal Amazon, ne pas concurrencer Nike sur les Air Force 1 et les prix lifestyle ; se positionner sur les références tennis, le conseil, la clientèle internationale et le service (cordage, essayage).",
    "axe": "T5",
    "horizon": "3 mois",
    "destinataire": "e-commerce"
+  },
+  {
+   "action": "Organiser un point trimestriel de veille (résultats Nike, retards fournisseurs, fret, évolutions UE) et noter chaque retard de livraison pour disposer d'un historique à opposer à ACE.",
+   "axe": "E2",
+   "horizon": "3 mois",
+   "destinataire": "gerant"
   }
  ],
  "a_verifier": [
-  "Recouper les chiffres du T2 fiscal 2027 (CA 11,02 Md$, BPA 0,37 $, écart au consensus 11,09 ou 11,11 Md$) avec le communiqué officiel de Nike (fiabilité A) avant de les utiliser dans le dossier.",
-  "Mesurer l'ampleur du recul en Chine et la part des commentaires sur le wholesale et l'Europe dans le communiqué et l'appel aux analystes ; aucune source ici ne détaille l'Europe.",
-  "Aucun article ne couvre ACE ni l'autorisation de vente sur Amazon : rechercher des sources spécifiques et confirmer les conditions de la commande automne 2027 (date limite du 6 décembre déjà passée).",
-  "Position officielle de Nike sur la rupture avec Durant : le motif cité vient du Parisien et n'est pas confirmé par une déclaration de Nike.",
-  "Vérifier que les articles sur le gel des embauches et des déplacements décrivent bien des mesures de Nike et leur portée (un seul fil repris par plusieurs sources C).",
-  "Nature de la blessure de Sinner, date et tournoi de son retour, et identité du joueur du Top 10 forfait pour blessure : non précisés dans les titres.",
-  "Confirmer les dates exactes du Six Kings Slam (titre d'Ouest-France tronqué), le financement par le PIF et les récits de torture, issus d'un témoignage familial relayé par des sources C.",
-  "Cause réelle des suppressions d'emplois à la WTA : lien avec la fin du contrat saoudien selon L'Équipe, explication officielle à rechercher.",
-  "Mer Rouge : concilier l'attaque rapportée par Lloyd's List avec la normalisation du trafic Suez indiquée par gCaptain, et vérifier toute répercussion sur les délais Asie-Europe des collections.",
-  "Droits de défense commerciale UE sur 30 lignes textiles : confirmer l'existence d'une procédure (titre au conditionnel, source C).",
-  "Aucun article de la période ne relie Nike à ses fournisseurs dans les cas Bangladesh, Inde et Xinjiang : ne pas les citer comme des faits concernant Nike sans source dédiée."
+  "Rôle, conditions et délais d'ACE : aucun article de la période n'en parle ; confirmer la remise de réassort de 5 % et les modalités de commande après le 6 décembre 2026.",
+  "Chiffres du T2 fiscal 2027 : seuls les titres des communiqués officiels sont fournis. Recouper le CA de 11,02 Md$, le BPA de 0,37 $ et le consensus (11,09 ou 11,11 Md$ selon les sources) avec le communiqué, ainsi que la part wholesale et les ventes Europe/EMEA.",
+  "Gel des embauches et réduction des déplacements chez Nike : rapporté uniquement par des sources C reprenant la même information ; vérifier le périmètre exact et l'effet réel sur le service aux revendeurs.",
+  "Motif exact de la rupture du contrat de Durant : seule la version de la presse (investissement dans une ligue de basket jeunes) est disponible, sans déclaration officielle de Nike.",
+  "Six Kings Slam : dates précises et motifs des forfaits de Fritz et de Minaur ; l'appel du jeune Britannique repose sur des sources C, sans réponse des autorités saoudiennes dans le corpus.",
+  "Nature et durée de la blessure de Sinner (titres de sources C qui divergent entre « pas grave » et « très grave »).",
+  "Lien entre les droits de douane sur 30 lignes textiles évoqués en UE et les produits sport/Nike, et lien entre la fin du contrat saoudien et les suppressions d'emplois à la WTA (interprétation de L'Équipe).",
+  "Aucun article sur Sabalenka, la plainte PTPA, le TAS, le Xinjiang lié à Nike, la CSRD ou le devoir de vigilance : à chercher si ces points sont nécessaires au dossier."
  ],
- "generated": "2026-12-24T17:22:02Z",
+ "generated": "2026-12-25T13:52:06Z",
  "model": "claude-sonnet-5-5",
  "window_days": 14,
  "n_articles": 130,
@@ -486,6 +496,13 @@
    "source": "CNBC",
    "date": "2026-12-17",
    "reliability": "B"
+  },
+  "bf7a78abee74": {
+   "title": "ATP > Jannik Sinner inquiète tout le monde : \"Cette blessure ne me semble pas grave, mais plutôt très grave\"",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRDFSUEJxaU9zRF9WODBxMDhTQVVOcHF6dTZLLXhBS25nYW4yR050TGpTVy1nWDFmRk9PSkhjZV9aOVFxYUt0RWk2d01NTUxCNWFhVldzdVRMOVFWN2Rva2ctRFl4Q0g4Z3VFSTNFZ25PdDNidXZwZ3BhaTlOZkRCUDVXeEZWRUd5emFpTFFacTNjRHB3QzRVdEFGbmNIR1NIeFRqYXVxdDliaXpxcER0S3lidEUtQlJkYWFDWE0wZ3hEVVJCUzZHdQ?oc=5",
+   "source": "We Love Tennis",
+   "date": "2026-12-24",
+   "reliability": "C"
   },
   "35adbae3a743": {
    "title": "ATP - Blessure: Jannik Sinner donne rendez-vous : «À très bientôt en 2027»",
@@ -655,6 +672,13 @@
    "date": "2026-12-12",
    "reliability": "C"
   },
+  "3151b910e1b0": {
+   "title": "Une bouffée d'air pour l'Egypte : le trafic du canal de Suez en nette hausse cette année",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUHAxc0s4bHA4NU5MVV9sb2dNRVNDdENjZUJIcWZKekhVOGUxYXc2dTREWjVlZjFLVWlRVm5CY0NHbEVuZTdzcU5qbHNMTGxtZG1tSmVHazQ2WFEtVnlOYlI0OTlheVhBNkoxNDM0QVNtakM5UWRfTXVXeE5naTRJMFRBNkJFZGk1c0RPSFMyOW1fQkc4R0gxTl83UTU1Skd3OWFFSDdLRVJEWVNBU2RIVHVHMmtTVDJvM1VRZGpJTG9NbVl1VkxTQjYxY1pLZktZZTNFTTNQOWVNVVE?oc=5",
+   "source": "Les Echos",
+   "date": "2026-12-25",
+   "reliability": "B"
+  },
   "a13116cdfa43": {
    "title": "Alcaraz, Djokovic, Zverev… Tout savoir sur le Six kings slam prévu du 27 au décembre en Arabie saoudite",
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNV2xVUzk3R0VVWTBUV0Uyei1mU3J0Q0pmWFlQQUdEdW5uV214LU40TkhSd0cybkc3dGFkcUtXM3ZVeXBScVgwRk5MQnJ0V0xJMEhidnpkNUdTS254ZnRCczAtQmpvTVk2SHN1Z1N1aXR3OUJsX25fdm1LOC04dWpzU3JncFhrM2tvSnU4c21xdmpmVEI5dTNITTBGNXAyNDFQb0JUd2R6OHBVbzdMamdFSFhwcGQ2b3Q5NTJGMXFSdTByTFU3YU1SeExtMS1CRElqZTgydHBWb2lxQy1ZMEt2aEJzT0w4MkJONFFxZlJMbUJWUGlsVkhYNWYwZTNoMEQxTUo3bU9EZ1h6dw?oc=5",
@@ -785,6 +809,13 @@
    "title": "\"Je suis prêt\" : Alcaraz a faim pour 2027",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT3h0TjUtSHNlWE96aW9CY0I5MFBKVktJdWduOHA3UjV5SnVLcDZCNG5Jay1CbGNsbTV5LWpLSnB3eDB0VkRwNjhQdnVmcVdQR1FZSmJVVXJ3WXN3NGRNd0F4QTBvNTU2QXRpMmd0LVppXzhYWTZRWkh1cjZxcXd6WVJBVDBMSGRWVmdNd3otcGlpU1U4eWVXWS1oNkZFdG1VWjEwM05xNVh0enhQVzF2bzNLSFRfVDVycHUxR2dnSVdPbVU2X01rOWJkTm1jUEtaaEVLbjJaaEQ3WmNiN0pr?oc=5",
    "source": "Eurosport",
+   "date": "2026-12-12",
+   "reliability": "B"
+  },
+  "73c110a02e34": {
+   "title": "Tennis. Avant un match d’exhibition au Brésil, Carlos Alcaraz se dit « prêt » pour la saison 2027",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQN25sUVlzVjVqV19TZ3M5Z2lHdUJxS3l4Wk96ekdpblQ4ZkNuaUhwTXRxcEtCVzZiakY1Uk16YXBQM0dUV25FTkl4Wk9oaEw1cy0xVEhXdjVGam9xNWxOLUpKdk9scnZOVjM0b1c5TVhLb2w4UjNNeEVpeUNuVDMwV3c4RFM3VmpEeE1JYU9MMWF0WlhIMFlIRWxuS0pDbzAzS0lrYW1YV2ZNb0E3Rm9ISTBGX25hdG5GUlgyUzA2OGM1bVAtX3U2bngtY3p0LXF5b1FmQ2I3Z2JUMXZlUE9nb1JtZFNDTFpjMTVEeVE2MHlmQWhFNlNGeDBiXzBmb3VZUklJYmF0czM3NjZTUXhEcg?oc=5",
+   "source": "Ouest-France",
    "date": "2026-12-12",
    "reliability": "B"
   },
@@ -1325,27 +1356,6 @@
    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNb1JROWNNOTlVc0tEMHBaT3hia1VGV3h4enU4QTk4eENxbnlwaVlOMlE2UURXaGYzMTltaVktV2NiazlHMFNmdGtFcHlFWWFsMmxKeEtGTDJzSF9FUlE5akZ1LVVfeVpSMmYxbjFocTlQLXc1X3g5Yy1iSVRhVGZIeTZSWW1TTzdoRGNxSmxjRlg5SFk1cmhiRmY1QXdEdlYzZnhQTkRMdjhDS2V4cXpiS19ES2hVeTJXR1dNT2hiU1pIYnZRN2tGbjdXTFlaaV9iVllfUElFcTA4ZTdlLXAwOV9NbzJOcVlCMHJEdElDQnNvU1BaTXNSN3lZZ2pKSlZqcmg1a3lSd0hHY1o4c2FCWnVLUVd3LXFTMk1fZVdRdkxZTmJ4cW40alRLS2VhREU?oc=5",
    "source": "We Love Tennis",
    "date": "2026-12-11",
-   "reliability": "C"
-  },
-  "b79ec134e59d": {
-   "title": "Carlos Alcaraz gets a five-part plan for his new season preparation",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa1BoZ25Eb0E3SXhQeENKQ0Juc0VHS0xPRHR6eWN0RFZ6OGVINTV3c2VSdmhKdzM0VlQyLUdfN3lDLUZLRjdTYmQ5ZWsyeWpiWFpXNGJhYzZzbjlMeWduY09QWW9TRVFPOFh1V3JteFhFWnFrTmNVb3R2ajc0WVBXQ0xkQ092bDJFMWM0RDRNVl9ZZC1tUnYyODNVaVhlUjVuVnNfNXhYdkhTRlAwNmRWcnRMZEJscktlbl83TzlEakpXZDQ0UG1JVDhDaHE?oc=5",
-   "source": "Tennis World USA",
-   "date": "2026-12-11",
-   "reliability": "C"
-  },
-  "4f31473b600e": {
-   "title": "ATP Finals: Absent à Turin, Jannik Sinner est invaincu face aux maîtres en 2026",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRTBKT0hHckRZVUNWVWhJdy1FTkhIaElxbDN0TWZUTmZPY1F6ajJaVVA3dnpFblJEa0lqc2w2R3ZsNXBzVURKWHVpTURUVTFjbFZvQ1h4TXdOWVpBZ0J0R3hNTnRocmk3ZkFZUEdTaUVYY2RqQWE0ZjJZZHdkakdzWlZSMVVQcHpIbE00T09mdnQ4V3JfX0kzN21EeksxM2N0bTg5aWNBekVWcjlXWWZQNnctbEc0ZWRsdFcwUnh30gG-AUFVX3lxTE8zUUwwT29OZWVfRHRaQTVyUkZPZldfTnJaYlZIQWhWaUJ4bGtWVElWTjVpQkh5bXlwRzJOSXJqQ2VUWG13VW02R2dnTGExNWNsS1lzNlhiel9JU3piMEdlc3pfRmcyaVk4QXBCRWE1cnE1czE5c3ppMkdmWWNZNUVHeExOQW1sQWtkYU91dk1oa2czVkx6WGxrREZIcmJ6WG5MMmVvbHFtMnZuck9VQTFVMmhnWm1Pa01xdDNzSlE?oc=5",
-   "source": "Tennis Actu",
-   "date": "2026-12-11",
-   "reliability": "C"
-  },
-  "f7b2f63ddb39": {
-   "title": "Retail Shoe Prices in 2026 Are Experiencing Fastest Gains Since 1980s",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTGVHVm9YTjQtSF9OMWFkNlVuSjhsTjlLLTJoX1F6NGRzWVY0VktMaWRTVFk0a1BoYlpvNGNuN1ZFT244ZFhxamM4REJaMUVxSmtocEc5QUE0cGNoRkNOTUxBRndsLWotcGM4cm9jZUp2bDZWUFlmOGVKU1hHeDR3ZzExX3hpaVFTZTBWVWd6YWJ5ZUhMdUhDYTU3TGhaeEZyUURUdS1rQW9Oa2toSHdiOGVn?oc=5",
-   "source": "WWD",
-   "date": "2026-12-10",
    "reliability": "C"
   }
  }
