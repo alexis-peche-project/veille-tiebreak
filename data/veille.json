@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:50:16Z",
+ "updated": "2026-12-25T23:59:37Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,33 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 9,
-  "feed_errors_last_run": 3,
-  "rejected_last_run": 399
+  "added_last_run": 2,
+  "feed_errors_last_run": 1,
+  "rejected_last_run": 405
  },
  "items": [
+  {
+   "id": "f4f1d485a09b",
+   "title": "Un « Six Kings Slam » au féminin : tout savoir sur « The Six », le tournoi d'exhibition qui réunit six joueuses en Corée du Sud",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQaUhJM1FnemFRb0lqaUNHZkhkcEdIR2NMS0I3Vk9SZHJtY29LaDRObF9CSDQ3UDlKbk9JaFh0ZDJDcEN3SldENUFmc2R1YVpvNlkxZjJDaldGRHRVVmtfeGpjb2JxMDNCU0daUnIxTVUxQmlFRDlVb3JXaVJ5VU01NjB4NVhCUnJ0SURWYWlQNWFCOUdwdDZpNVFKemNKRUp1ck5fREVKbkUxTFJFR19pVlNSNk93aTJrX1lfS0ctXzRpR3NJNTBicTdCeGR3TGRLSm9XMjdNLU9KVm5WMGFTNDlMTVFYYlhnZzdfcldEVXhQRm9aZFlHRA?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-12-25T20:23:43Z",
+   "first_seen": "2026-12-25T23:59:37Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Tournoi d'exhibition féminin en Corée du Sud, sans lien direct avec Nike ni Tie Break ; contexte tennis et événementiel, sans effet commercial identifiable à ce stade.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "3151b910e1b0",
    "title": "Une bouffée d'air pour l'Egypte : le trafic du canal de Suez en nette hausse cette année",
@@ -10517,6 +10539,30 @@
     "r": 2,
     "impact": "Alcaraz, athlète Nike, mène l'Espagne en finale de Coupe Davis : forte visibilité de la marque en fin de saison 2026.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "1ca4b8243473",
+   "title": "ATP > Stephen Smith (expert en blessures) sur le retour de Jannik Sinner : \"C'est une réelle source d’inquiétude\"",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ0ZYa2xqUDZNQmxWMEN4Yi1MNEp0ZGxtQ005bzdneXRPYTEzNWthTC1rV1Z0SHBvcjJxaUVnbWtjMmZwbFhFdDFOVFJhMGEzNm9rSEg2M1gydVd4SjVhWWZ4cFlmVDhIZEh1VC11UnNtQTdkbDhxYjVCTHlDVnRMT1NWMW9EY1lMNWFxWTlpOVliT04zWGtYRjJ0VVk4UUUxaVN0TkJpWUU2SVJLVXRzUW04a245a05MY0VORzdwcUFxb1Vzek5ONFpVMA?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-11-27T08:00:00Z",
+   "first_seen": "2026-12-25T23:59:37Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Un doute sur la forme physique de Sinner, athlète Nike, peut peser sur l'image de la gamme tennis et sur la demande en magasin.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -34039,51 +34085,7 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "ea0b3e097c81",
-   "title": "Justice : ATP, WTA, Grands Chelems... la plainte de la PTPA va perdurer",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc3hQV0NqRkp5Q3FqeXRLTlRMWW1YdVVRc1ozbUozWnFBVXhjRWFJM0U0WGxqekhhZmlUc1ZMTGZmdVp4SkdQTlFXR2RKT2FhQTZYQ1dQY05KSS1WTERheklybDlVRURvVmJtWkVjTXpWOF9tYWljQjgyVmhFWFdaWS16WUViYVlwLS0tOWQwRnQzWS1rd0M2STlpd3pXdmxPR1FLUkNFUEZDM3lW0gGsAUFVX3lxTFAwXzhlOVhkLXJCVnQ3dk1SaWNJd1htM2l5NHRTWThNT2Z3aUNJVFRGclB5N05FTlJONy1qYXc5SjBac09QNzdhNm51ZFBHdWpGRG9uMXJnd0VWc3FrcnJhS3ZOT3IyZXRpYW9KSWFZeDZJLXFVaEhzd1BOUDg2bDN5OXRuMXlBSkVoaVJiSUxjQ1kyYjNMQVVsVU1qaDllYnhyNTY3eU5XcmhKRUY?oc=5",
-   "source": "TennisActu",
-   "domain": "tennisactu.net",
-   "date": "2026-10-02T08:03:00Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "PTPA procès ATP WTA",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "La plainte PTPA contre ATP, WTA et Grands Chelems va se poursuivre : incertitude prolongée sur le calendrier et la gouvernance du tennis professionnel.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "baebb26aa66f",
-   "title": "Nike annonce des suppressions d'emplois, après des résultats contrastés",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMjJ0LUN0RW0yRUhEMXJmRTBWa1hUM3dEY1QzQTZjejZZSEcxdjZRTWpMWTlZa1ZBSVJDM2N0ZHFfUUVqV0tkY2FCTjFLRGo1QXN6dmdiZlFRSDFHdGQ5Y3owRHJSY2N1Z3dUUDVLVnJ1M0hVNnBUVWpjR2NpRVFZTkctM25PdEJsMW9CdDFEc0xXX1lvQzltQzdwdmZzbW9aYUtyY2hiQU5ua2tZX1VjMnFR?oc=5",
-   "source": "Le Figaro",
-   "date": "2026-10-02T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike droits de douane Europe",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Suppressions d'emplois chez Nike après résultats contrastés : risque de réorganisation des équipes commerciales et logistiques dont dépend Tie Break.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E1"
   }
  ],
- "ai_updated": "2026-12-25T19:55:52Z"
+ "ai_updated": "2026-12-26T00:05:06Z"
 }
