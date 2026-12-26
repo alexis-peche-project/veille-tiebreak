@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:52:17Z",
+ "updated": "2026-12-26T23:40:12Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 7,
-  "feed_errors_last_run": 2,
-  "rejected_last_run": 408
+  "added_last_run": 5,
+  "feed_errors_last_run": 3,
+  "rejected_last_run": 403
  },
  "items": [
   {
@@ -75,6 +75,28 @@
    "ai": {
     "r": 1,
     "impact": "Erreurs de visuels IA sur un tournoi d'exhibition très coté : polémique d'image sans effet direct sur les ventes Tie Break à ce stade.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "fd365cd6a108",
+   "title": "Six Kings Slam : Musetti et Ruud débarquent à Riyad juste à temps pour leur quart de finale",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRkJETGhkcWVPZF9BRFZ3c2JMSTlfRWRGcVFFMXAtS2JyYjh2MWFjNWdraWJWWWgxVHpaUUU2ZldVSktnWUd6ZTR0UlpIYTBxUlNOTmxYcUlEZC1IOFhPaTRYMmN0LTkwMW1XY3pITkRWanVOSXdiNmk0SjBoOUluc3FyUTRHelR3ZUljSk5MeTZqQQ?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-25T20:49:47Z",
+   "first_seen": "2026-12-26T23:40:12Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Tournoi d'exhibition à Riyad : signe de l'attractivité du tennis saoudien, sans effet direct sur l'assortiment ou les ventes de Tie Break à ce stade.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -5939,6 +5961,28 @@
    }
   },
   {
+   "id": "905d39f06780",
+   "title": "Tennis : «Une belle année», Carlos Alcaraz se projette sur 2027",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR0tSTEdiNHhTOFRKbUdfT3JaOXJ0YkdpemNsWkRqYUo2SFJ1TEtvc2NYbUQwZmR0VlM4cUJOYWtxMmdwVElhdUl0X1VJUnBrM0xYQ3VXNnFuTnphV2QxMnI5MkVwVmJIRllyMDJJdkN3WVZBY2xvcEhzVGRjcE1tSjcyYnFkMWVoTjA1SEhJWVY2V2ctelBJVkZMbE9EcjhkOFlWUlR5WGc?oc=5",
+   "source": "Le Figaro",
+   "domain": "lefigaro.fr",
+   "date": "2026-12-12T08:00:00Z",
+   "first_seen": "2026-12-26T23:40:12Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Projection de Carlos Alcaraz sur 2027, joueur Nike : aide à anticiper la visibilité et la demande en textile et chaussures pour la saison suivante.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "8c8a336ffd4c",
    "title": "Agenda des résultats de la semaine : Oracle, Micron et Nike avant Noël",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdWZHdVV4OE1WZ29USUNuRkxveWI2V01HVWVUcm1SQWthYWx2UEgyOTBDdkVXT2JQV0FzQlktazdJTF9taW13eS1sOXFsb2ljZ1lfT0ZxNUdfM0RDaGlJWEdHN0laUnRvQ3VwbWx6SUhQWHNUYlg3SGduWkpXRDlhTFV4YTdzQTctck16SVlFMUVWREdYRVFHVXlpTTRCOE1BNzg4Rl81UHRIOFJTYjQ1bS1LMWxrUzZOUUY1cV9mU3dEVllxcWc?oc=5",
@@ -7508,6 +7552,28 @@
    }
   },
   {
+   "id": "72475a21e9b8",
+   "title": "Strengthening Nature Resilience",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRy02a0VTYXl6ZVhHYkJ0d0ViazlfZHlhUzNXTlEtcG5LOFR5R2x6YWUzVEQyZHY0RXBBbFJLRXJLT245UU9tT05vN013NUhSU1d1ODRUanEwbHlkVXRhalg0UW94Y2JtNGlEN0Zqd2swdzQzMktlSmZkVVlKVkQxbXNvSDItRUU?oc=5",
+   "source": "About Nike",
+   "domain": "about.nike.com",
+   "date": "2026-12-07T11:47:34Z",
+   "first_seen": "2026-12-26T23:40:12Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Nike sustainability",
+   "origin": "Google Actualités",
+   "reliability": "A",
+   "score": 3,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Publication RSE de Nike sur la résilience de la nature : engagement affiché utile pour argumenter le discours en magasin, sans effet commercial immédiat.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "b0e73c457a96",
    "title": "Container lines accelerate Red Sea return as Suez routing nears 80%",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOXFjSW5KdWRlcFJwRmJTeTNFbjRqUEoxVWdVSm41bzFNLXFiRlBYRGx1SFlxYUhtYTVPVS12aXFTOVVTVTI3alotNk12UHkyOWZrbDZqZTg1dGV0REpuZmZLYmFGUGVSLTY3dEdwRzBkT1N3ZktJYkJhNEJxalQtWjgyMGNxNGd2X3FISzJzUTBVRktzUjFVWEFmbFprUVFZTUc5b2Nn?oc=5",
@@ -8252,6 +8318,29 @@
    }
   },
   {
+   "id": "ab143272a580",
+   "title": "Tennis. Open Angers Loire Trélazé : « Je n’ai plus peur de rien », confie la Chinoise Shuai Zhang",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQjVINU1fYzhxdTM2S2ZpVmM2THdvOXFObkRGZ1NKeXIweVN4X1Rwd3F3MXItRHRXSFREOHBaaUxMWEJUSEZIU1BfNjhVYnhTMW5LbEFmeXktVlFrcVhPNm1ONEZ2THc1N3Z3YnZobTFjaTloaG9XdjFyUDl1RWpscmxSZU5nWDRUQWMyVE1HeTA5NFZyNE9abEpMNVFZVkczMzlJV2VrTHBTSWFqTnlfVFRZYTB0eEs2MEx3OFZuTEZ5QlVsWEtERXA1QVZvOHAwUzVFc2JnSlpkQUJKMDYzWnp0Z0hHUlVtMzY3LVhOelNqV1hBWEN1WHdn?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-04T08:00:00Z",
+   "first_seen": "2026-12-26T23:40:12Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Tournoi régional à Angers avec une joueuse sans lien Nike mentionné dans le titre : effet direct peu probable sur les ventes de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "T5"
+  },
+  {
    "id": "406aebe1d281",
    "title": "Moody downgrades Nike on prolonged turnaround , weak cash flow",
    "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
@@ -8860,6 +8949,28 @@
    "ai": {
     "r": 2,
     "impact": "Un pronostic de convalescence de quatre à six mois pour Sinner prolongerait son absence et réduirait l'exposition de Nike en 2027.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "708ed65ec818",
+   "title": "John Isner s’inquiète pour Jannik Sinner : « Il va manquer presque une année entière »",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMXVKeXI1am1sdVVRLWhkNVRNeGE1YmlmUC1xcWhTNEo2MXZySVFMaUJaampfS3lKNHZGSTd6dHlrdW0wVHA2LTRhUGdqSld0czU2dEtsR080NG1vWk12NjA1a1dFM0oybEwwdUg2YTVsRThXb0dnbFJQV3AtT2xQdkhtNkllU2NVNzM0?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-02T08:00:00Z",
+   "first_seen": "2026-12-26T23:40:12Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Absence annoncée d'environ un an de Jannik Sinner, joueur Nike phare : risque de baisse d'intérêt et de ventes associées, à intégrer au plan commercial.",
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
@@ -33974,117 +34085,7 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "f516d25de7e9",
-   "title": "Tennis de table. À quelle heure et sur quelle chaîne voir les matches de Félix Lebrun et des Français au China Smash ?",
-   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQQW5zZ3R0QnYxVHNyR2hPdGIzRnd5bXpHb05Od1FBT3g3MnRNOHBLZW5lZTVmUmtEZmlmY1NvTFlyUTcyZE45eVcxU2dXUEdVVy1GeF9talJDRUpuWGk4MEdhM3REQWRIbVc5dlAwZlREbUFXMXVBSWVocjUwVTlnTE44RGEwTXl3X3I1Qmw4VDdKQ1ExWGVhdVJtNkpwUUI3cjVDWnpIZUJ6VTRhRkVMZTZGeGFXYks4ZDZIZ0dnaWYzX0V3cmVqR3hHYlFOdWduMmVjbmRuMTdiLWNMcDJ2em0tU2pCNE9LSF9McVBkOWNwUzBQZkpzSzlvaGVvM1NJenI4OVZycVdsenFBR2hmczFGZ0dvelZzSE12dVhIclNacVVDTEF4VVVNTE5fMkxWV3FTeDI3N3NmWlU?oc=5",
-   "source": "Ouest-France",
-   "domain": "ouest-france.fr",
-   "date": "2026-10-04T07:00:00Z",
-   "first_seen": "2026-10-31T12:30:09Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "marché du tennis France",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 0,
-    "impact": "",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "7daca0e7d5ce",
-   "title": "Le reverra-t-on cette saison ? Sinner déclare encore forfait",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOOEFfWGZMTVVMNERJRFlRY2VucjRPdXR5OW9ubWFSX1dMTFFmVjVlVktBd25uNGxWOEktTlZFUXNUa2t5TlAwU0pWaHl3MzB3MU16MGl4Mk14LVpQMC1pdmFpQmJkSF9JWlZnbVh6SVIyczRyX042aTRuSGFUMW50M2loTndrYzhPTl9XX1Bsd1dzRk5oSllJYU5ZdVNsMUE4RWlaR01JZ19FT1l2TDRub09wYVJDNmNxR0Zhc25RZ2JqRkd1d3NESUxxdWRsdFBOMTNyWmVMdkVlT190QWFBRlhVVDdIVWpoY1k0TXBYeDZZNjd1SmJmR2xYV21ZYXNtVlZTTg?oc=5",
-   "source": "Eurosport",
-   "date": "2026-10-03T14:26:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Sinner blessure",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 3,
-   "signals": [
-    "forfait"
-   ],
-   "ai": {
-    "r": 3,
-    "impact": "Sinner déclare à nouveau forfait : absence prolongée d'un athlète Nike phare, ce qui pèse sur la visibilité et la demande pour la marque.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "9dcf0a1d8b61",
-   "title": "Six Kings Slam: Le Six Kings Slam a révélé son calendrier et ses matchs",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQXzhQR01aWXMzdzRJek9hQUtkeVBIREJqLU9oV2RHZFhJNXA2RWhNYVk4cXZzd2ZES0pzQ01NMV9MdGF0dlE1RUxhdTNVaVpwVTg4dHhIdFhyUU5UT19QenFfRGFUTW9RU2Y3R216NzlnLVhuYS1Wa0hlUVBzN1RVRS0tZlR4RzkyNXhXRHNIRmxzS1lhbnlBSC1seDg5UVMxRGNraWNWSGp4UkxOUkhZNEdwajHSAbQBQVVfeXFMTkdwQnYzd1hIbFhTTWladWpLQU9zSXBPdnlZU2FGU0VWOVcwaTZ2bXBycHc4NWRxbU9ybGt2VVBGSWhxMzBmd1JxSS1hNFU5T09pOFhSVTVFbENLQWdodElPUzlWLUUzb0xvSlZ1bUZmV1VyLXFfLXhMaGJsTTQtaWQ0UzlrU3JOZ0RjaEl1MGt5VjhCWjlfWlkzdGFZYkVpdG14c0ROUG9zb0dqRlBSd3VDTE03?oc=5",
-   "source": "Tennis Actu",
-   "date": "2026-10-03T13:25:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Calendrier et matchs du Six Kings Slam révélés : évènement soutenu par l'Arabie saoudite, dont l'affiche dépend des forfaits des athlètes Nike.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "767824316d31",
-   "title": "Judge Refuses to Dismiss Players’ Antitrust Case Against Tennis",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOc0g5UTlfc2xDV0VqNVBZLWV5NmNERVk4S2szNW9rd0xXSE9GZWFpTkZDVVJWUWFDb1VqeHpwRXdNQkV4V2pjZ1VSRk4zdmpIVk40Y2U0RV9jMmU0YmV6bUxUMzhTNEdqSkxNMC0yYk93NUJERDdUQnpXUEhnLWRFdnRZU1N2OF95QWNzTXdtbWdBek9RSGFidW1BYXZiZ1FOLVk4TmhrR2ZFMGx5d1RlY0MtZWpSREVLanhLZGt4N3p4Q0FTcmM1dzIyZUJfc3o5d2drWGQ1ZVl6dHRBWlprOVFqd0hYdzBJWXBuVGtGaUxYVGxiVEE?oc=5",
-   "source": "Tennis Majors",
-   "domain": "tennismajors.com",
-   "date": "2026-10-03T13:05:37Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "E3",
-   "lang": "en",
-   "query": "PTPA lawsuit ATP WTA",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Un juge refuse de rejeter la plainte antitrust des joueurs contre ATP, WTA et Grands Chelems : incertitude sur la gouvernance et le calendrier du tennis.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "3bd06c409fa7",
-   "title": "ATP > Le silence de Jannik Sinner commence à agacer : \"Il devrait donner un peu plus d’informations pour éviter les spéculations\"",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSnktNDh5SUd5NzV2cjJUS2ZyeGtqNURhb0Y5WlZPbW81THM0LTNpM1Z0VDJLX0RvMHpiR2ZZdVE4WkE3MTViUUhjWXdNYnd0YkRMV1N1Z0NYOWhlZTIwMkwtSVhSTERQb1R1ZFEzNUl3T0VPNFRHLU9ON2ZLbHBjM2hiUHBOSklOTWMtcjFaaVRnRTNRTjRhWXBSQ181dnE4MmdpejRabEJfYmxDd0FtaTF5eG40SEVzYS1neXFOcUdfa3JYcDMzc1JXUExGdWx4andYZzY2WHFPcE41NUFSQkJBRl8?oc=5",
-   "source": "We Love Tennis",
-   "date": "2026-10-03T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Masters 1000 Arabie saoudite",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Le silence de Sinner sur sa blessure alimente les spéculations : risque de défiance du public et des médias, à surveiller pour l'image de l'athlète et de la marque.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E3"
   }
  ],
- "ai_updated": "2026-12-26T18:56:51Z"
+ "ai_updated": "2026-12-26T23:45:44Z"
 }
