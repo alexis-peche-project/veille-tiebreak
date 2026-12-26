@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:59:37Z",
+ "updated": "2026-12-26T05:53:27Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 2,
-  "feed_errors_last_run": 1,
-  "rejected_last_run": 405
+  "added_last_run": 1,
+  "feed_errors_last_run": 3,
+  "rejected_last_run": 412
  },
  "items": [
   {
@@ -32,6 +32,28 @@
     "r": 1,
     "impact": "Tournoi d'exhibition féminin en Corée du Sud, sans lien direct avec Nike ni Tie Break ; contexte tennis et événementiel, sans effet commercial identifiable à ce stade.",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "3fd521c0b22d",
+   "title": "Six Kings Slam : Zverev et Medvedev sont arrivés à Riyad pour lancer le tournoi",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc01GNHUyOUI2VktHVEVBSDBOTm5KUVhteXR1NXRVQ09lX2FaLVNVQ1cwMF9aYmdLaHJTYXlNc0ZXbjlrU3JISGlUM3JNckdKVC1tZWNUcEc2MkJXdDQtb0RVNGhsR3p2NXZ1eW9YRXBJQ1VTSDdfZEJOZXdWS0swWWhjVHBHelZpLUN0MjBXOE0?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-25T17:28:45Z",
+   "first_seen": "2026-12-26T05:53:27Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Renforce la visibilité du tennis organisé à Riyad ; ce type d'événement nourrit le débat sur le sportswashing, sujet d'image pour Nike.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -34063,29 +34085,7 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "36e4bab8edb9",
-   "title": "Wall Street ouvre en hausse, le rapport sur l'emploi laisse entrevoir un maintien des taux",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWFBJMDdBX1ZWQ3pfU3NPc3RXSk9kVEpISi13VWZpSXdKMUswSGJwNHkxakJEdkVPem40US05MmpOUUljdlVMWGI5N3ZUbFlMdUZfTndLVFBLZzA1bmd2ckJlWWZ4UXBCWmFSTS1ZTWM0QjdrUldlclBOMHExSFZIMVlEUFY1VjFLYlVpbFRpTTdGMTNjUURIbFl6Uzl4U215Q2tRMmtjS21RNGIxazhqYWZNb3lGeXhpU1A5U3pqUDNYazZFYTdoNXFOSVJrZjRiVm45QTlMUl9wdWZuYVpRc3VVOThxWHozcFJ3WGlISVU?oc=5",
-   "source": "Investir Les Echos",
-   "domain": "investir.lesechos.fr",
-   "date": "2026-10-02T13:52:40Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 0,
-    "impact": "",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-26T00:05:06Z"
+ "ai_updated": "2026-12-26T05:58:22Z"
 }
