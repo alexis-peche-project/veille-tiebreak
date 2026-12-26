@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:53:27Z",
+ "updated": "2026-12-26T13:03:09Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 1,
-  "feed_errors_last_run": 3,
-  "rejected_last_run": 412
+  "added_last_run": 7,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 408
  },
  "items": [
   {
@@ -260,6 +260,29 @@
    "ai": {
     "r": 1,
     "impact": "Le programme 2027 d'Alcaraz et Djokovic offre un calendrier de temps forts médiatiques utile pour planifier animations et communication en magasin.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "52dde1a15533",
+   "title": "Six Kings Slam: Carlos Alcaraz et Novak Djokovic fixés : le programme ICI",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOckdsTk5HaHNDME9KcHhJdzZMTUlhVVpKeHluQS1xc3Y5NlQ1eU5NcWJzNWxLT3JTSE9acEJqZ25nTjdFTWRUaENudG1iSzRUY1VFSjF0RnBwazE0ZTBQWUd0X01pYllqMk1pdkdIUHhPN3NmR0JpS2VrTC1NSk5hb2RoUEI1eldKSS1XZ3BOUmQzOXpmWTlsOTFxbkFqcEVpMDdJbjR2a1NVenlMamhqQ3U1dGTSAbQBQVVfeXFMT0JvNUI5ZFYtazYxa2x1S1k1UlJlTVhEMFJyOUo0bWxLWUVXRTNUemE2WEY2bzBDUWFjUWdiVWtmcXBqU2I2QkMwc1BHWFBBTTdhbTUyVmxqRjFId1NiUDBBUjd0V3NSWDZGX0poN1pCdmZfTmNkSDZYN2pjSVNFOHAtM3UzZ3llbVJ0cDRmNkMwXzZod1FyVFlJSk1aQzdkYlNyNEhqRTg5b1YzTEVWNjNvZzRh?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-24T08:22:00Z",
+   "first_seen": "2026-12-26T13:03:09Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Exhibition d'Alcaraz, joueur Nike, et de Djokovic, hors Nike : visibilité ponctuelle, sans effet direct sur les ventes ou l'approvisionnement de Tie Break.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    },
@@ -1567,6 +1590,29 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "1f899ded0226",
+   "title": "Tennis. Novak Djokovic se sépare de Viktor Troicki et n’a plus d’entraîneur avant le début de la saison 2027",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQNENlRmxzRHJVQm5YZDhyVnBvN05yZ0NiYlBlX3ZoSjJqRzJwVmNsNDBObU1nUlhtdEZKZFh3aUdWVDlBQVlUOURpS2JlUEItbE5vc2l0SWp2RE95QXY4NkdkVkJRLW1IQk54QkVVbzJlRGYyNVd1SGFQTWc1T1BKeEpSeG95aTNHMTQxNkJWd2NuVUdCMXlVcnpZQ1dHSVk5VndMWktheFVNbGpxMHBCRjREQXprTWh5aXl1QndLY25WczlyTWU0N0RCbzNVeWlSWVltT1FyTm1BUG1ZNkhkbDFDOUJpc0VmbTRaWHM3a2dPVUVCUWluZ3hzQlBrdzN6MHNIcGZRSXVRT3NqZVFnYkVQRC15TXg3TVRtbWZDcWFaeTl1?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-21T17:45:29Z",
+   "first_seen": "2026-12-26T13:03:09Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Djokovic, qui n'est pas un joueur Nike, change d'équipe technique avant 2027 : contexte tennis sans lien direct avec l'assortiment Nike de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "113203f08914",
@@ -4609,6 +4655,28 @@
    }
   },
   {
+   "id": "89b77b1c98aa",
+   "title": "Carlos Alcaraz de retour à Barcelone en 2027 : quel calendrier sur terre battue ?",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTjRpSUNaaUJrVG93Z183YkhjaFVpeG81ckdRWjRvNWRPbmY3SHgtUGhmYlZ3Nldyb2V4VlNvdnZNaUFxU2FINThFQVBGeXRTMS1aQ2tSVkRTU0tGT0gzLXBDaE5mcVlQS2NGbEdDR29ra1ZUOW5yVG5JMUx3bFFBZC16dEdoTURFM3ozR01CSURLOEZO?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-12-15T14:06:25Z",
+   "first_seen": "2026-12-26T13:03:09Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Calendrier 2027 d'Alcaraz sur terre battue : repère pour caler animations, communication et réassort de printemps autour d'un joueur Nike.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "113f573b727f",
    "title": "Officiel : Alcaraz disputera l'ATP 500 de Barcelone en 2027, un an après sa blessure au poignet",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVkV2Vzdral9ScklrUUZCN09VMmt0TExYMXdJNWd1bG9Ea3MzbVIyQ2x2QzZxVUVHM0RGZXlDYk9hT24wU0RJLXBoT2g3MnhkU2hwNWhFb3czMm5Qd0p0RzQ0QkR0TUlZb1VHRS1CeXl2YVRUSkNiMjluV3FPYnNmNzNvMGVCMkhkQnN5eHVBZEs?oc=5",
@@ -5102,6 +5170,29 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "9d197ef9ff35",
+   "title": "Nouméa (CH): Arthur Cazaux est déjà arrivé en Nouvelle-Calédonie",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSzFlTUFUTWl5UThSYjNiRHR5UzhZS25BdzU3dFJVZXZQNWVVa0VjNkUxeDVoMWpyUjhFWENJWkVRNTVleEktRUdZX2FyeUQwY2VsbmRxd0V4ZWpTMVVrTW1pc0VLQUFDbVB1dzZlSU5hQlhidDJWMldoMzIxWDVYQTNGR2Z6VHE1SjhnNU9DU2hmbEVrU3FUZTdWZi1SQ1hIdTl4Wkg5NWrSAagBQVVfeXFMUHotRHEyTHNuSVdsR2ZuWXM2bTE5RHVnQ0dPNFBHNWpXRXBTLXF5TXFGSy02RXY3b1plWEZjNkhZRDZMUS1KeFNuaUJyUXR6MjRzOHBvQmNhdFphMmVObTdXZGppbWdIVXgwdDM1SzBpbFZJOEFDeUx1b0R5SVBidlJkTjJwcEx3MFhPUGkxUjVQTXBkc3Y4cEp4NUZsdXJXaV94U0o5eU5k?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-14T08:00:00Z",
+   "first_seen": "2026-12-26T13:03:09Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "T5"
   },
   {
    "id": "9fe5e968e479",
@@ -6623,6 +6714,29 @@
    "axis_original": "E2"
   },
   {
+   "id": "774482f1806b",
+   "title": "Tennis. Rafael Nadal : « Novak Djokovic n’atteindra pas les 25 Grands Chelems »",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONktJZUlUbkRrd0Y1SkdQVzJtRnlFamtrN0h0UHdEWW5ycHNLVlByT3YxaVBPXzdQM1dzMHFIcm11WVgzeDVTZ1hCWmhVWjNtN0hCY2FESlgtMVFBQ19DWnc3NW1wcEhSUXJnT2FQTDN3ZGh4TC14eXhEOEFJNTZvLXotOG16eW1ObWxUeDdRWllKUnRUV3l1QUNZNnZjOHRjeEhuNlJtSVgzNmxUbjExMm54VDJnelJKQ3FrQktDa1V0SE5hYkdIeW9qb3BsVmhJbjI1WFQwbDNxczJNekZYSThwZUVaVWhqTjdrc2tkc1BwWjRT?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-09T08:00:00Z",
+   "first_seen": "2026-12-26T13:03:09Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Opinion de Nadal sur la carrière de Djokovic, joueur hors Nike : pas d'effet commercial direct pour Tie Break, simple contexte de notoriété tennistique.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "9b35a2df6ca9",
    "title": "Tennis : Djokovic inscrit à l'Open d'Australie, vers un record de 22 participations",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeS1oNHNNajFSa3FUc1RrRUI5OFJXX2haUjVWWUhFdmJRV3NfOVctOFd3cU5nNTNubWZBMi1kMDI4MmFJYThtd1ZOb3VyRjBXYmxMb0lab3ozR2RXSURiODB0RDNsdnBRSnVaRlVnbWtOSDRSMGh3UGV2aHJDcEtzbFVJZW53eDA0a2FyUXluc3BRdW1uakFWT0FJWUR0eHUxMVVaZDA2TndNY2RYbE5fdmVPdw?oc=5",
@@ -7977,6 +8091,28 @@
    "ai": {
     "r": 1,
     "impact": "Montage vidéo des plus beaux points d'Alcaraz en 2026 : support de communication possible pour la vitrine et les réseaux sociaux.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "011f7a6ca688",
+   "title": "Alcaraz et ses 5 défaites : qui sont les cinq joueurs qui ont réussi à le battre en 2026 ?",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdWRjQndRYlFuMk1PcURLSXZfWjJ3Mzh3eVVOZVBXV2hfb2FWSk1HSWtJdnA2YnpBcVBrblFfT0FzRzJNRXRqSmFBSEh1a3M1cEFWaEZPcFUyTmhiZk9OdF9mQzI3MFNWQ1NCdWcyaWp1TmZXRE9JcnVMMlNlNkx2b0ozd1FOekZs?oc=5",
+   "source": "TennisTemple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-04T08:00:00Z",
+   "first_seen": "2026-12-26T13:03:09Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Bilan des cinq défaites d'Alcaraz en 2026 : matière pour argumentaire produit et animations en magasin, en nuançant le discours sur les joueurs Nike.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -9364,6 +9500,28 @@
    "ai": {
     "r": 1,
     "impact": "Candidature de Caen pour accueillir une Coupe Davis France-Chili : événement tennis français, sans lien direct avec Nike ou Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "1456a36946d8",
+   "title": "ATP > Rick Macci : \"Si Jannik Sinner revient en pleine forme, alors c'est fini pour Alexander Zverev. Il est sans aucun doute un solide numéro trois\"",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUi1MVEdjYm4tcE5yUVctWXRhaFpCcFk4d21QZDY1NzZ6eXkzcUpUU1J2bVAwb0FiQWZoeXcyV0k3MDhRRkdVdG5JODVGSUtZaVBHQXl6a0JCRUNmSFdIeFRzUXU4TG9TYmhVRVJYazdBa1M3TmtaS3JOY2NlbVlrWTlCNUIxWllkUWg5V3gzM253M2tWTkhkbXJvb1RkOEdUZ1Fna25zTFZiUDV4NU5rcURyTDcwOW1ZNjlyWkpxenZTNllwMlhfLTZmQnVKQXpuTzc0ZmVSVU9rbEhWbUVUaFVGdHRta0V2RzhKU2NzdHJ6eHMzYm4xaU9JcnY?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-11-30T08:00:00Z",
+   "first_seen": "2026-12-26T13:03:09Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Analyse d'un ancien entraîneur sur la hiérarchie ATP (Sinner, Zverev) : opinion sans effet direct sur l'assortiment ou les ventes de Tie Break.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -33932,160 +34090,7 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "630bb4d431bf",
-   "title": "Six Kings Slam: Le Six Kings Slam a trouvé le remplaçant de Jannik Sinner",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVDNqeUhTSm02Y2NzVHZlckQwT1Y2NTZXVVhHWkVsLUQ1WGk3aXhHSFA0ZFFLSkFHRDNRZFRyb19selZ6UHctTWc2QTJpSENFV1l0TzBLODR1RjhrSlYzdzl0S2xkM1RES2FWMmtQQXc4aVBPNUJRemJFcnY1bjhyX3hHVWRaaXdDOEN5Y2pPOHY0bExTZWhDUXRfanlCZFRJT2FjNFJ2X1dqeHpDN1FkU0JVSVhHTG_SAbcBQVVfeXFMTU5wUGRlbk5QellrX2R2SkRNUEVFNmQ1MzFvSlBEc0UzcFRpMV84VHhfNU9neE9iUlE0cHJVWnJFZU9qUFVRMDN6V09MbHZ3ZXlTTW1OSWw0ZFZremdLWlRjU1B6MFc3cGFuTGR1SzlGeXl6OUo2LURyTUtFZFJISXUyX2ZFblZad0xCWVRjR3NNb3A5WmlGN1pleE9NOHRzSGxramtxZkQ1VEMyaC1uMWwxcTlHN1dF?oc=5",
-   "source": "Tennis Actu",
-   "date": "2026-10-02T19:15:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Le Six Kings Slam remplace Sinner ; la visibilité d'un athlète Nike sur cet événement saoudien change, effet limité pour Tie Break.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "45acfa7c8f3b",
-   "title": "Six Kings Slam: Le Six Kings Slam a révélé son calendrier et ses rencontres",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUDdyRFdNdnRqV3hVS0dPWWwtcnlYS05YUll1c3FnMmpxUmI1NENGUXp6b1Mzc1BYYl9OZVJMVEtkaHlEZWxOTGFDQ05NX2RwZGFIWkRZWlhYb3h5RkpQc19ybmp5bmdzWjJicmttajdwVFhWdlNRSEFDUzAwUFlNSk1LazlhSU1TN2czU0YzdElxR0FCbXJYQzQxVkNDNUIyZWxPb3pFZFVjaWhodmlrY3ZBa3NUejVBcXfSAboBQVVfeXFMT0JfMmZKOEN2Q1BiOHBtSlFmMTZxZXFUQlhZdDBUdE1aNXpWRGxGQ0xFRm9pRE1WWHlWeFQ3Y1VlalZJNV92eWJIOENBTXdxVWdQcnlEajduWDl1NVE0d2tDamlvY2sxRXZmU0t6bzFZUHZxT1hZcVhLMVNGYzdjV0toWnNoaXplYTQyY0staWE4UU1iV3R2OFNDNDV3VTBWTGpPU24zRnhIY0N1emhiTlVQSmZDLV9PNGl3?oc=5",
-   "source": "Tennis Actu",
-   "domain": "tennisactu.net",
-   "date": "2026-10-02T19:15:00Z",
-   "first_seen": "2026-10-19T13:16:40Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Exhibition soutenue par des fonds saoudiens : son calendrier peut mobiliser des joueurs Nike et influencer la visibilité des collections, impact direct limité pour Tie Break.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "177f17acab14",
-   "title": "EXEC: Nike Details Turnaround Tactics for Sportswear, China, Jordan",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWo0MVFneDFlTmFqd2Y0QkFmejFtOVdXNmJER0N1YVhEbHJSYzVBanNSVERockJPZ2Roa29VRGxaeTRXamtuenZIM25VUnhlVklBY0hLM0U2Q01FMDNnS0Z0UnYwTEtyeVNfalU0b21LLW9YSWlQZXZnZFRuNkE2aWhvRGFHS1k2dkNDblFnMlQ?oc=5",
-   "source": "SGB Media",
-   "domain": "sgbonline.com",
-   "date": "2026-10-02T17:38:37Z",
-   "first_seen": "2026-10-16T09:24:30Z",
-   "axis": "T5",
-   "lang": "en",
-   "query": "Nike wholesale partners",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Tactiques de redressement de Nike (sportswear, Chine, Jordan) : orientent l'assortiment et la distribution que reçoit Tie Break.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "a35c4e47c3e6",
-   "title": "Nike chute sur fond de suppressions d’emplois ; Broadcom réunit des financements pour les puces d’IA | Valeurs en mouvement",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOeFo4WExZX0cwc2ZEYzBsaW9OeDlvRll5RXpBOUw5dzBxLWZhQ1pYbGVuY1VMTkxGZkg5bG5mTkI3M0xrd0p0djJDa29rWlFuRHFsaHBDSG5CRTVVTmJVSFB3blg5RXA2RWNPTldNa3oxZEVNNHAxNE9kdEVmdHJCSWFvbUpBZFBXWVF0b3kxeWdJUzlFQ2h2Vkw1RTJtekgtR3p1alBOUzc3c0hUTVpQbGRvQ1FDbTdrMGNlNVJEN25VNFhGbVBnVXpxUEtTMW1fY01QendES2w3WGdHcklxVEJILU5NV09pXzRGNk5n?oc=5",
-   "source": "Zonebourse Suisse",
-   "domain": "ch.zonebourse.com",
-   "date": "2026-10-02T16:05:57Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Nike chute avec des suppressions d'emplois : restructuration pouvant toucher les équipes commerciales et logistiques, donc les délais de livraison vers les revendeurs.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "91b942b59582",
-   "title": "Lanterne rouge du Dow, Nike déçoit encore avec ses ventes et ses prévisions",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVlRiZVJSc3hJWXpuUk91Q0JNREZSMTJpdnlPUEJTVVVOUjRpaG5GSTlnMjRJekVFSFlUalBNNndDZ2h5TU5SR3JrbTBaZ0NXMl9zbUxMXzYzNGN0UXhUUmxfWWRCbk1aTnJlc3QzbDZOYlhpMWNZUk9Pdkh4c09XN0c1NGczVURna2dKQkIyX0lQOFh3ZElReDg0SXdIV21zM3YyaUNkWmYyay1yamZXV3ZpZENJd29IaWJybjg3ajRnTVU4WkotblR3UWpYV1pp?oc=5",
-   "source": "Zonebourse",
-   "domain": "zonebourse.com",
-   "date": "2026-10-02T15:35:25Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Nike déçoit encore sur ses ventes et ses prévisions : risque de collections moins fournies ou de priorités modifiées pour les revendeurs comme Tie Break.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "b9b048fe5138",
-   "title": "Nike, Inc. : UBS est neutre",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM2pmaVNHMXc3Wk1PSVVJUWtBZXlzWFlEVzlXRzhBbDhxUGRmTWJ2NFV2eWxUOFJWaTJGQk5ZNTIwRUZ5aGU3MkhCVHZVb195YmJickRiM0x4MGNlOE56X1pveWlSYmFXdFhMUklDMUM2cUZ5dlZ3S05OQWpwR1pDODBkSEs5dUpjdHVB?oc=5",
-   "source": "Zonebourse Suisse",
-   "domain": "ch.zonebourse.com",
-   "date": "2026-10-02T15:10:13Z",
-   "first_seen": "2026-10-21T00:37:34Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Une opinion d'analyste neutre sur Nike donne un signal de sentiment de marché, sans effet immédiat sur les collections de Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "e45e593d1ea6",
-   "title": "Wall Street dans le vert, ravie des chiffres de l'emploi américain",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOW1nUXlyRldDYUh4MWJ0ZzJGWXRTMUN0dTBjNEdXenpaQkdmNGNwRFRXX0paXzRLZ0NlOXl6eTdOd1ZhQV9zMVUyVlQ1c01BZUVrcFhwNlRJMm40X0F3OUIwaWZ0N01ZZWpJTUt2ZWFzalFBcTItbEVtTWkwUWhScy1XUVZGazJTWjZsMlhPNjk2NjB2RmtXczZpLXFrSG9IUWtqOGVYMXBLOGtoNncwYkZxY0NGcUlqVTY4cDhTdnpaS25a?oc=5",
-   "source": "Zonebourse",
-   "domain": "zonebourse.com",
-   "date": "2026-10-02T14:39:36Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike résultats trimestriels",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 0,
-    "impact": "",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-26T05:58:22Z"
+ "ai_updated": "2026-12-26T13:08:09Z"
 }
