@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:40:12Z",
+ "updated": "2026-12-27T05:45:24Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,57 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 5,
+  "added_last_run": 7,
   "feed_errors_last_run": 3,
-  "rejected_last_run": 403
+  "rejected_last_run": 408
  },
  "items": [
+  {
+   "id": "369b673e937d",
+   "title": "Tennis I Contrats rompus, licenciements : tennis et Arabie saoudite, les périls d'une obsession",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOV1BHWVpqMm5lNHBqY3NzUm5tWFpGTHJDOWU5UGxCWUhycHF3aFA4RXNpSXJ3b0RYSFJ6SDBuWkpNZ0t4enVac1ViRjBockNIb3VUS1g1T3JEMGxVVXhCc1BMOHFiUnVoVE9ETlJfUGJ1T0FfM3FMalhMWEd1dVI4WXhoaXVnaHNid3ZjTWVIUVlDNkxjM194YV9UV1B1Nm5vbk9LLUo1andoNkRfc3dIaTUxbk8xOElkUGdnRzBrclJUdVdUd0h2elNlYUV0ZmhZNFJfdmJlZ1F4N3U5S3ZNVXFrTlU3S01kak9zdW8zRjFBa2FVOXkyVFdkMTBmc1dn?oc=5",
+   "source": "Eurosport",
+   "domain": "eurosport.fr",
+   "date": "2026-12-26T23:38:00Z",
+   "first_seen": "2026-12-27T05:45:24Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "licenciement"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Illustre le risque d'une dépendance du tennis aux capitaux saoudiens : une gouvernance contestée pourrait fragiliser l'image des tournois suivis par Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "06ff5ef80b30",
+   "title": "Six Kings Slam : une prime de 6 millions de dollars et un trophée très particulier attendent le vainqueur",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSElrUl9TQlI3WjNJcl8tYTFYUHN4UEY2czQ3Q2JuaWE2X2xuT2JfTTlBU1A2aHZQcUZwUGxzZHZ3dmR6LTJOdy1aTWpOc19Ha3lzcXg2OUM1eTE5NkZNYldwY25lUGQ2RU1PRUduNmt3ZFJtcEszT1RLLXB1dlRsR3dzZHBjQ1liaENIYmMyWFk3Zw?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-26T21:50:01Z",
+   "first_seen": "2026-12-27T05:45:24Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Exhibition saoudienne très dotée, sans effet direct sur Tie Break, mais révélatrice de l'attractivité financière du circuit saoudien pour les joueurs.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "6f8be54610d8",
    "title": "Contexte instable, casting chamboulé... et joli pactole à la clé : le Six Kings Slam fait toujours recette",
@@ -32,6 +78,28 @@
     "r": 2,
     "impact": "Exhibition très dotée attirant des stars Nike ; nourrit le débat sur le sportswashing, à surveiller pour l'image de Tie Break.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "ffbd93750688",
+   "title": "Tennis : Medvedev gaucher, Musetti à deux mains… La double faute du Six Kings Slam avec l’intelligence artificielle",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPOFdubmdqS1hfZmdMd1Nzd3Y0TmdkaDVOWU5qb3VCSDU2cXpEZWxhdGNVeEoybHNlOWhoQmJUczg1UDFVUkp4aXBabTUtTG9iNGQ0TmR5TFpwa3FlZzJnTGJial9JMDg5RTVrTzVfcmo5b2FnRzlyMzBmblRFMzB6UWIySWxSM2xQZFR3THBSWXdscHprUDk2MkNpWnZjbERtWkpFbC1XcDc0MzU1RUFxOUJuWUZqckJzZk9ud21DOFhpdU53QXRFWTZNU2RqWHhMbS1NZTI0SmlVS244YzR0Wk9RRW5hdXBtQlhnU2xuWQ?oc=5",
+   "source": "Le Figaro",
+   "domain": "lefigaro.fr",
+   "date": "2026-12-26T18:19:07Z",
+   "first_seen": "2026-12-27T05:45:24Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Erreur de l'IA sur les profils des joueurs lors du Six Kings Slam ; impact commercial direct nul pour Tie Break.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -58,6 +126,29 @@
    }
   },
   {
+   "id": "c3d9edf73c7e",
+   "title": "Une finale à 500.000 dollars entre Sabalenka et Andreeva en exhibition",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYnV1Z1BkaC1EX3ppd1NrbXRuTUxwQnUtYnBLanRZTGRyRndieVJQWmgwNUpjeERWOV83SEZXT3Bma0pjUVVrQXdxRGRjUXZ5bUZ5SWYwUDZDLXBZZU42Z2F2NXM5LW1oaUtuUnZ3eFVZTnl1WlkwRGcwclEyXzNDZnE0ejJ0b3AzeVRXSEdzdG1NTHp4WjI3S2RUYTJHOTUwOXc5RWpDV3VjNlNucmU2N29XWnN6R2g1d0hCYTUtLXBRWlNGMlVHVXBZWHRqT3oxMTgwWS1ORlJRS1UzbkE?oc=5",
+   "source": "Eurosport",
+   "domain": "eurosport.fr",
+   "date": "2026-12-26T15:26:00Z",
+   "first_seen": "2026-12-27T05:45:24Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Sabalenka, athlète Nike, participe à une exhibition très dotée : visibilité de la marque hors calendrier officiel, sans effet direct sur l'assortiment.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "0218281a35f0",
    "title": "Tennis: Medvedev gaucher, revers à deux mains de Musetti... Quand le Six Kings Slam se loupe totalement avec l'IA",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX1N6VGR0TmItRjI0M25aa2FCT1NNaGhzaVpCRGFReDRDNDJ6YnBCSHBEMXkxN0tXUVlyT0p1dS1md1hUT3hVYnBpM0F4c2xLdjFha3FPUXcwUzN2amRRT3ZndG9GWHhfb0ZSdDVFY2xVazVUVy1mbkNoNTJkSWlIaGlCeVhGZjhOa1FEamVDdVFyVjQxN3Y5eTdOaC1VcXlsTDhkVElfRjlTa3pzcVUxZkFuNmxKRk5keDNKOHJJSXpUcTcybjNtTVZRcFpMV3NybXBycXMzS3hfaGttOXRyLWZaR3NCamFZN2hMYVRLeDNwakw2eUE?oc=5",
@@ -76,6 +167,28 @@
     "r": 1,
     "impact": "Erreurs de visuels IA sur un tournoi d'exhibition très coté : polémique d'image sans effet direct sur les ventes Tie Break à ce stade.",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "7c60a5173993",
+   "title": "South Asia: Global fashion brands’ textile recycling schemes linked to labour rights risks in India and Pakistan; ARISA findings",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPcmRISXp3Z29aS2VjdWhtVUZoNlF3Zk11bmNzQk9raUkxT1h2Szc4czJpaEEtaFgxVkJ6TWtxV1dIOGpCUHVaVVFNTWFFUFFvRFprQVBQU3ZiazBsLXp1UjhDOHlsQkl1ZlQ3Q0RXRllvU09qTjNzMllJZG5Bd05VWWFBSkJyY3B3YTRRRzRsWkQwX3JxUU1SMDF5bG0wSVNSSVBkYjhDMTQ0NkpkVnRIbVhVc2VVNVBOUmFNZHlzaktOb0RBTmFpaXNCTmNSa3I1aGh1ekE4NzZlR3pkOFM2dUZTRTRjR3lPbGRQN0lad3NJbEc4dGFvZHVjZWppNk9EQU9aZUozY3BTMXF3WHhwNjJfUjVQNFNORm1yQ2Z3OXNEYmI1cmRMOFNDbnJDbERHZk04TDVvTWg?oc=5",
+   "source": "Business and Human Rights Centre",
+   "domain": "business-humanrights.org",
+   "date": "2026-12-26T11:52:26Z",
+   "first_seen": "2026-12-27T05:45:24Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Nike supply chain workers wages",
+   "origin": "Google Actualités",
+   "reliability": "D",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Risques de droits du travail liés au recyclage textile en Inde et au Pakistan : les exigences de vigilance pourraient toucher les marques de textile vendues par Tie Break.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -3388,6 +3501,29 @@
    }
   },
   {
+   "id": "7c19b615b187",
+   "title": "Tennis. Sinner plébiscité par les fans, Alcaraz récompensé pour son fair-play… Le palmarès complet des ATP Awards 2026",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNEUzanpxVVRCSEtfRDNocmJVT19nUlVEVnZxUzRKaG5XU2tJTnRnU21Gb216LWptWE1CVlB6VF9lTEZrR2k5WFNaUXBVUmV5cl8wYlpfNDVFNFZnVmZyTWRaS3pVMHN4YTVZdVp3TDJwOC1yd0VmQ1FaYVpSZE5pYnVlcWc5LXBoVXdKSHFFSjdHR1BfaVpleFZBR0FsTTRkU0NCRnh2Z2JCRGxVVXVVRzRSck1BVk4zdW50Y2VGeHA0cjBBNmdaNHFFWTZqQUt5RmplR1V6Q2Rsc3N6eEZIckU2Y09JQ0pLNjR1bXJSaTd6MU1UNjQ3QWlfVEhXWVFnSElUN244bDFQcG9JVjFmVUpqRXJLYzVtWkpiU1UzYnZvMW8?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-18T08:00:00Z",
+   "first_seen": "2026-12-27T05:45:24Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Sinner et Alcaraz récompensés pour leur image et leur fair-play : un appui positif pour le discours de marque Nike à mettre en avant en magasin.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "aae3b8fdab64",
    "title": "| Meta Ad prices up 14%: Will fashion brands rethink their D2C strategy?",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ05neHF6QVB3TzVJczlZMmRxUXI4cWlFbFo4QjdYNTFPdEtneUROLWIxYVdGMGhpNDJQUVNtNnlaREpsN3hraVIzbENEaG1ialJTbzVrUTRsU3ZmNW85aG52ZG9hRUd4LWZySHM4YmNFTkxLN094OWVFb1dxa2JuSU9PLWtsWlg1VnVxMWx5LXVvT2pxMzNiTlV0YkxrYjJ6SkpxQnEzMjJvRzFrZDBwSWxySzlFV3ItcmhBazlTRkFycmhPeE15Q2J4bUZ6eU8zaGRHcGNB?oc=5",
@@ -4105,6 +4241,30 @@
     "r": 2,
     "impact": "Une attaque en mer Rouge fait remonter les contrats de fret conteneurs, mais la surcapacité annoncée pour 2027 reste incertaine. Coûts et délais d'approvisionnement Asie-Europe restent volatils.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "eb06690a50d2",
+   "title": "Modi's Double Strike: How India Turns The Tables On China & Bangladesh In The $375bn Garment War",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVlJxb1VsQnBBUm44cENkMEI3WlJHOTBuMkdaM2lNTGRNNWZBRGo0WFo4ZjFCT29oVjJ3Z1VCMUtvQlJDeV9famtmVjNZV3VnR0tkRmhDU1U2TTl4cWdBT2s1VUF2RFc1bmt0NEVaaEZBTG5BLU11Ukt5c2hJOEswMDZiWWFha3d6RG9PbWREVFlEZGd6UUdLQ1BIeDNiZ0o2dVhlcUk2SU12ejNHRW5DdHVtQnNOaUc4THJvc1o5Y0dOc2JqM2hRS21zQ1NnbFhQbTNXTnotMTR1WFp0NWUtbGpWYV9ESkxsTC1uMFdCOFVOcVE4X3psa0F1Qy11Z9IBgwJBVV95cUxORkp5a2Y5Si11Z0JUb0h1M3A3WjEyQ2JmVEEzb0JMMDhqOEIyOVhvN2lrWFZPemJZNVJHZV9tUmtRQzVFMzZaUzZaYV9BZkc2aDNialREUThCMGpSWmFyTnRweWthMEE1dUMyZ0FCRlpOc09kSGc3M1FNYjhNRFNPZ3MxMXBvZEJHQkZZX201M1RWd1lsNXZTc3VmS0xjeWdURzZmQVpsRGtJMUVrZDgyTmtoa09RZHc0LVhrY1ROa3NnbXdJTXBjLTR0a2p0YTNHUEloYVdzTWZiWEl6eHBrc3NDN0tESE5uODZ5RTRnVUhPUUp0aHo2TFhQZjlRcGZtX2g4?oc=5",
+   "source": "The Times of India",
+   "domain": "timesofindia.indiatimes.com",
+   "date": "2026-12-17T11:31:02Z",
+   "first_seen": "2026-12-27T05:45:24Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "strike"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Concurrence textile Inde, Chine et Bangladesh : effet indirect possible sur les coûts et origines des vêtements Nike, à confirmer par des sources factuelles.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -33927,165 +34087,7 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "a9e8ba599dc4",
-   "title": "‘Go woke, go broke’: The fall of Nike",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmViVDBfQzVWX2pkbWFBOFVybDZSU3lRTTFJLXNZdmIzUjJscTgtc1BMa19YcmtxUGNNQ2paUGxnaTNJRTQ2ZXBtT3JqQ2prM2lpUGJqUVo5SUNrcVc5a3FDVWpaR1luU0xhSE5VYkNwajdtSzBUWnk0M292bmp4WGhuZGVMUWhieWlv?oc=5",
-   "source": "The Telegraph",
-   "date": "2026-10-04T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E1",
-   "lang": "en",
-   "query": "Nike boycott",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Article sur la chute de Nike attribuée à sa stratégie politique : risque de réputation et de boycott qui peut affecter l'image de la marque auprès des clients de Tie Break.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "ad42fbe704f1",
-   "title": "Carlos Alcaraz en demi-finales à Tokyo après l'abandon de Denis Shapovalov",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVlVmbVhGRnNBRUxocl9TRWlCNm5IMlpCdW01M3ZTRkFNTVQxWmN5R0Y0RDlCbkdxRWswQXVDRUVtOWlySUU1dFpMc083RnpjOXpUQ1FhQm53Tlc2Qk1nV0hMMHJQbEZnU1ZqaXVLVXMtV1NET0pTYUhtTFBoTDg2dTlCT2dGbzV0SnJqR29NSzBSb1d0TXlOcnlTaXlrOXo3dm56eXdtY3YzSlQ0RnVKN05kV2ZLOVpNamU2TFA3cFg?oc=5",
-   "source": "L'Équipe",
-   "date": "2026-10-04T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Alcaraz qualifié en demi-finale à Tokyo après l'abandon de Shapovalov : résultat sportif favorable à la visibilité des athlètes Nike en fin de saison.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "948be117d2ba",
-   "title": "ATP Tokyo 2026 : Carlos Alcaraz souffre encore mais rejoint les demi-finales sur abandon de Shapovalov",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQjdlUzBFVTFkbjFlVGFVdmpESFgwVjNYem5UMVZEcms0emhYbk04ZVZXbm1LWlpXZk9ZSUFsTHc3cHhONWU2ZzBibnAxT09fVlo1VU9SS0p5bGFIdEVDTWtaSDRyZHEwUmFKOUFVN2VjWWs0bTRLRTVhZmFNYnlKZmU3VF9qMF85MEh2bWpsLUVLQXUydVFCMk9hTFV2emRqVGtIWnhWZkpPTWpiUUxuNkt1cDNyWGE0ZlpZWThqY1JFWHgzZEJTazdlVV85S00?oc=5",
-   "source": "Univers Tennis",
-   "date": "2026-10-04T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Alcaraz qualifié en demi-finale à Tokyo sur abandon de Shapovalov, après une victoire difficile : résultat favorable à la visibilité de la marque.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "a47fc33759fc",
-   "title": "Voici tout ce que l'on sait sur la blessure au genou de Sinner : \"C'est inquiétant\"",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkpKempaVVFzNHJIRHMzRW0tZGNMNlhrSGN3Z2NMVTlyOVdreXNmNUdkaGE0ZkxCbVgwT3FKdkV4UmhkM0VGcXFYTU1tLUotVmFyZHlNU05JRVRxRGc0TlJjYmxzUWNWSDhRY0drTUI5LXNPVEVxVmdORTdVT0JwOW0yQWRlRHJoSlJPbTNGZlU5ZmJTZnJfcnR6aGNScnhOcF9oNVpTMHA5dXJFS2VR?oc=5",
-   "source": "Puntodebreak",
-   "date": "2026-10-04T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Sinner blessure",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "blessure"
-   ],
-   "ai": {
-    "r": 3,
-    "impact": "Blessure au genou de Sinner jugée inquiétante : incertitude sur son retour, donc sur l'exposition de la marque Nike en fin de saison et au printemps 2027.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "dcba71a99a16",
-   "title": "Sinner proche du forfait au Six Kings Slam, un remplaçant déjà envisagé",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTlF0dGRYaGV2WGtFN0h4cTNtOVhiaGhQMEhCOFQ4UzR2VmM0NVZienMydzY2d054ZHI1S2pSODRnZ00zUUI0NEtJOTVxYldQb2J1OEk3X19lZTAzbURZS1poMnRWU3hMdjBER2VtZC14OHVDUVNUUmxqbjhCNXhYNW0zSlplcHA5NHow?oc=5",
-   "source": "Tennis Temple",
-   "domain": "fr.tennistemple.com",
-   "date": "2026-10-04T07:00:00Z",
-   "first_seen": "2026-10-19T23:42:58Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "forfait"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Forfait possible de Sinner au Six Kings Slam, remplaçant envisagé : absence de visibilité possible sur un tournoi saoudien, à confirmer.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E3"
-  },
-  {
-   "id": "5e1482ecb5d6",
-   "title": "Sinner on the Brink of Withdrawing from Six Kings Slam as Replacement Candidates Emerge",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVjhJLTA1eTJ5eEctajJyWEx5ZDVQOUU0QmFhb3lsV0ROY3d5LTF5MXJlVDRyWFVMbFZnZWxObnB6OHV3VDVxcGdtbVgwV0JNVUdHRjZnY25ORDA2cGRxSm5vaVpSNEJEMjd5TjVhMG9MaVYtLUpYMFlFNmV1RVZGUkhJUXpJSEM2SUFMWWxEdjM?oc=5",
-   "source": "TennisTemple",
-   "domain": "en.tennistemple.com",
-   "date": "2026-10-04T07:00:00Z",
-   "first_seen": "2026-10-26T07:48:26Z",
-   "axis": "T4",
-   "lang": "en",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "withdraw"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Sinner pourrait déclarer forfait pour le Six Kings Slam, athlète Nike. Une absence réduirait la visibilité de la marque, à confirmer avant tout effet sur les ventes.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E3"
-  },
-  {
-   "id": "ca40b5fd4190",
-   "title": "ATP > Jannik Sinner encore très incertain, Arthur Fils pourrait en profiter",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWTZjUXJlRTRTblpMQkxTUHk0dE0yeUVMMVltUjAtUi1wVVk5VmVXanJJRGVHdnZtMGIzWjFGVXRnVWRGTF9IQ1F2ZjU2Tzhrdk1kTU8yNnQzWXlMTkpJNVZMZG5NTjlUa2o2OTJzLURRbjJ6RmRmMFV0dzZhSWotRXdoS1VEbHFseXlxWUZPSi1paDVHZW05TTB1QnY2bE42UkE?oc=5",
-   "source": "We Love Tennis",
-   "domain": "welovetennis.fr",
-   "date": "2026-10-04T07:00:00Z",
-   "first_seen": "2026-10-28T22:35:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Sinner blessure",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Incertitude sur Sinner pourrait déplacer l'attention vers Arthur Fils ; son équipementier n'est pas précisé, à vérifier avant argumentaire.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-26T23:45:44Z"
+ "ai_updated": "2026-12-27T05:50:17Z"
 }
