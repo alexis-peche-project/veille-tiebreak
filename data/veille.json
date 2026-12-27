@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:16:57Z",
+ "updated": "2026-12-27T18:52:33Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,57 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 10,
-  "feed_errors_last_run": 4,
-  "rejected_last_run": 393
+  "added_last_run": 8,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 398
  },
  "items": [
+  {
+   "id": "63e2cdd8471e",
+   "title": "Six Kings Slam opens in Riyadh as tennis stars set sights on title",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMF9TZ1RUZGRfRVNXMzZCZFhzQ0JVLWtXN0s1VF95UXhRQnZPRDNHYTNZa0VTT3JnbC1WT2xvR3RZQWxySTc0V0tkRjJkSDBHVDlvYU5kMXdISWQ1cE1BVW0tcjloLUxpeEtTZFFHdzdDWjQ3X0RQR3JULWIyLVRNMTRKeXRMTmJLMzVuUmdvTG9PMzI4T0pSV1VpQzZnYkY1bXNDamZKOFZTUQ?oc=5",
+   "source": "Arab News",
+   "domain": "arabnews.com",
+   "date": "2026-12-27T16:12:18Z",
+   "first_seen": "2026-12-27T18:52:33Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Exhibition saoudienne XXL avec des stars du tennis : renforce le poids du PIF dans le calendrier, sans effet direct sur les ventes Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "4c365e06cc70",
+   "title": "ATP > Corrado Barazzutti sur le mystère Jannik Sinner : \"On sait très peu de choses de lui : ses communiqués sont très laconiques, il se contente de dire « à bientôt, merci pour votre soutien », avant de devoir annoncer ses forfaits\"",
+   "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQVkpXUlRLRDJaMXQteTJ4UEpXcWVORTdHTHFLMWdJR0FoTm5TSXBBbEozdE54a2lZOWtTNlpFZVJrRE9wV3BFVE5BRS1leWpfSkdsYVpxbFcyQTJIeVphLXpkc1d0U2FuemJRaXo0V0o0WDBYNzdCLUxPNFo4ZDFHT2JiVFFCTGVlblRTd29sS1ZVX0gybTNPTVdYaXl6RTNDcVZYU0N4UV9JbGZqOHlGS0t4TFU4OEt1N3JFR0Y2ZGhtbHRQT0FONGw0R2RhNmVLNFA4eEtuXzZMcUNkdWcyYnJqTjRWRnNFek1Zb0FJWG5wbjhlZmprSjg5WUNyQ0NlWE1BYnpMZHpuLW9RNXVlemdnZkdyamxzejJHYWRWUnBfNWM2R093VjQ5eHQwNFEtZUE?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-27T14:45:00Z",
+   "first_seen": "2026-12-27T18:52:33Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "forfait"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Forfaits répétés et communication laconique de Sinner, athlète phare de Nike : incertitude sur la demande et sur le discours à tenir en magasin.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "9de539d74407",
    "title": "Six Kings Slam : les paris sportifs non autorisés en France, la Laver Cup validée",
@@ -395,6 +441,28 @@
    }
   },
   {
+   "id": "dffb6622d077",
+   "title": "L'action Shein en baisse de 27 % depuis son introduction en Bourse en septembre",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3YzbVNmaVhwUG9hZVVvTGV3TldhRmUybTdKNFYwSmdzYktHbFR2YVktRlQzcktrMUdZSVVRb0x6UVpYYV9saXVyTFRuaGhlR1JVWEc4TTlwRVZOd1lnRDNsaXhOVDJocWVlZTRUUDNPdERPY085NHBILW1sNm4xWExBdFpSVDBocjY2V1lGbWdOalVIVDZWbUdsaUp1QmgzSEF2MzFjZmNHSUQ0Q3VxY1dJTTF4ODlZdlViMUxmVElCVnZEVl9ZWi1wejg0dFU?oc=5",
+   "source": "FashionUnited",
+   "domain": "fashionunited.fr",
+   "date": "2026-12-25T01:46:21Z",
+   "first_seen": "2026-12-27T18:52:33Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Pas de lien direct avec Nike ; signale la pression sur l'habillement importé d'Asie vendu en ligne, contexte concurrentiel pour le textile.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "bf7a78abee74",
    "title": "ATP > Jannik Sinner inquiète tout le monde : \"Cette blessure ne me semble pas grave, mais plutôt très grave\"",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRDFSUEJxaU9zRF9WODBxMDhTQVVOcHF6dTZLLXhBS25nYW4yR050TGpTVy1nWDFmRk9PSkhjZV9aOVFxYUt0RWk2d01NTUxCNWFhVldzdVRMOVFWN2Rva2ctRFl4Q0g4Z3VFSTNFZ25PdDNidXZwZ3BhaTlOZkRCUDVXeEZWRUd5emFpTFFacTNjRHB3QzRVdEFGbmNIR1NIeFRqYXVxdDliaXpxcER0S3lidEUtQlJkYWFDWE0wZ3hEVVJCUzZHdQ?oc=5",
@@ -646,6 +714,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "d42b6ea77636",
+   "title": "Six Kings Slam: Coup d'envoi de l'exhibition XXL à Riyad ce dimanche !",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc3Y5RFNrVzhpR2toNXhtZ2xkN3QweXdHTFp6bG5DUW4yZ3NTTmtwbjRBek9xb05KbndDcEJFMEl4d3ZfeXVxVFNaWlNheS03V3d1NnJxWmV5ajJQOVRWbXFkZjJaenNFU25CTThvaXNDbG5MY0hjZV9YSzRfN25MNDRwdnBoTFlyY21qVjN6ZDNabklmS2ZsMlEwUHYzSzF5Sjd5QURLeUphSGNTOHZnZNIBsAFBVV95cUxOSTlXRTNteFJpaTVyUlRvaHZsWkhWbUFnOXdtNXgxZ0ZIUVVsNF91N1d3QzVhcndNNmNJTUZTUGZDYjBUWTd6MGtweXhIRHJ4aGlDb19vRnBRdEJTenJKanJpWVRwdjFlSjlLQkpGODIxTVg1cG1sV2hUWWV6Y1JjUkJMMldCWlJ1V1oyNnZqeGFHNWYyU1prLUNzdDRzalpPS0NPaGVvX0JKUTJFYmxkeQ?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-24T08:22:00Z",
+   "first_seen": "2026-12-27T18:52:33Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Exhibition saoudienne XXL à Riyad : visibilité accrue du tennis financé par le PIF, sans effet direct sur l'approvisionnement ou les ventes Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "db51c474ad40",
@@ -1211,6 +1301,28 @@
    "ai": {
     "r": 1,
     "impact": "Remplacement de Fritz au Six Kings Slam de Riyad : pas d'effet direct identifié pour Tie Break, seulement un signal sur le calendrier des exhibitions saoudiennes.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "31a00eb04279",
+   "title": "Brian Schottenheimer has foot and a half out the Cowboys door, but Jerry Jones is trying to do the right thing",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZnhDSTBkLWFZeTV5eS1VTm1BVEtHYlNONllLeWlJTHRnQlVHeVlXMGlJOWRvUWN5X3Z0LUhjaGRKc2tsNTlGSWVsNGJJZ25PME1GVG00UThoakVTc3I1T1VtWVVaWm1mcDdESTVKNlZZY2hKSElWVE8ycnA3UkluM2haOERmOEpWMTFuNmxGOFNkempUV3NieHNZRmNyTTZfV0dIWVk5b08yVDJPYmYtWmR0ODRxeHViZC1PRHV5eXJ2VEdXOFNVVEJmRUtEb0NLWGphdDFiMkU1N0pTUWNPRGJDODZCOGQ0WlA0Zl9SQ09kV1N0QVd3QnRzRdIB-wFBVV95cUxPTXl2S3BheUdSSV8xc1FFRDc0T2dGZzdZQ203WWQ2dTBlZjVSMFppOWI4RUNJZmxXQS1EZUdDRTRWQVpGWHZpWVFndGRzWnQzdUtEQXFad2NFVGZmWGM3bUNkQmJ4TGVmNmJUeURnbkh1NVhkRXRIaEl0U1BMeHdwY0tUWEwzYTlFUTdGU3VRWEJ2THk3TjlfRk9meVRaaUdfNEdwTGFuNzVWdm16ck9BODFGMEJtWVJyMU1lMElCOTFMLUxWN0E0aEU0ZllnejEtelNqVDBsNmg5RkRaRDZaQ0RlM3hlTFkwclBNbDJhcHBIeUpCbjNsV0c3OA?oc=5",
+   "source": "MARCA",
+   "domain": "marca.com",
+   "date": "2026-12-22T20:32:04Z",
+   "first_seen": "2026-12-27T18:52:33Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "Nike boycott",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -2086,6 +2198,29 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E2"
+  },
+  {
+   "id": "2cbd04e40e15",
+   "title": "Un retour au printemps ou seulement fin 2027 ? Sinner, décryptage d'un grand flou",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOHJZbUJIWnlSdlNDZU03YzBLeG5YNmVQaXQ3LWQ3SmhxeVk3MW50THlJOEp3aEZqSFRBRF8tMG83a3ZkUktqZTk4anFqLWJkbTNSY3pGZTU0dmhBWUUyMGk2cGhmNURXT1dPNW5IODVFYjJnb28yOVBMaEVVb190RHlNa2VsZzdvQnl2MGd3X0dUTjdqQ2ZVYjE0NWFqeWxpV29EVGQwdDF2dUdxbWxDb1hTQXgxanRjdm83WTVROG1Mek0yT2xLRHpFLUZGR1E?oc=5",
+   "source": "Eurosport",
+   "domain": "eurosport.fr",
+   "date": "2026-12-21T13:29:00Z",
+   "first_seen": "2026-12-27T18:52:33Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Retour de Sinner au printemps ou fin 2027 incertain : calendrier de la vedette Nike à anticiper pour les opérations et la communication de Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "19576d6b1b3a",
@@ -4644,6 +4779,28 @@
     "r": 0,
     "impact": "",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "fa9edabb46cc",
+   "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lODRONjhINW9FcHpRenZGSE5ZVXU1d0lrd2dxX2ZNY2ltLUxheHdFTVFRSDVGQ0dDbUtERnFoM0MxZ0luVHFwVFA1WFA5Nld2U2NkQ1UzUEpZeUJuMjVqVW5GWUNkLUgweHVLYkNPONIBdEFVX3lxTFBJTlR4bjRNdkVOYmlDQTJPWkc2UEIyTUg3S09IakQ2X0Y1QnYwZHRWSTBiMnZFX1dYMmNXdlBRdlRFdVk0Z3RmeDM0U202ZFJXZjlTR3hVMVN2MmRSSjQ3RHFMdmo2c2tJWVRranZsd3ZaV1Ry?oc=5",
+   "source": "CNBC",
+   "domain": "cnbc.com",
+   "date": "2026-12-17T08:00:00Z",
+   "first_seen": "2026-12-27T18:52:33Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike earnings guidance",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Ventes en baisse sur tous les marchés clés : Nike pourrait resserrer les allocations wholesale et peser sur les conditions offertes à Tie Break.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -7611,6 +7768,30 @@
     "r": 1,
     "impact": "Renouvellement du partenariat Nike avec le marathon de Shanghai jusqu'en 2031. Indicateur lointain de la stratégie sportive de Nike en Asie.",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "3d310f5fffdc",
+   "title": "Boxship tonnage providers continue to hold the upper hand amid vessel shortages",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLU9rbzVfQkx1RWlabWliOXo2dkk3ZXFESkY4bDlrSWtNa01OUHlTMDRnQmFLNmU0a1RGNjAzZDBIUVoxWm84N3RMbWJOZlctTnhDYm9adC1DeHU1V1Nza1Ayc2M4NnZhd3JvcEI3QUhIa083NGtGM190VWdNbEFyOUp2RE1lcDJfSUc3N3RjSWpRX3ZuV3Y1MjgtLUJscVR6VjVPZ091QlJTM1loWVlNdklyemFjSkE?oc=5",
+   "source": "Lloyd's List",
+   "domain": "lloydslist.com",
+   "date": "2026-12-08T11:50:02Z",
+   "first_seen": "2026-12-27T18:52:33Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "shortage"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Capacité porte-conteneurs tendue : fret plus cher et délais plus incertains sur les flux Asie-Europe, ce qui peut peser sur les livraisons Nike.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -33912,185 +34093,7 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "da71a2433d24",
-   "title": "Nike, Inc. : Berenberg désormais pessimiste",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ2tXZkR1VzMyeEY2T01aYVhNQnJid3Y5NTVPb2huenhSU0FNRS1hTVZTdHh4a1A3aTk1SFpaQ0JCN1F0Ny1pdGMxMVBBUjRXTjRMNWd0OUxUWVVXeU5rRmNRUEZuUFRQOW9MWnFQTWUtYVpvMW9BODIySUwxM2QtLWZCVXJfeE9DVzJIS3ZJMWUtbVl3Y2ppYzZKS0RIYThs?oc=5",
-   "source": "Zonebourse Suisse",
-   "domain": "ch.zonebourse.com",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-11-01T23:35:54Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Berenberg adopte une vision pessimiste sur Nike ; signal de pression sur le titre à croiser avec les résultats et la stratégie de distribution du groupe.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "3b0d6edf62bb",
-   "title": "Le Slip Français a profité d'un regain de notoriété après son IPO",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ0ZQVjlvMGRQSDY2cXVvUDhFbDZyUjZPcUhJUU1KelItRjJPeDZQbVNBSHRGUTBnZ2o4YWtZZDNaLVNrTDEzalNCdktIZTBpYm1JZGNxeTV3bGR6eWJWZnhlV2JlY1RpNUEtNzJlMFFlSWY5elFvRzUtbUtNZThHMVZTVGd4T3A2NXdFUWwwbVYydGhLOFBNcXQ1NHJZNk1zb01UU0JpNmZyRmM2QWhvNlQtdWxwVnpjOC1nQ0VKcXE1YzFqcnlYa1hNYnVPbFRKOUo4?oc=5",
-   "source": "Les Echos",
-   "domain": "investir.lesechos.fr",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-11-01T23:35:54Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 0,
-    "impact": "",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "2afe08047e0b",
-   "title": "Nike recule après que S&P a abaissé sa note à « A » et émis une perspective négative en raison d'un redresseme",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNMk5PSTIwbllBNVNFZEhIemNrVEd6dlR4T1J6bHhIMXV6ZUcweUFzVFhLSmNXY0l6NER0NVloVTJmZ0VEc3c4ZWw0QlNnRUVtME42SW9jd2l3ZkJJODk0VF9oRS02NFdNTnZ0OWRrT3dTd1QzTEM0WldHdVg0QVo1dHdqamtzNFdmWVYzV2JlUVhxeEpIVERzZFJwaXlNTmtUVzFCVFhpOWZBN0k0MTdjTG5QTXFEeW9uQUo1RG9CZk1oUGx6OFNGUkRpdVRFRGdwRFJtXzVFeVVJcE1JbXpzdlN4ZXoxY1drTW81RlFrOXMycTIxNWc1WTAwczJCTVYxSXFnTUs1dWdNYVdCTXBuVm1WRll6bWZONDhDWlItNm_SAaYCQVVfeXFMUC1EU1FtOWwtaDllOGN3VHdMVVphbmlSVFA5ZE9RY3NpbjY1ZFdwLXFKdHVYc2ctbzRPeFg0bjRXS2FIcjlpdndHN05hSURLTHVnNFdxZ1BadmZuZG1YRUZ0TGREVENsOXJoZ0xMWmJGUnd1NTRBQmxDdFlENklfU2JiWFpGcVY2LUg0c3RPaGt3S1ZPdUZ2OHFxQ1FIN29mUzhQdFZlRkl4UWRoLXhmb2I1SjlLVWduajZab2dJeHVIbmR5U1ZGZzlfU2VNbzdTV01HZEdzcDZMOHlRandtUVZLanZQenVZU0ZnU0FTVy1jMzVlZkk1Q0pjcnloWDZKMVJZVW1ya0ZnaEVnVG5ZV1VMZENlT3VPRTRudEZFZXAxTC13QW5R?oc=5",
-   "source": "Boursorama",
-   "domain": "boursorama.com",
-   "date": "2026-10-05T14:49:06Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "S&P abaisse la note de Nike à A avec perspective négative à cause d'un redressement : pression financière pouvant influer sur la stratégie wholesale.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "7c7418ddd2ad",
-   "title": "L’analyste de Morgan Stanley sur les résultats trimestriels de Nike",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQODl1VkV2QnhZaGwybmw0bnZqdjZidURGOUpkTlBVMlNidTU3VVVLWkFfYlh3enFYNDNjNzlwNFp2elB5UWt2d3FHUkoyYTVMcGlrSVVocmhKODgweXhpeWJTbF9TLW9SSnI4ZnZRelZVOEx4dVFLOThhVVA5LWNTV0IwbHRVRjRVVzRtbXN4dHFrSjBNSFloWlMzMDhMaXBNNVZXel8xVTlkU0Q2bVZ2eUJ6cHVxckk2Q1Zpd1l5ZFJVNVFlM0p4SQ?oc=5",
-   "source": "Zonebourse",
-   "domain": "zonebourse.com",
-   "date": "2026-10-05T08:09:30Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike résultats trimestriels",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Analyse de Morgan Stanley sur les résultats trimestriels de Nike : indicateur utile pour anticiper les choix de collections et de réassorts.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "2848d77dfaa8",
-   "title": "« La Chine est en train de tuer le commerce mondial ouvert »",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHQzbjRfRTBHdjRZSERwVENjdVZUaHBRX2ozazY1YlFvazNvSDNmam9DM3VMaWdrMkQzcTVOSDBJVnV6TFNJWHhUMFBzN0JIOWRBYTZfeFZ0QkZOc2drX3Y0a3R3Y21xMmRtMHZ0V3lpTU1vb1ZzLU5MTGhiUktudUdGdE5ha3ZjbTh2Ty1RNGx0MGRjclNBZE1WWUFHbzJLRWJicVI1RkxLMFUzcVlsTA?oc=5",
-   "source": "Le Grand Continent",
-   "date": "2026-10-05T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E2",
-   "lang": "fr",
-   "query": "guerre commerciale États-Unis Union européenne textile",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Tribune sur la Chine et le commerce mondial ouvert : contexte de tension qui peut peser sur les coûts et la fiabilité des chaînes d'approvisionnement asiatiques.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E1"
-  },
-  {
-   "id": "3d7737dcdc2b",
-   "title": "CNBC's The China Connection newsletter: Starbucks enters Xinjiang in calculated geopolitical risk",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNEVJWkd3eGNsWEpIRmFSSDhYcnpfRHZnX3JqWjZyWGhGTmlJY0NWakJYQ2w2Sm5tVEp0Wndnckp6V0FLVGc0T0oxdUJ4NEtFVmlUbGpHQWlDOWo3T3BSa0dKME1ramNqdDJ5OW14T0s1U01yY3ByR3haVUZWVXN2WHc0bE5maXVCelowVk1oZVdSTHJiWVlFSjBFYzM?oc=5",
-   "source": "CNBC",
-   "date": "2026-10-05T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E2",
-   "lang": "en",
-   "query": "Xinjiang cotton brands",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 4,
-   "signals": [
-    "xinjiang"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Starbucks s'implante au Xinjiang malgré les risques : signal d'une pression sur les marques occidentales présentes en Chine, dont Nike, sur leur image et leur sourcing.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "3e499ff02226",
-   "title": "La grande tâche en suspens d'Alcaraz après son retour de blessure",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZTZhSG96VlJyeDZ2cHZLX3VnR25nZ0VPaGtjcnBkSkR0QkZ5XzlGX3oxNHRwMUo3MjN3eE04TGtyR3Z4Ynkxd1JFZzd4YmtjVnppS0ZkeTlQZG5oN0p3NWdldTR5MnBFbjZPVVptaFhoSTJtU2dDM3U4NG5LSTY3a1pIQXdMZ2ZBZWpDbkh6eThfQVVQS1BWd0RwaGEwa3M?oc=5",
-   "source": "Puntodebreak",
-   "date": "2026-10-05T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "blessure"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Alcaraz de retour de blessure avec un objectif encore ouvert : performance d'un athlète Nike susceptible de soutenir la demande en produits de la marque.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "81834f6d2478",
-   "title": "Great migration of LIV Golf players has begun",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU1lGVmlydkhZT25MRnJlTGI1c1FKR2xJSWZSSDZrb2NYaFpqR3JmYmE0cU51b3dOSURJMEhfTG5zQW44WFNSQldNSk1MVHdIRE16UFRVeUt4cWM5czA5SG9YZ3c5VmZ5V1dUdmFqUllpYTNXUHRkSHRUTFZMbzZnbkNMeldmZFNCbklpT0RPY1M0ZklvTzRoZ2FwN0RpRWhZTnc?oc=5",
-   "source": "Tennis World USA",
-   "domain": "tennisworldusa.org",
-   "date": "2026-10-05T07:00:00Z",
-   "first_seen": "2026-10-16T09:24:30Z",
-   "axis": "E3",
-   "lang": "en",
-   "query": "Saudi Arabia tennis PIF",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Migration des joueurs de LIV Golf en cours : mouvement de capitaux sportifs lointain du tennis, mais révélateur de la recomposition du sport de haut niveau.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-27T13:22:37Z"
+ "ai_updated": "2026-12-27T18:57:33Z"
 }
