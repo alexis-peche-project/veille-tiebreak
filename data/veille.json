@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:52:33Z",
+ "updated": "2026-12-27T23:54:47Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,99 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 8,
-  "feed_errors_last_run": 2,
-  "rejected_last_run": 398
+  "added_last_run": 7,
+  "feed_errors_last_run": 1,
+  "rejected_last_run": 416
  },
  "items": [
+  {
+   "id": "12854fa29ce9",
+   "title": "Alexander Zverev et Lorenzo Musetti qualifiés en demi-finales du Six Kings Slam",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQk5FcUk2MTlQYmNxQnZyUWhXZW43V2J5N1BOOTJFOUFOSHFEa2JtTWx3TFBSSWNNUTdLcGJ4VktoelM1cUZoVS0zZENLWmk3V3hkemFWTDFYajI2T0hVaVRKSmJqQmtKdFI1Vmpqb3hQYnF4VURRcFV6Y3ZfNHhRU0dKLWt1am9kdmdOVHc4MkFIeFFrM3dhbjV0Q1VGbG0tem1nUDRNbWJZeXpocUJVdG42bzRnQmt1MFF5amtuRjJaRndNSXR3?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-12-27T22:29:57Z",
+   "first_seen": "2026-12-27T23:54:47Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Tournoi d'exhibition saoudien : contexte du sport power, sans lien avec Nike dans le titre. Pas d'effet direct sur Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "30d1291809c3",
+   "title": "Six Kings Slam : Alexander Zverev rejoint Novak Djokovic, Lorenzo Musetti défiera Carlos Alcaraz,",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQW1NSFpfVzhKOUlwYmRGaWZCWFZYdXZJOFZMcm9NbjhOOEpKek42cWJwU2YzaEpoaWw4WWFHWm94THR2UzNlSDdOMWJCdVNSbzlUOHRYN3FaSTB4ekt4eDhyTGVrdVZpeWtQXzVuN0dMbGlZYkU3ZndVWk5TSUxSUzlsQjZHTjRxMTQ1MkNZSUxnc0hwNzYzc1BDbndYSlhDRlBlVjZ0dVJwUQ?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-12-27T21:14:40Z",
+   "first_seen": "2026-12-27T23:54:47Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Tournoi d'exhibition saoudien : contexte du sport power, sans lien avec Nike dans le titre. Pas d'effet direct sur Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "8fb512451f52",
+   "title": "Late call-up Musetti saves a set point, beats Medvedev and sets up Six Kings Slam semi-final with Alcaraz",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRkg5OGJ1aFBVdUhEajFMTkIwUUtBMXVvZFM1VUoyRmU2bVFLbmNhandmRGxkYXJKU1lPSHBmQkJFYW9ZVTc2RTE3WlJWT3RKUEtfZUJQVjRtd3VxbHlnTUdzZmk3SUpsX2ZYRnVOVWd4d0Rrb2tnQWtSTl9XRnlnbmdFOGRCaWRBc2I1RzkwcjlZSzl1Unl1NUdNUXY0ZjZpcDdONjZwSl8wcFFyQ1NuT0U0QlJ4S2FraWRXQW0tdGNJdmgwd094Ql9TS0lNVi1PNlJlXzdPR0R2a01NUm8xTEpWYw?oc=5",
+   "source": "Tennis Majors",
+   "domain": "tennismajors.com",
+   "date": "2026-12-27T19:46:30Z",
+   "first_seen": "2026-12-27T23:54:47Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Tournoi d'exhibition saoudien : contexte du sport power, sans lien avec Nike dans le titre. Pas d'effet direct sur Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "1dee0fdcfb13",
+   "title": "Six Kings Slam : Musetti domine Medvedev après un premier set très accroché",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW5kckwwVDhLXzNhcG1Ddy16Zjh4RlBsXzNPeTk3NUFGYno0Ym9wRW0yVG1sQ1ByUm9qcUV5d3FpU2pGZHRTb1FNT0FVZm1vUHJKVzVUZWhIWmhXOU43eEo1dGNZb2lSZEo0Vkl6emNlMHFjd3RhclJtbXUwbUp3RldGakt1T3ZZemtZSXh6cw?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-27T19:00:42Z",
+   "first_seen": "2026-12-27T23:54:47Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Tournoi d'exhibition saoudien : contexte du sport power, sans lien avec Nike dans le titre. Pas d'effet direct sur Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "63e2cdd8471e",
    "title": "Six Kings Slam opens in Riyadh as tennis stars set sights on title",
@@ -56,6 +144,28 @@
     "r": 2,
     "impact": "Forfaits répétés et communication laconique de Sinner, athlète phare de Nike : incertitude sur la demande et sur le discours à tenir en magasin.",
     "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "77dedc87ffd2",
+   "title": "Carlos Alcaraz and Novak Djokovic discover their paths to the Six Kings Slam final",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZDQwWVRwc1FJRVhSMURGOVZ5aDdncmtMTzM0QzViNUxNdHhheTNxQ05WUnRXbFU0QVduMklWa2stWl85NUMtNm9HNHdmc2tBNnFWYkhCNndtQjI2NkwwenV1RjVyU2Z4TXRsak9JR0RpUnNfak9JQktubmVXeEt2M3NVYUxVU2NjV0xZdG1jLWFuaFhuRmFzUnAxTzd5MWdkQTRSVVlqRURBWWdlcEZ5REVYWTZPazZ4X21KWHJFYTV4cjZFSXpCTDJpMXYzb05zOFBjMWpLclZMdUExa1ItbWJR?oc=5",
+   "source": "Tennis World USA",
+   "domain": "tennisworldusa.org",
+   "date": "2026-12-27T12:30:36Z",
+   "first_seen": "2026-12-27T23:54:47Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Tournoi d'exhibition saoudien : contexte du sport power, sans lien avec Nike dans le titre. Pas d'effet direct sur Tie Break.",
+    "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
   },
@@ -8254,6 +8364,31 @@
    }
   },
   {
+   "id": "5daf56ba1cd2",
+   "title": "Lorenzo Musetti après son année 2026 remplie de blessures et de doutes : \"J'ai frôlé la dépression\"",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMWRHbU94WkdyTWY2cy1EamZ0UmlYeEc3QnVER09hRGtFRHUxMjV6anN5Q1YteDlEVVNhUW9DT1NaOGdSSko5aTZ1dGV0NHJVcjQ0UG9vSTFRSFRHOWJRdURyVzV2dGRXNXVmTUpGM2tzeE5iNG51S3I0dW1SR0YyN1VTZVVVY0hnUjlKckFZenRNbGp3Tnh1enFIM3gyWWt1RUdONmFSZ1NNNlN6WGplRFFPYkliZl9icUVDVm5naHhMN0psRTNIN2dwYWFJRjAtWUVXQnFHeWwxZEtTTDlaWEUyc0k?oc=5",
+   "source": "Eurosport",
+   "domain": "eurosport.fr",
+   "date": "2026-12-07T08:00:00Z",
+   "first_seen": "2026-12-27T23:54:47Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Blessures et doutes d'un joueur : utile seulement si ce joueur est sous contrat Nike, ce que le titre ne précise pas.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
    "id": "f268430afefe",
    "title": "Wimbledon: Jannik Sinner a obtenu des réponses positives après ses examens",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU21NOVdULUFwVUZBTnNzTEZTMFFDNThYYnFFMmdsN3FnVno5SmdzZ1pYd0J5VHkxX2RzYlhJWGtzb2ZYSG9lc0kyZE9FZDZ6YWw5RnllV2JMZ3E3QmM3N05VR1Q1aVdTaFE0c25mQW5STU1GWHV1WG53MVJrekJfYUotRGdBbnJDbEMyd1FMWXB3MFZmYmgzaWgxRUNnSlBuc05Yb1JVTk1aekZya1NxZUJhTy1SRUh40gG4AUFVX3lxTE04eTdhb05jcHpRNmNGMVlfNkotWnYzSzltOUdmR3JOX3ZKejRjV2hOY1FGWldIVkNsRkpVTXJqbWg0VmVYdFdfWExfV0RuX0dHZHN6RnduSVAwYmRNbFl1Sl93VHJxZWhyTExZekdldUNmbFY1ZEZhVlU0VVVtc3lOUXBNUDNicUplLTEzcWw5R05fODAwVjNMU05BRy04ZklicTlPenFySnVnNU9UNkowRzdHX21KaFI?oc=5",
@@ -9788,6 +9923,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "1712c19a5279",
+   "title": "Tennis de table. Coupe du monde mixte : l’équipe de France écarte le Brésil et conserve son invincibilité avant de retrouver la Chine",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNcEpuZktoSE5jWURObFVkdVNpdGh3NXM5cWstOU5nTlhVMnB5T3k3bUp1V0Nia2Z1QlNXZV82aW9YYThKdDJhalVmd1RRNjlNdnh1eGJPbVVqcFk0cmlLRnU3eXBsajg0Y3VmOHBTTTIydVFJSFBlTXpmVFBYTDBVZXJyZEJhQTdxWXBuUmxwUWNaMFBQN0doazRodWFHZFRmM2ExZnJQSWhuRWtHd0VTS01HWWZpUFZ2YUdmUGEwVXl5emJfMUlwOHQtdnJveEJnTHk0NWw0cGJVS3EyVDV2bFRDUlhiTlpZTHBoX3BqQ3dEQkc0d1ppU212V0tNR2F2MVJ4TEhsMDhHYU1fbGNyaEhKN2hDR2JGMTc2NEZ0WFZpS0FlOVQ4RGQxa1FXMVZua3RHWnJaREc1ejgz?oc=5",
+   "source": "Ouest-France",
+   "domain": "ouest-france.fr",
+   "date": "2026-12-01T08:00:00Z",
+   "first_seen": "2026-12-27T23:54:47Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "1112d5dab138",
@@ -33932,168 +34089,7 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "f53e90407f5b",
-   "title": "Tennis : Carlos Alcaraz remporte à Tokyo son premier tournoi depuis son retour de blessure",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVU14dmlFb1JlcHhJRzZSalRqSDdwOGY2bWtMQkx6U1pqamhZMFd1cVZwQ3lSV2lBUl9Edk1CY0dQaklkbTlRNnp5TTg0NE5yamhRaGtJVjZIN1hVcUp5WkNwZUZkV1FWdEQ3VDhLa01LXzc5emRyOXctZElFMF9iT2pwQmpiRFNjZ2NDQXZPSkNzVXkyRC01MFZkbHN5ZWVUUXB4Rm1Bc3F3OWtrUFVyUkxxZlZNVGJYRnpieE5ySGc4MUhPV0liLWI1WQ?oc=5",
-   "source": "Sud Ouest",
-   "domain": "sudouest.fr",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-10-26T07:48:26Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 4,
-   "signals": [
-    "blessure"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Le retour de blessure d'Alcaraz par un titre à Tokyo renforce la visibilité d'un athlète Nike, soutenant la demande pour les modèles associés en magasin.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "a7b672df17e4",
-   "title": "Forfait pour le très lucratif Six Kings Slam, Jannik Sinner remplacé par... le 17e mondial Learner Tien",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYWN2eWl2OTFZd2s1ZXJqdVBzWU8xWEVPNnVEMnMxMVdaNl9ZVWFqVHU3TEV4eXF4b3dKRldQeklpSWtmQll5QU1XOFNvUFBTS2FsaF9lN0FVa19pdmVqaExELWxkS2FyZFQ0cExGcXo5aFZHdl81QkhIdWdGakpDQ3dJNUhuWk9aY3ZaWnFreE9JYlBuNnE0MXppWkVfMVZVVjd5aURQOXJBYzZDX2dxZWNNMVR5VnRna1lveWU5cWlvUTc5emxrdmhSYnZ2MTYzRzRtc0hyQ1g2LVdmQ3JzYjlB?oc=5",
-   "source": "L'Équipe",
-   "domain": "lequipe.fr",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-10-28T01:22:26Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 4,
-   "signals": [
-    "forfait"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Forfait de Sinner à un tournoi saoudien très lucratif : visibilité de Nike réduite sur cet événement, impact direct limité sur les ventes du magasin.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "81ef5e922aab",
-   "title": "Jannik Sinner : \"Avec les docteurs, nous avons pris la décision de mettre fin à ma saison 2026\"",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTXl0aDZIX3pYVzQzd04tQTYyVFBYQVlaOXFRMWNSbUwtUlRnRkhpMlNwWlR2eFNCZlY4Yzd1ZmFBelRZRVZPSW8xZkc3Y3U1U05ySmJ4SkdNX1BmRmhmYnY2ZUp5Nkk5QTNvazlsVi14RDVVSVJEMERKekRHQWstUHJ5elFtM010V0pXLW5jN1k3VlJQaHFKWmhVeXBEbXJOdm5jckF6cUU5OWlvTGFfSEpxeWxrbEVtVjI5T2JqUWRwTDFsQ056ZnVISGV6RXQxRUJuWkl1dUpsQW9YR2FV?oc=5",
-   "source": "Eurosport",
-   "domain": "eurosport.fr",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-10-28T01:22:26Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Sinner blessure",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Fin anticipée de saison pour Sinner, principal ambassadeur Nike : moins de visibilité et de demande pour la gamme jusqu'à début 2027.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "d5d4a00f623d",
-   "title": "Sergio Garcia receives official exit from LIV as golf tour lands increased funding",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTXdEVzRObTlWVVlQRFhLT1hnNWJGLUozX21MODFMd2lRNDYyMm5iYzMtWlFXa0ZiS29BTFV4bU5YTlZ1V0RGUTV6R0pER2Y3TEZKejFkcEs3REo4aVNMRzM0Qkx4c2s5M0g2STV1ZjZGbmFDZkczcjhVVXpZTkExbzUweHV4Y0V4MjE0Q0dJejVoZkhF?oc=5",
-   "source": "The New York Times",
-   "domain": "nytimes.com",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-10-28T16:38:05Z",
-   "axis": "E3",
-   "lang": "en",
-   "query": "Saudi Arabia tennis PIF",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Départ officiel de Sergio Garcia de LIV, tournoi financé par l'Arabie saoudite, avec financement accru : golf et non tennis, contexte lointain sur le sport-power saoudien.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "75c3e0ca5f83",
-   "title": "Nike Cortez : Voici la paire qui va sublimer toutes vos tenues d’automne",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPalJpaDlTb0xhUnpLM3FLYnllRTcxenRjR0NyVURWRWRPN1JoZU5FOEdCVllWV1dmZ2ZnZV9SYm9xUlZ4VVVzZ3NTT0szRXpZLS1xbEM4aTI2dWtVN0VoVXZrTkV6Y0s2YV90ZjRlVnFzOFR2bkNlbEVoYW5vVUFTRkZ3TDJSLV9sMkJvcmNGUVU5NnZ5SlRUUnU4OWtraTBUVE1NRGF4WFdwWHM4b2VJRlFzc3p3UGpLanNiUlNGTWJnNDA?oc=5",
-   "source": "20 Minutes",
-   "domain": "20minutes.fr",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-10-29T19:38:37Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Mise en avant grand public d'un modèle lifestyle Nike : effet possible sur la demande en chaussures non techniques, sans enjeu géopolitique direct.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E1"
-  },
-  {
-   "id": "794f2d2a57fc",
-   "title": "Sinner forfait, Zverev futur numéro 1, Alcaraz de retour et Djokovic éternel: le mardi fou du tennis masculin",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOalFCM0dFTF8wVWRFX08xU0Q4UXF4V0NMRVp3Tjc1bms0QlREb1hEYjhIOVdrNGUxczh1cENqd2FyZTVfbDhGdEFQRmVqUmZhamlhc0JzeXdfZ0w5b2Y4YWlmdXN4azEyc3VTSEszWnFEUmthdS1hMndZNkpKbDd2OUFQMl8zNFFWd2lKR2h2LVZfZ2tRbnc0VGdFYjZsbDRra2UxeUE2Tllab1BiUW1xX2k5NjNrV3B3ODJZbC1JUEx3em1wSHlOSElTekpSUmpBNG1aQ0RSS1dxQQ?oc=5",
-   "source": "Le Temps",
-   "domain": "letemps.ch",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-10-29T19:38:37Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 4,
-   "signals": [
-    "forfait"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Forfait de Sinner et retour d'Alcaraz modifient l'affiche masculine, ce qui peut influer sur l'attention médiatique et la demande en produits Nike du tennis.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "37d6d9c04225",
-   "title": "Quessoy. Le Tennis-club quessoyais voit ses effectifs augmenter",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVzItU2VnbGNld1A1TjhGUFR6aTFsWjhUdW1zalVZT3VHR0hSaERBUFF1NXVSXzdTYzNvX25jalJYT3ZtSGVNZl90YlR5WFpJOElWb1BDTmlSZDZUTVJEdk1lX0w2RUs5WjNJaVZwZWljV3hHSzZSbzJyTzNiWFNBaUtDODY1amd4T29mdGZ5cFFOV2Z4QUJZRUxfWUowcTVHWGJRem1zZG8wZHF2aS14ekxRRmRfZjVfV2dHTDczSkFuV0k2a051cjF6a2plc2RIR0pPLXdUTTRac1dfaTRFdktvZ0g?oc=5",
-   "source": "Ouest-France",
-   "domain": "ouest-france.fr",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-10-29T19:38:37Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "marché du tennis France",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Hausse des effectifs d'un club breton : indice modeste d'une dynamique de la pratique en France, potentiellement favorable à la demande en équipement.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-27T18:57:33Z"
+ "ai_updated": "2026-12-27T23:58:47Z"
 }
