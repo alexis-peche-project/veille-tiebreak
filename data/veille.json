@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:54:47Z",
+ "updated": "2026-12-28T06:34:01Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,8 +8,8 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 7,
-  "feed_errors_last_run": 1,
+  "added_last_run": 5,
+  "feed_errors_last_run": 2,
   "rejected_last_run": 416
  },
  "items": [
@@ -31,6 +31,28 @@
    "ai": {
     "r": 1,
     "impact": "Tournoi d'exhibition saoudien : contexte du sport power, sans lien avec Nike dans le titre. Pas d'effet direct sur Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "f69151bc323d",
+   "title": "Zverev beats Ruud and sets up Six Kings Slam semi-final with Djokovic",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTEhLVDJXMmV4d1pGeUtYSWMwV0trV1ZiSUptalFmU2d2dWJFamNFenpEaWxGai1wSmV3aENUc3EzTkw1ZmRBaU5Wby02Y2xrWFNkVFNzRXMyRzlBRkNqemJMbHBFRVM0NDg4V3BlZy0zWEhSNFlQSWhMNHQzb2dBdHJwWEZFTThJS1Z5YjYzSExxOHJrbTVLZkRpc25JVXRaSERiNTR5MFJEc1VHVjlBMUR2Zmk?oc=5",
+   "source": "Tennis Majors",
+   "domain": "tennismajors.com",
+   "date": "2026-12-27T21:28:42Z",
+   "first_seen": "2026-12-28T06:34:01Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Exhibition soutenue par le PIF saoudien, sans lien direct avec Nike ni avec les ventes de Tie Break ; contexte à suivre pour le sport-power saoudien.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -97,6 +119,28 @@
    "ai": {
     "r": 1,
     "impact": "Tournoi d'exhibition saoudien : contexte du sport power, sans lien avec Nike dans le titre. Pas d'effet direct sur Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "7ac395630834",
+   "title": "Six Kings Slam : Netflix diffuse Medvedev-Musetti avec 6 minutes de décalage",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON0Fpdm9KQ0Z4VHJZd3RLMkd5RGU1MXVqd2hjWHQtZ25PQVAtd1VFaEhIQ0ROUzkwMVZVYllfQUxtYlZHWUVIVjJOaV82VDF1WlBLaFBES0hGM1RvWmZoQnJ5RzYtUHVJMmJCdl9NaUxCY2hNVUR0RHd2cmFxU0N5Nk5NSE9kOUd0RnQ3cFlUNA?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-27T18:05:02Z",
+   "first_seen": "2026-12-28T06:34:01Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Diffusion Netflix d'une exhibition saoudienne ; pas de lien direct avec Nike ni avec l'activité de Tie Break, simple contexte du tennis spectacle.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -2446,6 +2490,28 @@
    }
   },
   {
+   "id": "51ded6e0212a",
+   "title": "Sinner et la vérité sur son retour : ne revient-il pas avant 2028 ?",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZVlpS1pkVDNiMDR3TEgyZThleW1UNHZmVjN5a1BwQmZYVDk1Rk5tdWF1ZzdzQjU4SDhweXp1MEhUNG5NSk1sQ2Q0bnZxSWJpbGM2MTVHWFZIdWtNUUtYWTZheV9yUDA2UnBOUURjYzN4dlVUMG1tUDR6WjR1WVBraWpVcGp3NkIzcFJzTzFDN2s4Z1VhWkhfNmVvNmY3dkZnRERDVEx3?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-12-21T08:46:01Z",
+   "first_seen": "2026-12-28T06:34:01Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Un retour de Sinner, joueur Nike phare, repoussé changerait la visibilité de la marque et l'attractivité des tenues en magasin à court terme.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "e3bf5775f50e",
    "title": "Nike plans hiring freeze, travel cuts amid weak sales",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeklmS0N2bHZtOXgycTZ0ckZocVItd25ON3d3ZHhvTV9YMEY1c0RMUzR0QVRYMGRxY1VwdFVROG9xczd1ZzVEaGV5VzdfNF9LeWxBWWZBTzRiYzdmV3k3NTQxTlpwdDNMa1JlUWxsNEg0aTVIb21uQUkzTHJBN2dVUXFwOUxwSmRGcEUtX3JPVkFUbkVDUGRKanZwcGFya29WeU9aWE83XzhwZw?oc=5",
@@ -2785,6 +2851,29 @@
    "ai": {
     "r": 1,
     "impact": "Rétrospective historique sur Nadal, ancien athlète Nike ; utilisable comme contenu de communication en magasin, sans effet commercial immédiat.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "d6ed87e92f10",
+   "title": "Bien entouré pour ses adieux : Wawrinka, un dernier revers et puis s'en va",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPalpFRnpBUnV0NUZDRkZpMi1vamxfMzV2ZkN3QWphVnQ3UkFxbUhkTThYOWVfS1hUMXpGekZFOHl4U05oMWE1WkdUT3VHSXFTb2FYT1o5cnRsVEhWa2E5YWRMZkJhU1ZZbmtiS3RyWW1obE1rdlJMSHpoZWN5ZG9JeDg3ajEzY1JUUWZ5ZS1QYXZyc3hNSmlaMGdHemh5V1lLQm1VT05tcEw5WXBYVGlLTFdzWWNUbUhlZWE3R3FZTG9Ld1JEclk1VUtlRQ?oc=5",
+   "source": "Eurosport",
+   "domain": "eurosport.fr",
+   "date": "2026-12-19T23:19:00Z",
+   "first_seen": "2026-12-28T06:34:01Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Retraite de Wawrinka, sans lien direct établi avec Nike ; peut peser sur l'audience du tennis en fin de saison, effet indirect pour Tie Break.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    },
@@ -4913,6 +5002,31 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "01ddf8d794ad",
+   "title": "\"L'intéressement a pu atteindre plus de 30.000 euros pour un seul bénéficiaire\": pour dénoncer un partage inégal des bénéfices, les salariés français de Nike choisissent trois grosses journées d'achats de Noël pour faire grève",
+   "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPcWpSUV82R3BNMVFwTXJia1NsclhGakNuaENGdDRsTXIwSkVqY1J0MDRwTFlHZk1TSU9iM09ZZmxjVGpURXVDWEFoQnN2R0k2WVhQdmVsaDJrcVVxaURtRU4yRURmZXZEMmNyUkdkSzBmVENLWkRVdmctcVl6Y2haM1R4elZQb1gySWpWWHJXNDRVX0NsbGtRMUV4bGtFeVREWDZnamIzWG5LemJNNU9GZ2VjdWtjTUZGZXQzYkFBRXVSQXl2VzZRTm02VVhUS3IzV0lQbnZkcmVvaXdQQTdLZDVDcjJEWktIOFdjdzFmR0c5Ry1CZkU2ellIZXZ3NmJhMmJnVFhhYWwzck5MSVNlVU1PZkF4QS15X0lzSEQtd1RJdC1DdUpDS1lqTU5nY1NyajNDbWYwcV94TnhMNmFhLWZyeldfOThxck1KbVhsUktNM2xHSW5UWXE3OU5qTm5IQlBfTVpSNkJJWlFUS1Q5bk14Xy1IN1BSWDhHVjRmcmJtbGw2WFp0Ymh3aHFzMnJEU29KUmpPYW5YUQ?oc=5",
+   "source": "BFM",
+   "domain": "bfmtv.com",
+   "date": "2026-12-17T08:00:00Z",
+   "first_seen": "2026-12-28T06:34:01Z",
+   "axis": "E2",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "grève"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Grève des salariés Nike France pendant les journées de Noël pourrait perturber le service et les relations avec la filiale, en pleine période de vente.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
   },
   {
    "id": "ba5cddd4e48f",
@@ -33971,125 +34085,7 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "db995512356a",
-   "title": "ATP - Blessure: Jannik Sinner : «Je dois penser à ma carrière sur le long terme»",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdXRqdnJFLWF5ajR2aGxtazBzMHJKOWdmNnpMa08ydlpyWGNDYkdfQ3dGamJKX0hjeV9FdEc1SkFzdUtiZnJRTWJuZGc3cnlSNXhvX3I3VXBDc3pJN3ZkSkFCY094TERVRUcxV1ZZRTRrMHZaWDJPTWZzV1F5TmlDbTk3bmphanZIVEdMa3FPSHZLMnIxNmZ6N24wRUV4UnlxUUFjT2E4blpxcG9sRzdpRGxxM091bG9T0gG4AUFVX3lxTE1fVHQwQ0RSWS12R2trRWluY0wzbm9UZUJDOW9mQVVxcVZqdTl4UW9WdEFCY09naGVTeUN1eGl1WnNFZi04ZUdUTVlobXlWLTVVdFNnYUZOb2M5MTQ2bERFaWFBTmlCR2ZNbl9NWmQyTEJRVzVuZ045WENkaVpJRzdvaE51VHVOaVRXLVNQUGF2SHMzSzNPWEZTQVJDQkVWS0t1dFg2R2h5Y3lQSHNaQndhczZCS21FNGI?oc=5",
-   "source": "Tennis Actu",
-   "domain": "tennisactu.net",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-10-18T04:34:45Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Sinner blessure",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "blessure"
-   ],
-   "ai": {
-    "r": 3,
-    "impact": "Blessure de Jannik Sinner, athlète Nike phare : visibilité et ventes de produits associés pourraient baisser, avec un risque sur le calendrier des ventes saisonnières.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "93c561054062",
-   "title": "ATP Tokyo : Carlos Alcaraz bat Jiri Lehecka et remporte son premier tournoi depuis son retour de blessure",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcmd4dzl2NTR3OW1qNUd1NnIyZUlSZzh1YTBqV2JSSEFJV213dDVMZkJzcFZibGotbDA0WDJYOHYySkkzTHBITTFZY1VkcW9PZllGTmFjaUFRWWZDMHQ1d0R1bGxBSWF2QkpTNjBtQTNGTHFNa210SmhkT0swakJwV3VkRVIwUVJzZGprdDJlcXdkeDF0ck1xUncwTEV6VEZoaWFTX1cxeTVOaTZjMmo5WmdrSV9WVnkwUENoNHZkNmpBbHFyU1Jr?oc=5",
-   "source": "Le Soir",
-   "domain": "lesoir.be",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-10-19T23:42:58Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 4,
-   "signals": [
-    "blessure"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Premier titre d'Alcaraz depuis son retour de blessure : regain de visibilité pour un ambassadeur Nike, soutien potentiel à la demande produits.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "d4a027c473d9",
-   "title": "Alcaraz après son titre à Tokyo : « C’est spécial après ma blessure »",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcU1VdWtuaE0zTWJhTUhLQ2FOX3FnZGZwMm5NakNGcVB0Und1OHQyaXhjTGxueGJnY0N0RWl4THY4MGs0Q0ZwYWpCcjZ0ZzJHelNwRkNBaWJnZ0s4YkxQelUxNTQyeGVoNjBGS25KUXEyN2kxRXRPSXAzSTZCSTc3NVVoUTEzMURGdlV1ek92eFhVZw?oc=5",
-   "source": "Tennis Temple",
-   "domain": "fr.tennistemple.com",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-10-22T17:10:59Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "blessure"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Titre d'Alcaraz à Tokyo après blessure : performance positive d'un athlète Nike, susceptible de soutenir la demande en produits tennis Nike.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "825c6eeadeed",
-   "title": "Tennis. « Je dois penser à la pérennité de ma carrière » : le n° 1 mondial Jannik Sinner met un terme à sa saison",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQNXZpTThUM2k0S2NOZV94NmNTaC1rTGV5WTJUM2Q3S1NzbGY1QkpleHM1eUhHOHJPZU5ualZnOEJYVHhqRk5CYnE5LTgyby0zb2JmYkJ3WUxUXzlHTml0OEdlelR3Y1hLOVlZSkZnTHF2aTlBZHQ1YjYzSXBCeU5ZQ3dNVjgyRWxiV1BZcjNEeXNlR0JxYTVrYTNTNnNMNnNJTlV1aGV0WG8zbWFlbVVhSzdGMzBpTU0xaVJYQk1FSmtwcjU1YWxfMTV3UGpSakxZNmZqRnFjZWxuUmtzRDFibXQ2V0RRVXJHbUtLNEtHa2Q2aGxZSW1VMUdNTFZuWjFEeXhkeFZaVzR5Ui1pbzFheQ?oc=5",
-   "source": "Ouest-France",
-   "domain": "ouest-france.fr",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-10-24T18:47:44Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Sinner blessure",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Sinner, n°1 mondial et athlète Nike, stoppe sa saison : visibilité réduite pour la marque et possible recul de la demande en fin d'année.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "601794246b70",
-   "title": "Tennis : le n°1 mondial Jannik Sinner annonce la fin de sa saison à cause d’une blessure au genou",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPa3BLLXNKZFJUWjM0TmJ6ektBVGFnYmV2dVY3UGxPbUtZTk12Qkh2V2hELUpHMnJ4TF8xa25Db05vQWl5WURUc2l3cXF2ZDY1dmZucHNkM2NpS01sUXBKMWplOGhCb0pTOS0wN2ZvOEpuNmQzU0xMQ2J3bkxJTTF2YTFKMjlaMHRobVpNdFoxMnROcTBaSXJCVE5VRWhTMnhWbGZzRWN2RnV3ZG9acVhZMUU5MFBxTml3YVJrS0VtcWNfakk4UDFCTXp6ZFlVM2ZMd05zVFVkQVAzel9ZbHc?oc=5",
-   "source": "Sud Ouest",
-   "domain": "sudouest.fr",
-   "date": "2026-10-06T07:00:00Z",
-   "first_seen": "2026-10-24T18:47:44Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Sinner blessure",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 4,
-   "signals": [
-    "blessure"
-   ],
-   "ai": {
-    "r": 3,
-    "impact": "Blessure au genou confirmée comme cause de l'arrêt de Sinner, athlète Nike : visibilité réduite et possible recul de la demande en fin d'année.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-27T23:58:47Z"
+ "ai_updated": "2026-12-28T06:38:37Z"
 }
