@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:57:43Z",
+ "updated": "2026-12-29T12:33:35Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,217 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 13,
-  "feed_errors_last_run": 2,
-  "rejected_last_run": 431
+  "added_last_run": 18,
+  "feed_errors_last_run": 0,
+  "rejected_last_run": 467
  },
  "items": [
+  {
+   "id": "70496abfc303",
+   "title": "Djokovic : \"S'il vous plaît, arrêtez ce débat, Zverev est n°1 mondial pour une raison\"",
+   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxObTdtT2VzanEyVlNUdFFILVZJeXVPb2RIbzVrRHk0SzJDd2c0SWpBU0syRzRmSzdBMGhYMm5wQ3ktVnQwTFd1LVhmenNuT0VVSWJmZjFGaW5OSWpWQXRZdVIyVllRcEZXUmxEVjdSaVpEdEJmUE1LTWhoRF9PLW1uZ29HMTJ6cXJRcTdNOXBlYng0UlhqY1B6Y01ITGlkdE0tckdsb3FrQ3g5UVpUc3FHOExneXlVNHVBOUVEbzd3NHlXM0lHYWQ3eGJMbFVjRTk1aS1Oa1JWZnQtczJxdXh4N2FYa2d6bHBaVTdCczJVQ0xnekxaUDh2ZmtJVWZtdXQ0VjJLY1gyV0ZJZXVWS0N2N0lqQlJvRnhDSlpSTkRmZ1hxYnNYb3ZiTw?oc=5",
+   "source": "Eurosport",
+   "domain": "eurosport.fr",
+   "date": "2026-12-29T12:06:00Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Débat sur la hiérarchie ATP sans lien direct avec Nike ; sert seulement de contexte sur l'attention médiatique autour du classement.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "666dff1366e2",
+   "title": "Djokovic inquiet pour Sinner : « Une blessure au genou est très délicate »",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRmdoQjFrSU0yRXA4ZEo1LVJBQVlYZ21zQ3ViVWwyMVhKbDdrbFVvRzhGd3Jvb1FMRVlnR2lhX0hqbjJrN0RxWmF1R3hMNW1STWFZX010cHlBOUxQNjhFVDNCRTFJeXZpR0xtS1RCbXFMNlFTN09UU25YUUc2cFRuOGxQeEFPOU9UcHBRckRQekJ2eDg?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-29T11:19:56Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Blessure au genou de Sinner, joueur Nike phare : une absence prolongée réduirait la visibilité des produits Nike en magasin en 2027.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "c11659fa074b",
+   "title": "ATP > Alexander Zverev sur la longue absence de Jannik Sinner : \"Même s'il me bat souvent, je pense que notre rivalité est spéciale et importante pour le tennis. Carlos Alcaraz et moi espérons qu'il revienne\"",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oM082dXFmS0tuZmVwWWlXakE2cFhqYVNxbFgxTnJtQk9Vbi1vNEN1VWU1RnMxRU1BcUxtOVlOSXBha0RkVm1aNU5HcnNxdw?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-29T10:18:00Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Longue absence de Sinner, confirmée par Zverev : la vitrine Nike de Tie Break perd son principal argument d'image à court terme.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "4bcc5c4358f5",
+   "title": "Djokovic craint pour Sinner : \"Une blessure au genou est très délicate, son retour va être un grand défi\"",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdXRzSjJaaGZLUnZwRDF1WWppd3I2ZFRCTmVXM2htWHdmY3ZSZXdzUWhzY0xBYk94NVAxTEJZeG9kQmNsMDY4WVBDd2wzYVlpNG1DRmVhaXJ2QTFZN2FydVJoRnJ2ZkszZ0lKZHdlN05IMVFUOTBuak92azQ1VDVqN3RIRkFqOWZHaGtYTlNqQUxmODg3TFMxRWVEcUU3RmNtR3dBTHJQRjJuUEVORDRCQmVHUVlBTVR6RHhMLXRpTG1JdUg5?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-12-29T09:53:00Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Inquiétude de Djokovic sur la blessure au genou de Sinner : retour incertain, impact possible sur la demande en produits Nike.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "d696a1acac98",
+   "title": "Carlos Alcaraz, en marge du Six Kings Slam : \"Il est possible que je manque des tournois la saison prochaine\"",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSlRwNElfUzluTW1VTE4zRFU1b1VxaFJVOEtPeTlHOXphS1pkNW53cm5VX3dNdnZTWUt3NzZOZGxrOWdwUTloTjlzamNORGFMZFI1LVZUVzFRNjJicGpiMFV2dTR2QkcyVnhjRXZFWFQzOXEydEtWUGR1ZnNrYk1ucDlpTVlPQkFsRVhUa2JVU2VjNEtYTVJudHVvZmlIUFJ6MlVyQlFsN2ZYaWZZYkoxaVpkR3pDUG85Vmt2SEQ3VDEwQW1yUzVMUFUxNEFscEtDQlJDNzJOUnJJdHZqem11LVF4eXByOUNqNFdRLUItOVo0aXZFR2hXN2t6eHY2VmpfSVpRNERnT2I4WEs0eVBCTHgydw?oc=5",
+   "source": "Eurosport",
+   "domain": "eurosport.fr",
+   "date": "2026-12-29T09:28:00Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Alcaraz, joueur Nike, envisage de manquer des tournois en 2027 : moins de visibilité pour les ventes liées à sa signature.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "e052ea0a1316",
+   "title": "Djokovic croit au potentiel du tennis saoudien : « Rien n'empêche un joueur d'atteindre le plus haut niveau mondial »",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOEtPNTJzQkk3eHdoZ1IzeEZhV01kaE0zN2NVZGotQkRFMEExenJ5U1hFZzF3LXpBcEJCSzdKWi05MFV5bENpTjgwQ1ZIel9Zckx3QXdQcTI3UFNGZ2Exbng3ZU5hN1ZkQUl2TjY3eEhocUYtemwyZzRoNFhxQUlsOGE1YmtfcHdxcm9wZlln?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-29T07:55:23Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Djokovic défend le potentiel du tennis saoudien : signe de la place croissante du circuit financé par Riyad dans le discours des joueurs.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "cff88603a5a2",
+   "title": "Alcaraz révèle comment sa blessure au poignet lui a permis d'améliorer son revers",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUVZaT1VKTW1MYnpha2ZaVmNEZFFXUDFUQWtHb2xGOFA3amd5MlRCVFdJa3lFRHhYWHkzbjI0OW5BZTdNbE96U0pKTWRPX2JJZmVldVhYRmQ5MTRZU0F2WFBLUlExMTY1RHo0TVVvX1NkQUlYMjVjZjFUaERtSVBVbmo2QXYtSWJJcTR6MGI1VkR6UQ?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-29T07:33:43Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Alcaraz évoque une blessure au poignet devenue atout technique ; information de performance sans effet commercial direct pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "d0ed58ce2124",
+   "title": "Carlos Alcaraz après sa défaite à l'exhibition Six Kings Slam de Riyad : « Il se peut que je doive manquer certains tournois »",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdllVZExlQ3VaczB1SVUxWm5ub09GWmtCVzhNVE45RUZhZVJKQU1aWWlJUmd4SUZxYkR1blpfUmZoMWFmOHptdlBLWnpXZ1BFS21oUHNmWFgzNlBvOUZaTnhHWjVQSFpPenMzQmVDRTRyWDVWQnZLRjlZOFQtOXRQN193TzhRRjhzd21sZUhvNVZvbFo1V29mUGFCOTI2VFU3MjZTSGJIZHZIRWlKOGhfWjZ4V21nRmdPQklWS0xpUkF0QkJncnlXb3pOdmJpRDJjQ0FHUnZvRDRqRXdIanFzN3dJaXJuQW1SaTQ5aUkyYVpaT2V3a2NBN2wzck5DZw?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-12-28T23:10:09Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Alcaraz, joueur Nike, dit qu'il pourrait manquer certains tournois après un exhibition à Riyad : lien possible entre calendrier et visibilité Nike.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "f5174d03c361",
+   "title": "NYダウ 、 反落し57ドル安 地政学リスク高まりが重荷",
+   "url": "https://www.nikkei.com/article/DGXZQOFL2902B0Z21C26A2000000/",
+   "source": "nikkei.com",
+   "domain": "nikkei.com",
+   "date": "2026-12-28T22:15:00Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike (shares OR stock OR wholesale OR earnings)",
+   "origin": "GDELT",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Baisse de Wall Street liée à la hausse des risques géopolitiques : contexte de marché général, sans lien direct avec Nike ni Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "6b1fef4bf150",
    "title": "Zverev falls to Djokovic again: the Serbian beats the world No. 1 and meets Musetti in the Six Kings Slam final",
@@ -53,6 +259,28 @@
    "ai": {
     "r": 1,
     "impact": "Qualification de Djokovic pour la finale du Six Kings Slam ; aucun joueur Nike concerné, intérêt limité pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "6c4de419a7ea",
+   "title": "Six Kings Slam : Novak Djokovic bat le n°1 Alexander Zverev et file en finale",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXpMbFoxLW9Pd2dqaldVNVM4Y3dmcjFPdXRUYzluald6aGJwMFBhT3V2NU52WVMweHQxcFV6MWhScXEzTVFRT2VCUWxVNXJ3eDFKbms1bkhwY0NVVmpvc3lNaXVLdHN3cUttQVg0MGJRdExXMDJieTA3SnFoLWxSbHA4TWxkOGNEX011U002dVZiUURHRnRvLWF2YXNXS3RWMFVsTUZtZk1PQVNz?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-12-28T20:30:25Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Djokovic bat Zverev à l'exhibition saoudienne : événement de calendrier sans effet direct sur l'assortiment Nike de Tie Break.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -121,6 +349,29 @@
    "ai": {
     "r": 2,
     "impact": "Même information que la version française : Alcaraz, joueur Nike, battu par Musetti en demi-finale du Six Kings Slam, sans effet commercial direct.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
+  },
+  {
+   "id": "d009c27b6084",
+   "title": "Six Kings Slam 2026 : Lorenzo Musetti élimine Carlos Alcaraz et file en finale",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbW4wX1RQcVBWUjFxNzVyMGlueHp0Z0REcC03cm80d1ZqREZWLU16MHMyT2FzRmlBZHI3X2IyNWQwcWprc2tJcGhmUnl0empGVzVnQTRCRjFYNjZQeWNneDdXQ1p1TTBiTDRrVEYwWE5oNzhVNVh1cGpDSWxFeV9jd3E1S3RlaGtsUk1pTFBjVnJfM2gwaDA2UUpWZ0kwMEpUMWM5ZjN2OA?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-12-28T18:35:21Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Élimination d'Alcaraz par Musetti en exhibition saoudienne : résultat sans portée commerciale directe pour les produits Nike.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    },
@@ -420,6 +671,28 @@
    "axis_original": "T4"
   },
   {
+   "id": "76ab587af291",
+   "title": "Novak Djokovic and Carlos Alcaraz draw criticism over Six Kings Slam promo",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVmFMbkJUM3NPVkdWdDJFRFhTR3p2SjRpSUhLOHhCVjBYc2N2Uy1nb3lSbVd6dmoxRTdveEdjdXZ6ZW1MaXgwc1hKbzF3Y0psbE1obXo1NGU1Rnk4UU85MHdxSlBkRzJhUUE4cDBPVVQzcUd0WnlSVHpkVGljdlVzRWNlZzhiWXFXVVhmakNGbE0tN1BfWmhqTndBY2d6bzh1aHRUNEV2djV3SUF5elFBTEZwUGdadGFOSm1zNnhhZ0RIUHhxRURJVXpnR3U0QVBzYzJfaFBEYw?oc=5",
+   "source": "Tennis World USA",
+   "domain": "tennisworldusa.org",
+   "date": "2026-12-28T12:00:32Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Critiques visant Djokovic et Alcaraz pour leur promotion du Six Kings Slam : risque de réputation pour les athlètes Nike associés à l'événement.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "a2b8c18a956e",
    "title": "Six Kings Slam : pourquoi Netflix diffuse les matchs avec six minutes de retard ?",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQODA4cWtnVWd5Y0lFSUlOck5jb0VsTzljM2F4c295eHFWYWZCV0NfM3NjWVgzcUwxSUR0RlVIS0JhVnIwSU1QUG9sTjdyNlUzZ1BsSmN0eHNnbk5XeFI0RlJDZWlGMnVqWi1rcTBCUWN5eFBHOGZjMFFsdmc2Q25TTVNHYWVYRDhZUnM5cmlYazRRYU5oNzF3?oc=5",
@@ -513,6 +786,30 @@
    "axis_original": "T4"
   },
   {
+   "id": "0fd5dccdbb9d",
+   "title": "The secret of the Six Kings Slam: six minutes delayed on Netflix due to bombings",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUFRmZTljaDRiblFCSzVGOXNoZFVIUjJncE0xcTVua0R1bnppTU9Hb0lEMTN2Q0VaVUFZUi1MWWptMDRZSnA5RFBkakVTOURIbDYzUDhsdmIyX0RNMk1weS1heDk1ZlNnTUxCeTBtbFZaSHFrYmRIUFQzMDkzNy0tTlo3d1hGSHhra1NyT1EweHdiUU1aRF9jZHUxS19hTEo1azRQVXY0dGdadktUNl9sV1VYQ080WnduNHRVSWRZUQ?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2026-12-28T09:34:40Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "delay"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Retard de diffusion lié à des bombardements autour du Six Kings Slam : signal de risque sécuritaire sur les événements du Golfe soutenus par Riyad.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "658f6b748564",
    "title": "« Ça va être magnifique » : Alcaraz s'attend à un grand spectacle face à Musetti au Six Kings Slam",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmU2TnpnVXR1YkZSN0RiQTJiUFI5ODZlN01MSjMxNVlnazhoUzlESGNhTDZET1RwN2NxMjVUeFlsYzVDVVBkM3hfRDZRZlRxTlRfUmIyWWVMRWtOVWxLSDY0RnV2Q0lma2d4LTRoRTlhWVRTOVc4YXBZdmI5cDExSmFfS3hyOVdCQWdRcVpQWU4?oc=5",
@@ -574,6 +871,28 @@
    "ai": {
     "r": 1,
     "impact": "Programme d'un tournoi d'exhibition, sans effet direct sur Tie Break ; à suivre comme exemple de compétitions hors circuit officiel.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "83ebb4006d2b",
+   "title": "Six Kings Slam 2026 : le programme des demi-finales avec Djokovic, Alcaraz et Zverev",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTDBuSVZReHhubDBmQVRGUjdydm1uSDhGQzdZMWxtX0RQMzE2S042OUNrUE9xNV9XOTJ1VzlydC13YjlvZUVUNEVmcFpRdC1vQzNrTXQ1bjFKZzRpMnRLZG1VQ3EzV2NTLWdNRGstbWRCX2FJVXdmMnA1anJrc1puODdERkM0dnpOUTBwNjVnR0pJTEtmRENKaUp6WHNvamVWQ1lRLUlOeGFZTVA0U19MX0hnNzkwbnM?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2026-12-28T07:04:03Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Programme des demi-finales d'une exhibition saoudienne : information de calendrier sans conséquence directe pour Tie Break.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -7245,6 +7564,31 @@
    "axis_original": "E3"
   },
   {
+   "id": "b6ee0463caee",
+   "title": "India-Canada trade deal: Textiles, auto components likely to gain most from tariff cuts, says GTRI",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPN3U5OWxtOHNnU2t3dExBeFpmdmFQVHR0dGVWbUF1eTFac3hnTmx3emlxTmh4SWRneGdMdFVicTE3MWpGM3ZCandCUEpkaUNXbk85R3ZZbmlSSERPUXkxa2NFbXI3MWYtV1gteG96cGdIWS03NjFLdUZnNlBhWWhsaVg3VktxWWZOczhlUGoya2w5Mzk3eWFxakJWeE9qOWVMMFZLT0tyQ0ZzeVIxb2h2M0IwdklJdHVnN0VVbThhcUZDc09sNVhMcVBBSE9CQVBYMmlKRWphYS1rRGJFa2FneE41YVRBem1US25aLWtSYXc2alF2MUZyMkwtZkdBU1BURWM1QUtGRzlHY2JaQVHSAZMCQVVfeXFMT1hzZTNfYkZDcHhBT0hlRk5DMUJmY2VsTF95b2dIRFMxMEJVMDlVMGJpZVIwOTdwSUpGS0tfMlVZeE9XRnp3REpibWxUNWdxcGNZT3hSa3ROeUpKbHo3ZnJVTUFFTDhnb3BPOXV6emJkRUhuUkZVQVU3TUM4ZnJzaHItYWtMMDBCcmdacUF6UFRHLXk0NjVPWm9GaWhoM1BfWi1DR2VlSlNEM2ludEZ3MmVoZEIwZ0R3a2FiRWpoMkFNRmthUVRwNVY5a01nLVMzQlU2SW14b1I2YlByelZ1US02dG9WNFF0eTVkdDB1UjVSczdyenJULUE3bEY5VlNwTzkxbjExNVpxYmxybzF0QWlURmM?oc=5",
+   "source": "The Times of India",
+   "domain": "timesofindia.indiatimes.com",
+   "date": "2026-12-13T08:00:00Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 6,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Accord commercial Inde-Canada réduisant les droits sur le textile : contexte de droits de douane, sans lien direct avec les flux Nike vers la France.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "a9ae8ab11257",
    "title": "Carlos Alcaraz, après sa victoire face à un futur talent : « J’arrive à peine à m’as­seoir, il m’a fait courir comme un fou »",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSGdfOVhCSU5Ub2dEVGlFbXIzbUJ0LVNNYXAzX1B0dmE0U3dsZWRNcnVrZXVqcUpFSDdxS1MxdzN1Ymw1RTU3bGgtc2RjSUZHaUJzbng5bzN3QTMzYnNjNTIteUI2YjBMbGlrNTFERkJFRjgyeE9QajFYMU1KSDgzSGhvWnZnbmpma0VuYnYtdE5KTzNsME1vTDlEcUVUNy1fVVJWMUhhOVpST3UtZlRlNUNTNm5NMDFQUmU1RUhUR0tWci1hVC1rV0UwcFo3a19qTmhQRVRscGpWVHk4cmc?oc=5",
@@ -8175,6 +8519,51 @@
    }
   },
   {
+   "id": "73419dce84ec",
+   "title": "Nike U18. Le programme complet du premier tour fédéral",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdk0tdmo3NVZ6WHN6RDJHM1BYdWF5Wk1falc5SHpveERwbnlSLUk2MEUxMzNMM25fOHN4VjBISl95VmtJNVBDd1RZLWR1RzJlQWpIYjdyb2gwX3Qwd1hOWHg0ZFVfRVBBU2ZoR3JVellKTXBqMWFwdmNQMnA4RUlaa2JWY0VLQzR3WC1DZG1TZVBOX2J4?oc=5",
+   "source": "Foot Amateur",
+   "domain": "footamateur.ouest-france.fr",
+   "date": "2026-12-10T08:00:00Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
+  },
+  {
+   "id": "89e08b9aaa85",
+   "title": "« La pré-saison ne consiste pas à repartir de zéro » : les explications du kiné d'Alcaraz",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNGluMXhBZ3lUQUEtbm9zSV9uNDlCSzdFaDRUTENFR1E5NEZrTjJuYnQzTWx1T0MtOWRFTXVESG5BMHJKa3J5bDFNUG03QkoxXzFBaGdyRjk2RXpYaXBBWEV6cGpzSUR0ZWp2TkJ0TjFLaE00LWxtUzlHd2JjUk4yZEdBWExiTVNZNWxyTFZUX3I?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-10T08:00:00Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Explications du kinésithérapeute d'Alcaraz sur la préparation physique : information de performance sans effet commercial direct.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "08eb0737e1a8",
    "title": "Next Gen ATP Finals: Programme, résultats, classements, règles et diffusion TV",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYS1VbzN2WjNSazZhN3FIcDdRdExCVmtpR3FHbUhHcGdtb2VSRDVfeUoxa0ZROXNvb0xKVUt2SFdBbXBGWk9CeVUtUVRTUmlBanp0ZHRJa0VNUkp5SEQwbk9JUnp2eXgxemdMNHpPaGkxTFRyWkJiX1JxQkQ1LWw4c1lTX1EwT19vdFZFVFJiY3RidEcyRUlwanlIX2MzNlpRdUJrZmtSZG9TYlZyVC01dDg1Vjl2WVZLZ0HSAboBQVVfeXFMTWEtVW8zdlozUms2YTdxSHA3UXRMQlZraUdxR21IR3BnbW9lUkQ1X3lKMWtGUTlzb29MSlVLdkhXQW1wRlpPQnlVLVFUU1JpQWp6dGR0SWtFTVJKeUhEMG5PSVJ6dnl4MXpnTDR6T2hpMUxUclpCYl9ScUJENS1sOHNZU19RME9fb3RWRVRSYmN0YnRHMkVJcGp5SF9jMzZaUXVCa2ZrUmRvU2JWclQtNXQ4NVY5dllWS2dB?oc=5",
@@ -8919,6 +9308,28 @@
    "ai": {
     "r": 1,
     "impact": "Une exploration saoudienne du football illustre l'expansion du sport power saoudien ; effet direct limité pour Tie Break, mais contexte d'influence sur le sport mondial.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "76b8c11c7ada",
+   "title": "Shedding light on container market risks, old and new, for 2027",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUHRfblJKMGZpQUk4NlRkX1FtdGdRdkt1Q1REeXdFaTJCei1SLXNJYW9RNVBtb1JPYm5JTnJLX2ZHMW5ISS1pSXc5YWxXdGp2a3ZxN1pEOGtDNzQ3X1dfUkZxdHpSZlg3UVUwOUtxbHRUWWlGbzNnLWVBd2paaDFmbnhsX1g1NW96NWVMZVhaa2wtakVyX0lGSkxvMlhqdw?oc=5",
+   "source": "Journal of Commerce",
+   "domain": "joc.com",
+   "date": "2026-12-08T08:00:00Z",
+   "first_seen": "2026-12-29T12:33:35Z",
+   "axis": "E2",
+   "lang": "en",
+   "query": "Red Sea shipping Suez containers",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Risques sur le marché des conteneurs en 2027 : hausse possible du fret Asie-Europe pouvant peser sur les coûts d'approvisionnement et les délais.",
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
@@ -33697,413 +34108,7 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "7a298e987cc8",
-   "title": "Alcaraz interpelle directement l’ATP sur les blessures : « Ils nous poussent trop loin »",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX1hRdWM3MnVEM0lMMVBpQ2ZseEc5QzMya1hDbEc1N1ZpQjNoZTcwOEtVSWdtbVlicWhYN193SnU1eUJDOUVITktOTGdlTUFxbDBTdkNCWnN4eTFJRFZjUm9iZkFrT3BXenpCWjQyVVlRejVCSDcyajVJaDBPTHJ1OFY1ZDRUQ0s2?oc=5",
-   "source": "Tennis Temple",
-   "domain": "fr.tennistemple.com",
-   "date": "2026-10-09T07:00:00Z",
-   "first_seen": "2026-11-03T21:48:32Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "blessure"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Alcaraz, joueur sous contrat Nike, dénonce la surcharge du calendrier ATP. Des blessures plus fréquentes peuvent peser sur l'image des athlètes et la demande.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "f4c2187bdc08",
-   "title": "Liquidées sous le seuil des 100 €, ces Nike Air Force 1 font un carton",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY0ZUdXRyVnY5SHBFRTFrTXNqZnpsSk1hRkZwNTZtU1BmMGZWS1hTUTdjZllrSWVnQV85X21ZalV1bWlhMUg5cEFWU1JiUnlGT2ZneEZQTlZmWEtTU29nNk5ld2NpU1FpdHNRcEg5N2pFeXhrUkJ4c3ZqNEpCS3VTQ3ZOUUxqYS1IMFNadTNUdlJJSUF5OTAyNUkzOFMteGNNZXF0V3RhdlU5amhUb1JOTFh2NVJYQmVheXlweG12cm9GODJSQUdSdWxEekZrMmZfYXRFWFliR0I2b3VtZ3Y1d25R?oc=5",
-   "source": "20 Minutes",
-   "domain": "20minutes.fr",
-   "date": "2026-10-09T05:32:00Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Air Force 1 vendues sous 100 € avec forte demande : indice d'un déstockage promotionnel pouvant peser sur les prix pratiqués par Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E1"
-  },
-  {
-   "id": "b8425f26d3fc",
-   "title": "Nike, New Balance Shoes Among $1M in Stolen Goods Seized at LA Store",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObm00eWc2Z3BRdFlvdmpSQ0dORjM4LXM2ZHV5N1JaVDNNam5qM3pWb2hDOElxTjF1ZzlCVU5zMHZPYk5fQU5FbktWOGNDQlB2VU1yZ0ZfU1d6RzV6VGI0XzBZckgtUEpILU1QemdwMHIwYktRWHZmTXBwRjF1ZGxPWktLcUN4MXprRmlmSm9na2VQUXYxUnhRUmdVNWlKSUNtb2hKRkt5emk3WDVoM0E3azNMWFFOYU85NHY5QnVKZkRWU2psZ1RhRWdRZEtpZw?oc=5",
-   "source": "WWD",
-   "domain": "wwd.com",
-   "date": "2026-10-08T22:32:57Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "E2",
-   "lang": "en",
-   "query": "Nike sustainability",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Saisie d'un million de dollars de produits Nike volés dans un magasin de Los Angeles : vols organisés sur la chaîne de distribution, impact indirect pour Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "278e801d8a6a",
-   "title": "Carlos Alcaraz earned $38 million off the court in one year: How endorsements are making the young tennis",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNV2NHVXU0N0t2TlN0OTZYN245RmtUdFlSYXBDZlBNcmZZX05ZdzYyMFJjUVZkNE53LTNWVkpnOUVzbEhITEp6YVZwc0drVGR2QWxrelRMYnFjeFltbTdKSHBfMnJLenNQX2FvcFQtRkNDY09rRjNSMnFvREwyUUZkMUowSWl1QlAxRm9hblpmU0dtdEpRMmhicVJrWlNtN3Y4REYyQVhCeVloZWhiUTdDTHJUUE5majZ5YTlxUFBTSVNKUkdRd1RxbDRzTWQ1clluOFI2MU55T0xlZ1pXVG56MlNsQThwX0Q2MW9STUpsTktoUG9Hd2EybWFsYlpFbUtmLXNFQzJaVWxhaEw3OUJGajlpbnEzOFlfbVU3VG9RMENhWm55YWNPanJZRkZsdG5OUmZuMTltMXplZ9IBvwJBVV95cUxPaEg5NXZpNC0zSmZWQjI1WHZhck9TSlZwMVpPTE96Q0ZpYTN3NWxDOXFvM1Z4SVd5V21RaW1pbE9DR1ZNRl9USDRheHgtVFZMbWVSZU8waVhmU1BJaGFEbXFvOGVYOVlxTDBuUHJTM04tTlo4UEZiSmtrVG1FUjRqZC05bXFjZzZVSU5RWmVKUWJ3M2N5TkM4UmVMS2ljX2JXeU5nN0dUZ1I3OG9OS05IYmNBeV8yOHp6SGJpdWRBQjJGeExGWlpPaXFMaFNIS1k3SmpoOFhFOENwUURxVUdPRThfV21FcFpmTFAzdEtZSTF2OW41Z1gySGtJWnFWRjRScEdMRXQ0NlRQUks0RzBNbDVncmFPdWljWFhEUFZFb1R0ZlpPRVlSSWp5bnFWRlNEa3RjdUZlRjJwU3FZcndZ?oc=5",
-   "source": "The Times of India",
-   "date": "2026-10-08T19:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "en",
-   "query": "Sinner Nike",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Les revenus publicitaires d'Alcaraz, environ 38 millions de dollars, montrent le poids commercial de l'athlète Nike, moteur possible de demande.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "dc8b039f29de",
-   "title": "ATP > Rick Macci répond à une folle rumeur sur Jannik Sinner : \"Les gens qui jasent à propos d'un test antidopage raté, sachez une chose...\"",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVjM4bFppekxSYU9GME54OWt1WVpRcElOSC1WeTBOR2pIWC10YktNSWR6WkxTUEtOMGEwbDQ5aE8yazQxc1owLXRPaEhoSVFjRW1ZSEdnRFZTNnhHOVdVWkt0YkVOdE8xOVdXYnBlaGR4bVhnakJrZU9PNHFaQXRkVnBUYWI5NWZuNTVGOUFXcklQQlNjY1FiUVBhb3dobmRuOEpVY1lrYWJYeGFNR1AwSk9NdlFsQ1JFVFNiLWVoYXdIalZCYUozR0NsZXBlTXBtZ3lBNzAyMjIyUkRWZlRsei1lUGhKNFVpbGVXRENn?oc=5",
-   "source": "We Love Tennis",
-   "date": "2026-10-08T15:55:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Sinner Nike",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "dopage"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Une rumeur de test antidopage raté concernant Sinner, athlète Nike, peut affecter l'image de la marque si elle prend de l'ampleur.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "c613d78b11ea",
-   "title": "Yémen : des aéroports saoudiens ciblés par les Houthis",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZnZ1Rkg1cEhLLTYxRWtOTU05RVMzU0hPR0Z4R0o2TU1hZDdvWVgtT2VhVy1zRWhKSnA1V2xwYmZCU3NjR3Q2S3hld18yUTViWEpJVEhINVFQcUdXLUpzN3BnbGZIUWhSZWNXdEttdlFrYTNHei1oQnVpZW14clZMQUVfTlhmZ0ZLU3kzUGxRNlo4eFR5WnJwUDBzNnJCRGp4Z1F0Q2tSc1ZwcHNqM2pnaVhkMHpwdw?oc=5",
-   "source": "France 24",
-   "domain": "france24.com",
-   "date": "2026-10-08T13:24:07Z",
-   "first_seen": "2026-10-19T04:41:19Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Arabie saoudite tennis",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 4,
-   "signals": [
-    "houthi"
-   ],
-   "ai": {
-    "r": 1,
-    "impact": "Attaques houthies sur des aéroports saoudiens : contexte sécuritaire pour les événements tennis financés par Riyad, sans effet direct connu sur Tie Break.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "e6d221cf9bc1",
-   "title": "Dopage: L'ITIA a alerté contre des produits vantés sur les réseaux sociaux",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeF8yWU1HczVlempCaDQ1cVJQb3pWSzBuYjNIR1hkODNrTmctck55TWdCNFZGeG5LSnBWbXVxb0ZwamFJbVdVeEtXMDEwdktFT2NPSWpYbTZDdl9pcTAyNHd5cnB3eGVQY0JVS29aOGRoLVp2Uml0cVBCSWQxZkx0Yi1aV182MWFQbzhseFJZMk5HR085SjlYaDkxbzJ1THpmT0Y3QkJ4dmt2SFlyVUV0d0k3Zlh6Mk5K0gG4AUFVX3lxTFBYRWZxeWQ5WU5OWjFkTXZyMEU4MnRBYlZwZlhnNVJ4bUEyTU9PUWtuMGlBV3Njb3FPLVVNcGd0MDdwbFhadGxPT0JkeEpvZmRsMFdSZElmdHpONzNDOTBsYWxEMjZMSHlfT0FVY191dEZiVnZnZ0JhMndsNUN2ay15dlNjOVlFVnJLSmFPcm50UFA3NnA4cGdvMTVEd2tTQUgxdDFIVmtObHJPU1YySHVqWXFweEVadU8?oc=5",
-   "source": "Tennis Actu",
-   "domain": "tennisactu.net",
-   "date": "2026-10-08T13:13:00Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "ITIA dopage tennis",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "dopage"
-   ],
-   "ai": {
-    "r": 1,
-    "impact": "Alerte de l'ITIA sur des produits dopants vantés en ligne : sujet de gouvernance antidopage, sans lien direct avec les ventes de textile ou de raquettes.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "f490e6ce96fc",
-   "title": "Dopage: L'ITIA alerte contre des produits vantés sur les réseaux",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXVaSWtFOUUxYndvU2cxbXdnbWVSdnNHdWJILW9UYjd6akhEWWZ2T0NZbkZYOWlLNU8yMWtoclVuNFRvS0JTN2c2TFA3VG5iVW1rOVM0WHl6SWJaSy1YN0VuLXJkazRrRnk1UnNEdVRQaE8zazJCblJSNUJMbVBYdVFWYVZGdS1KRGFjejlWWWJCeVFYbzJkRFRqNGw3RjNwR1kwYWtKM010WE3SAasBQVVfeXFMTk5ha3QxNzRIZDVLa0laZjNldUpieGV6cTUwOVNwZjNtSjFLM0RQY0tlQVNEZ0ZZYjVULWRsNTBWUmhVN25TWThxUjY0bjI1RjVDZXhuNXEwNV9RbkFfTVRSYTctRzRDVXlvQjhzVU95aFhQS3kxbEtrM2MzSkRnQ1k5RDRzR3lXXzRPejlqZkd0WU5hOTcyaG51MVdPZVZjWmgzZWhmWkxSUW5n?oc=5",
-   "source": "Tennis Actu",
-   "domain": "tennisactu.net",
-   "date": "2026-10-08T13:13:00Z",
-   "first_seen": "2026-10-20T11:37:27Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "ITIA dopage tennis",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "dopage"
-   ],
-   "ai": {
-    "r": 1,
-    "impact": "L'alerte de l'ITIA sur des produits dopants vantés en ligne n'a pas d'effet direct sur l'offre de Tie Break, mais rappelle la vigilance sur les produits relayés sur les réseaux.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "be39373bc871",
-   "title": "Novak Djokovic à propos de la blessure de Sinner : \"Jannik doit penser au long terme\"",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZU5qUkRVZE1vLXJ3eElGSzJHTkJpQS1nbnk3dlY4dGZWN19uRWszV3lFYm1xeUZ6UUNVa0ppaHJ2ZzBnODg5clEtQks0NFduUHBxVlZqTXhpYnRjQm5QbUwtTmF6YmwzYVV5T21PYm40bW5VaU5HLWpoYmtnb0llY3hMcXlLQUhlT1VqRUxfMWROTExudGRjcExIS3p1NnMxNm1qWkoxdDJzMlBYdllYa2l4cVJKZDRPak9uWDFoTDQ3SThwVDlub2ZTTDhsZG5XQ0stVzN5bUF0QWVnaXNsb2Jza24xWHNDc0U4?oc=5",
-   "source": "Eurosport",
-   "date": "2026-10-08T13:12:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Sinner blessure",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 3,
-   "signals": [
-    "blessure"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "La blessure de Sinner, athlète Nike, peut réduire sa présence en compétition et donc la visibilité des produits associés.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "2623593a073d",
-   "title": "La \"route de la soie des glaces\" : la nouvelle voie maritime de la Chine vers l'Europe",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSk9IZEY1SGlvR1hMc0FWcDBuOUlKZWVPeEEzUEN3WTFiVks5bFprTFVjS3VIUHl2ejlTMVZyVnV1Q2ItN1QtcWZCWmt6Z0lTOVBqN0FieEc5TGV3UkZlc3h4RXE4dkQxbktob1A5bzBvbkdqS0lNTkdnNk1reVUxdlMxWXRuMi0yd2pLVENZWUtDTk9IMGNxNDllcFFwM0RrV09PTHBHb0dWYkxhZDhPTTJhRVpWZXpiM2ZMNzNZd1dQbXFZWjVDUkpTNkxhYXM0UEZRVG1xTnNzUHhG?oc=5",
-   "source": "L'Express",
-   "date": "2026-10-08T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E2",
-   "lang": "fr",
-   "query": "mer Rouge conteneurs Suez",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Une nouvelle voie maritime arctique entre la Chine et l'Europe pourrait, à terme, modifier les délais et coûts du fret Asie-Europe pour les livraisons Nike.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "0f400dfaf39f",
-   "title": "US' TNC unites Nike, Patagonia, Lululemon to curb microfibre pollution",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaG04TkNKRXRIb3RiMGFjeUlKYjJqUFVrd1NIVk5SWi00V3BrX2hycGREQ3pxSEp5UmFMeldGSGh2Q0stUTluYjRDQWNndmRKMC1leEM3aDgyMjV5cEpEMEtZZnJpakh0bFh3NUdfV2hwQWEyVnhwSXp3ZVg1MWw5U2dLSm14THo1dEcxWG5qcFZROFdwcW8teEZKOEJ3YzMwWFFJZkoycmZMVWNJTW1raW9naGRwa1d4cWtQREluM3hhWDVITHJEbmQ2dmo0TUJrM3JXNA?oc=5",
-   "source": "Fibre2Fashion",
-   "domain": "fibre2fashion.com",
-   "date": "2026-10-08T07:00:00Z",
-   "first_seen": "2026-10-17T04:26:43Z",
-   "axis": "E2",
-   "lang": "en",
-   "query": "Nike sustainability",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Coalition Nike, Patagonia et Lululemon sur les microfibres : enjeu RSE pour les textiles Nike de Tie Break, effet commercial direct peu probable.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "a730a7b02212",
-   "title": "Nike and LVMH Took China for Granted—and Both Stocks Are Paying the Price",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PemhfcUVHcjhZNTNxcXBQc01fS2Rkc3ZBMHNzTWxmbVI5azduVmxyM1NHclNHc0lUS0g2MmlKWDdfRGJWZFlvUnRPUi1RaURudGgzWWxYV3hZVXd3R2pVbHk3Ynd0Vkp1ay1lRDdsMmNsZmJmLVpZUUwzbXU?oc=5",
-   "source": "Barron's",
-   "domain": "barrons.com",
-   "date": "2026-10-08T07:00:00Z",
-   "first_seen": "2026-10-24T04:37:08Z",
-   "axis": "T5",
-   "lang": "en",
-   "query": "Nike market value",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Le recul du cours de Nike, lié à sa dépendance à la Chine, peut conduire à réallouer ses priorités de distribution.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "41f86e232a99",
-   "title": "Trump’s Steel Policy Is Working. That’s the Problem",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ05EX0hZSmlhNW5mbWtibzhrUVRnLWlTWlBIS0phRFFoSWJlSXNnbWFnUTYxNXlGc3FLa2tkYmJoNlVQYTA1c3UxMzk3OG85cWVFV2FOWlhSSWxJUGRER0ZPckhpNWUzUEw1T1NlNGdyZDEwT0RNSUJoVXRXVjhCSXVoQUtYd1R2dlBoY2xPU0xWWFZ2SDdCTmpIa29odlRvckd2WWFIQmFLRTdrMjlOUkpQbUs4bW1IcFhaRDlB?oc=5",
-   "source": "Bloomberg.com",
-   "domain": "bloomberg.com",
-   "date": "2026-10-08T07:00:00Z",
-   "first_seen": "2026-10-25T04:41:47Z",
-   "axis": "E1",
-   "lang": "en",
-   "query": "Nike tariffs",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Article sur la politique américaine de droits de douane sur l'acier : contexte commercial lointain, sans lien direct avec les produits Nike vendus par Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E2"
-  },
-  {
-   "id": "4b3632943522",
-   "title": "Cambodia’s Workers Want More Than a ‘Survival Wage’",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONmJOa0ZQN1hSdHhyNWRMZWljc0ZxemtPTjNqb0EzZk83azVCekhDUFVtbGhlVVlMT1RmQjlYTFBTeFN3M3RteXdTSklDb0xrVmt3Q3NYeFVfVm5LUWxSZVZfbWxzNlJicHlSR1czODZ2WjZNN2VRcWNkNWQyLTQ3c1BwalhmSU4yQkZfc0hhdEh4UWVsa2pjN0JqOGtELXhxaDZ5ZjVhdkVDZW9OWjN1Rk9yV01lUE13Mk40ZXRR?oc=5",
-   "source": "WWD",
-   "domain": "wwd.com",
-   "date": "2026-10-08T07:00:00Z",
-   "first_seen": "2026-10-29T19:38:37Z",
-   "axis": "E2",
-   "lang": "en",
-   "query": "Nike supply chain workers wages",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Revendications salariales au Cambodge, pays producteur d'habillement : pression possible sur les coûts et délais des fournisseurs, donc sur les collections textiles.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "70481c8eaa54",
-   "title": "Foot: L'Oréal devient sponsor du PSG (club)",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNzI2aHFDa3dJcHRNWURxaEtiLThkNnBsdE5FcXRhLXRsNjd1dlhtbkEwaUF1cmt0bFBibjBJTXVaUzJmWnQ0cnYtQVc1NXN1b1BCS216Rm1wQ2hHZWZ3R1lSVnZQOHdGck1HOW1FWFlnTE96WEZwRHRyY1c4Q1Byb1NEUmlZbFlod2taXzE3N0kza2RDak1DZHdPQThTby1EWERR?oc=5",
-   "source": "Zonebourse",
-   "domain": "zonebourse.com",
-   "date": "2026-10-08T07:00:00Z",
-   "first_seen": "2026-10-31T12:30:09Z",
-   "axis": "E2",
-   "lang": "fr",
-   "query": "Nike travail forcé",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 0,
-    "impact": "",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "a8feee5f63cf",
-   "title": "Alcaraz prend la défense de Rune après sa nouvelle défaite : « Il doit être patient »",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMlkxcEdUMGxBa192R0lZTHAzeWVnYWFwVDdiUEN3MmtPSGpTd0pjc2VUUWZiQk9MZmh0N0t5MFdkZnRvUmVyUHBIQ0hMcEVHMEI0WnAxRWJGcHlwTDhKNkNSR2pHVzVvR252REpvd3YyYkRFMFlvUmc4NmJvckZtb3kyZXFDem9fb1p5NXBIUC1PUQ?oc=5",
-   "source": "Tennis Temple",
-   "domain": "fr.tennistemple.com",
-   "date": "2026-10-08T07:00:00Z",
-   "first_seen": "2026-11-05T09:29:54Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Commentaire d'Alcaraz sur Rune après une défaite : contexte de vie du circuit, sans effet direct identifiable pour Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "f9d377a8c435",
-   "title": "Voici la paire de Nike P-6000 la plus convoitée de la saison",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSXpvQ3d0VmYyM1dCRWpMdnFEZlIxV2lFc1N1ODZNamlCdzl6TWFTSk9jZzdLRmI5UVA0MTMwNmZ1a0hBOU80Q3BiT21wUE53YzR1SE5tVXA5dFZ0MEJScmUyLVRqMlJRb1ZobHpkT3JxM1d2ZnpNem9Xa0lrY0lueVpKeHpoUk1ITk14TTJKMGNZTmxKVmNIOGNhQ0xERHI1Y0hhdGgya3p4MWx2X29wcS0zZlJPN1p0Z05Ia0RRNWE2dVM5UFppdW51LWVfMHludy0xaElIVUtLelhrZEE?oc=5",
-   "source": "20 Minutes",
-   "date": "2026-10-08T05:42:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Engouement pour un modèle Nike lifestyle hors tennis ; effet limité sur les ventes de chaussures de tennis du magasin.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E1"
-  },
-  {
-   "id": "9dff2f2e38c4",
-   "title": "Premier League football shirts made by workers on £1 an hour",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4a3pvWEhTdVVNV05HeW5BeHFlVENLOUY0OHNmTVJIV2VMWnZydjRXNFdOSEoyMXNWdXE5MWx1dFVQM0NsYVUxLUVQc2t4amhqb1U1blI4bVV0akhyejBZa19OQUpiSW8?oc=5",
-   "source": "BBC",
-   "domain": "bbc.com",
-   "date": "2026-10-08T05:20:14Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "E2",
-   "lang": "en",
-   "query": "Nike supply chain workers wages",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Le titre ne cite pas Nike mais révèle des salaires très bas dans la fabrication de maillots sportifs, risque de réputation pour le textile sportif en général.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-29T03:02:38Z"
+ "ai_updated": "2026-12-29T12:37:29Z"
 }
