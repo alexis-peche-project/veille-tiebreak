@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:12:30Z",
+ "updated": "2026-12-30T02:41:48Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 21,
-  "feed_errors_last_run": 1,
-  "rejected_last_run": 451
+  "added_last_run": 6,
+  "feed_errors_last_run": 2,
+  "rejected_last_run": 483
  },
  "items": [
   {
@@ -130,6 +130,28 @@
    }
   },
   {
+   "id": "98fb58e07dcc",
+   "title": "Our top 10 things to watch in the stock market Tuesday",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "source": "cnbc.com",
+   "domain": "cnbc.com",
+   "date": "2026-12-29T15:45:00Z",
+   "first_seen": "2026-12-30T02:41:48Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike (shares OR stock OR wholesale OR earnings)",
+   "origin": "GDELT",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "b6a77c26f0ac",
    "title": "Jannik Sinner’s rumored Nike outfit for Australian Open surfaces online",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMWhBbXFISEF3RTBvZVRFYnRaN0pxUXRiNVpPVHZoMUN2YkxVTEFUeXVRV3FKellPYTFuUFVFODhxZG5YdHQzS01aR09SUFZUT25HY2NmSVJ5YS1IUXJHQUdZWlRBUjZZbnR2VDQ3Q28wUmxheWpSZnVGX0V6REVsYTJiUmZTZDFpeXN3MWpoUjhuUjVDWVcxTmFKTEdvT1J3M2Z4QV9HSGRGRFdTbGVwb01LQUotRHJHa2dtM2pYckRHbnk3Vnp4dDR1U2VwZ1Zo?oc=5",
@@ -240,6 +262,30 @@
    "ai": {
     "r": 2,
     "impact": "Enquête de l'ITIA révélant d'autres affaires de dopage ; fragilise la gouvernance du tennis et l'image du sport que Tie Break vend.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "ce83c250be34",
+   "title": "ATP - Blessure: Jannik Sinner, direction le Qatar avant son retour en 2027",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNE5VVnFjUnZFR0NaakRnOVEwQW9hUXhQeHlhVHd0dnlFOWkzcWVvdlI4V2dPQS1zWE51RGhBbl9ZYU80ZWp2Vl9kcERsVWhxUlRwcVUyblA2TjVWQlhuOEpIOHQ0ZFhLSkd1OGdhNjd6RmM1dTNpNWk1ZHZOQzRaNGNHa2dmQzFhdFpiZW1MTkRLV3lOVVJfdU1fUi1oSGQtcWE3NFVjdDQ3d1l1ZEwxRU1CLTPSAbQBQVVfeXFMT0JlNEVTak0zVDhzUzJMVE1WTEFuZ1h2akRJLUVtZlBpZllXcmRGTFBldUk3ZGhWMDBaTFBEUkJpTWEyd0FwVDMyZFJrdUVkZXM2andKVDk0LTR0NFBuc2hrTGgzeXpTbVA4a1ZhSjFCVDBzSkdQaVAwdWtqdWFIclpaSzdaUmFMQVF2ajZWT3V4SW5HdWMtSzB6NkVzLVd4YmNzNVBYTzVUOXFnWENGc1hBMWow?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-29T10:51:00Z",
+   "first_seen": "2026-12-30T02:41:48Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Blessure de Sinner, joueur Nike, avec retour annoncé en 2027 : moindre visibilité de la marque et risque de demande plus faible en début de saison.",
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
@@ -1439,6 +1485,29 @@
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "a396464c2a4c",
+   "title": "ATP > Lorenzo Musetti, opposé à Daniil Medvedev pour le dernier tournoi de l'année : \"Je vais tout donner pour gagner\"",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLS1hR2w5Rjh2SGd5b3Q5Mzh0bzhrNG83TXdIZ08xcjdPZTJoSWRLZmlPZFdjNUVsLUNyeGJnQnJFOVB3TGNXMnVfZkFfMXlEZFVwSHJwN2hyb0p0ZFYtT29veHI0VDJhbGNBNEpjTU40MUp5U1Y0aTdVM3ZLUlJYRzNhRGJzaGxVSzMzdndIWVJ4UjNHeDQwVUNFTnNvTGhuV3c0ODdkQkZycFdvVm5MR3J2RWRPbnB5VHBOVUZ1bGlvWFBTQTlUWTJ4ZTFGQ0hjRWhsVA?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-27T14:15:00Z",
+   "first_seen": "2026-12-30T02:41:48Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Match de fin de saison sans lien avec Nike dans le titre ; intérêt limité pour Tie Break, hors contexte d'un joueur Nike identifié.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "77dedc87ffd2",
@@ -6548,6 +6617,28 @@
    "axis_original": "E1"
   },
   {
+   "id": "8f7daca13cbf",
+   "title": "L'ex-numéro 2 de la Fédération française rejugé en janvier pour viols",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQkp6SE9mWnBUZWRtY2poaFUyckhNYXNlWmRZNG8tOFRybjl2aXN3a3VTdlhpVzFOSXBfZzN1Q2ZiT3RacHpYclVLQVZuNEZqenpUci1Jck01TWNSVnpfcDZVcTFRRmlGVENQWUVpcnMyU2ZJVnd2akQ5am5DdGpRZ1ktZ0ZKa3c1N0xhWjItUmgzT0hXXzBZSDVQT0tRWnd2SjQ1czd3Um5vTm4wcFRmNEkxaVhBSEl0eEFEb3diSGMyVFdvQ3NCZE0zTlV4YnBvR1pEZ0VabHBEVV95eHFlbXRTem5KUmRNQXktVFBKR3FrVzBaQk9od2ctX0hLNEE?oc=5",
+   "source": "Eurosport",
+   "domain": "eurosport.fr",
+   "date": "2026-12-17T08:00:00Z",
+   "first_seen": "2026-12-30T02:41:48Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Procès d'un ancien responsable de la Fédération française pour viols : effet indirect sur la gouvernance et l'image du tennis français, sans lien direct avec Nike.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "ba5cddd4e48f",
    "title": "India-EU trade deal: What the 'mother of all deals' means",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZmMxTkhOb3E5RXZzNDg0VkhsbXh4VEh5dlNNTzNLRFJXUjY3eGpjclpGMndUSVUtaXNZazJkeDNkYzk0WGZxT1daRmFoYlQ4czJJbVpaeXpvUkk?oc=5",
@@ -10180,6 +10271,30 @@
    }
   },
   {
+   "id": "6984cd8e9d29",
+   "title": "Joao Fonseca rassure après son forfait face à Carlos Alcaraz",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ2QweGp2RnN0dGU2R3VXTGExbEZrWGNUNGFmZ2s3dVFhUTl4ZWU3Q2JXbl92SmZuN2Q3QmM4V2Q2Tm9QeDh3WHZ1SVVvZzJlVTdzZ2E5WF92VFVEZ2Vsbm5jdm5lLWs3N1lJRXI4WkdZTEM3RWluSVlXcDQ5SVQzemowTlBVV1lTeXhHTw?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-07T08:00:00Z",
+   "first_seen": "2026-12-30T02:41:48Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "forfait"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Forfait d'un jeune joueur face à Alcaraz, sans précision de blessure dans le titre ; impact indirect sur la visibilité du tournoi et des joueurs.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "f268430afefe",
    "title": "Wimbledon: Jannik Sinner a obtenu des réponses positives après ses examens",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU21NOVdULUFwVUZBTnNzTEZTMFFDNThYYnFFMmdsN3FnVno5SmdzZ1pYd0J5VHkxX2RzYlhJWGtzb2ZYSG9lc0kyZE9FZDZ6YWw5RnllV2JMZ3E3QmM3N05VR1Q1aVdTaFE0c25mQW5STU1GWHV1WG53MVJrekJfYUotRGdBbnJDbEMyd1FMWXB3MFZmYmgzaWgxRUNnSlBuc05Yb1JVTk1aekZya1NxZUJhTy1SRUh40gG4AUFVX3lxTE04eTdhb05jcHpRNmNGMVlfNkotWnYzSzltOUdmR3JOX3ZKejRjV2hOY1FGWldIVkNsRkpVTXJqbWg0VmVYdFdfWExfV0RuX0dHZHN6RnduSVAwYmRNbFl1Sl93VHJxZWhyTExZekdldUNmbFY1ZEZhVlU0VVVtc3lOUXBNUDNicUplLTEzcWw5R05fODAwVjNMU05BRy04ZklicTlPenFySnVnNU9UNkowRzdHX21KaFI?oc=5",
@@ -12439,6 +12554,28 @@
     "r": 2,
     "impact": "Réaction de Sinner, joueur Nike, après la finale remportée par l'Italie face à l'Espagne : visibilité de l'athlète, impact commercial indirect pour Tie Break.",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "3a0a3511efb8",
+   "title": "90,74 % de victoires : Carlos Alcaraz réalise une saison historique",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZGlNbGZEaVVJX0hzVWtCOS1HT2xqODhZVjcyU21kRl84WWtYZVBCTDFCNHJraDIzSmN5bjJsRW1zbFBIcWN2eWExRXNJRXlxdHVIVFpUajN4c2hGMmpqM1FmLW5SU3VpeUpfS2t3YWZFa1ZCZ1hlMTZxSlAzUHFIMW15WXBvQl9sNnc?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-11-30T08:00:00Z",
+   "first_seen": "2026-12-30T02:41:48Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Saison historique d'Alcaraz, joueur Nike : forte visibilité de la marque et potentiel de demande en textile, chaussures et raquettes pour Tie Break en 2027.",
+    "signal": "fort",
     "model": "claude-haiku-5-5"
    }
   },
@@ -33991,138 +34128,7 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "2dede20e20b4",
-   "title": "ATP > Patrick Mouratoglou : \"Carlos Alcaraz est-il de retour à son meilleur niveau ? Lé réponse est non\"",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONTdua2VKc1pjem5PTzlwRzFkVlhzMGUtem1HN0xFTXZ2dGlvN2kxUDNiX1JqZW4wdU5MUjJWRVQtNjdKWFlRakZxUkNsQmQtb3ZLWEhPaHhrWDRiWWdaVDNGakxvY0ZTU1g4SFFOUWRzWTBBVEl6Y3hQczgtT01acHJFTVhNRDg2Z3NrSVlFSThtdG5qTWtGYjZoNEtNYzRHRmQtTWVhS2RYZXNMemEzNzQ4UnZUdUVpVUpLNlBFRF83dw?oc=5",
-   "source": "We Love Tennis",
-   "domain": "welovetennis.fr",
-   "date": "2026-10-11T07:00:00Z",
-   "first_seen": "2026-10-27T14:32:12Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Mouratoglou juge qu'Alcaraz, athlète Nike, n'est pas revenu à son meilleur niveau. Opinion d'un expert, à confronter aux résultats, pour anticiper la demande en produits signés.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "6fae03176128",
-   "title": "Prisée des runneurs, la légendaire Nike Pegasus chute de 30 % ce dimanche",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSG8xX3JEVHJnYkpBM1d0TktGQ1E0YXNkMVB6QWwxMi04TkRTcGwzSmpSOXFuR3NsZEFRd1Nza1B5b0dRdk4xdy1sa0EyNkZKYXkxcXlrVXo2UWpkUlZTY3hLUFBaX3JyclNTbDJ2RHhRbmRqX0NpN2dKMlVicWRkMVphc205a25oN21lMXJiUEJmeUVUWUFnWlRMSGJjZjlrLTVWWkRydUtaWWdUNVZUdVBuY2N5V19LbV9PMkJpSjgwZlE?oc=5",
-   "source": "20 Minutes",
-   "domain": "20minutes.fr",
-   "date": "2026-10-11T07:00:00Z",
-   "first_seen": "2026-11-05T18:01:49Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike polémique",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Baisse de 30 % d'un modèle running Nike ; signal possible de promotions chez Nike, sans lien direct avec le catalogue tennis de Tie Break.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E1"
-  },
-  {
-   "id": "dd11aab0bd95",
-   "title": "Six Kings Slam 2026 : nouvelle attaque à l'aéroport de Riyad avant le tournoi",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjZzUGRDbFlEQVhOY3BmS3hxdXF3VENPZXd3THlNQzZkcEItN1FCSURrSmNwLWFQN1czYzFVSFZZcUQ0QVhsSkRvbFhvVm1aeFFBRlZwcklUNHNtTUUtNjMtUGtLcmxyMGRrV0ZCemsydkhWWmRybUZTOWROM1JhZFIwdEdOdlduWnUtMTNMSDg4SDJabXZjNnRRVzJaUHBQaUJ0R0RYLUhyWHpDUTNKNTF5b0hFYlgwSWR2RFUySEF1dw?oc=5",
-   "source": "Univers Tennis",
-   "date": "2026-10-11T06:50:15Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Arabie saoudite tennis",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Une nouvelle attaque à Riyad avant le tournoi fait peser un risque sécuritaire sur l'événement et sur la visibilité des athlètes Nike.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "6318bcc548e7",
-   "title": "Ce modèle Jodan Spizike Low est le plus prisé des fans de Nike",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTVBvaThMb1VBUkhEWVZISmxoaTBMMkZGc0FkNVRIczlDaHFINjJLaVB5b0RBd1pjR1lTTGpuOG5mbFo4c3JkdC1MWjZUTEFkX3JjZHQ1NmpaZkZ3dG9OeGtwcThQdzJDUGkxOHAwN2Vic3V1NjJSSkMwMURPeFBZRThSeTg5UFlxWlJUbW1GbnNFdWdPRTBNaV9xcndPbFg5MlRPR0U0Nzc4bXBveWZ4cTlRWjNVLTNITFdrU2xMOWUtMWhUdV9WVmdBcTNGblYtVWRNZ0JjNA?oc=5",
-   "source": "20 Minutes",
-   "domain": "20minutes.fr",
-   "date": "2026-10-10T16:07:00Z",
-   "first_seen": "2026-10-16T22:52:00Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Alcaraz Nike",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Modèle de basket lifestyle Jordan, hors tennis. Indique une demande sneakers Nike, peu transposable au rayon tennis de Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "T4"
-  },
-  {
-   "id": "096c4ba07d41",
-   "title": "Tennis : Alcaraz et Vacherot réussissent leur entrée en lice à Shanghai",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPamIyNnBNV3NnTG0xdmpaQnB5SjZpTFk2SktMQ2x2d2ZIYXNXRTdwdHdtbGNEdmFfU3BlQmtzODVzZFM4MldJaDk4aTNHMF95aGhsTW9BcFZTYzdNWWVPdXRxUlBOWEsxNWtvQlYxRVFEa212WmUwa2YxQjMxaUpXVV90T2ZIWHUwN2ViVklEYW12M3NLOVY0b2c1Ukg5cmpoYmlfaThhdVVWREVaQTM5Z2N3bGdqU0M3SFVud09NNm9RM0lKODlqdV8xd1BkaV90MElR?oc=5",
-   "source": "France 24",
-   "date": "2026-10-10T14:31:45Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Entrée en lice d'Alcaraz à Shanghai : résultat sportif sans effet direct mesurable sur les ventes de Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "b5f4cccb23b5",
-   "title": "Masters 1000 de Shangai. Carlos Alcaraz lance son tournoi par une victoire facile au deuxième tour",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxORG1tc1MwSUhibTBpSWhacHZJcC1EdUpEc1ktUkxEcjB1eUY2UHZOMnVTLVFhN2Znc2hyTnZmaU1kOTRtaUZUb2NCOUR0blkyMWw4U1JhUklRT21VR2x5a3VOdGhnZWVTNE5UTkxaUURNNUZjUjE2WVNZR2xnd3RqYmcxaTYydE14SloyaFJCbUZFOUYwcXdMZHE0OWIyUEtQbVJRN1NEajhzNWZKZkpQTkhHUktKRDVlUmM3ajAtMFhlT240YjI3UW1acTBjV01td3d1NGNMdGprdDlHN1g1c01rZFBLTkoxSDZrMldFNWJaMmQ4N29YZU9xT1lIaTQ1UEU0eU5BWjZKZ21VY2Fhdm9icXFwc3ZmMEE?oc=5",
-   "source": "Ouest-France",
-   "date": "2026-10-10T13:14:43Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Victoire d'Alcaraz au deuxième tour de Shanghai : information sportive ponctuelle, lien faible avec l'activité du magasin.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-29T21:17:44Z"
+ "ai_updated": "2026-12-30T02:48:57Z"
 }
