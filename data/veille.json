@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:41:48Z",
+ "updated": "2026-12-30T11:53:21Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,121 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 6,
+  "added_last_run": 8,
   "feed_errors_last_run": 2,
-  "rejected_last_run": 483
+  "rejected_last_run": 465
  },
  "items": [
+  {
+   "id": "d7d3f1bf9eea",
+   "title": "Tennis : les sommes astronomiques du Six Kings Slam, exhibition en Arabie saoudite",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGRMMG1ZR296ZzdEc2N0UWdYM2hjclAwVV8yNzM5dHJmOVNRYXRQV0RHRFpMVl9ZUTRPSlpmY1dBQm54LUdFRjhHVmJwc1ZJVlkwQWZtS2xUWGtOQThxZEFlcnBpYktXTWhBdmdMUlFROURxQjc0cExQUGJLNXllWTd0aGcyRlYwbWpmeDRFRFcydW1aNTRjdnBTQ0Q1bzVnMVp3OFVmdktGX21BZE5LeVVaNjV5OXVHTG85SmtvUDlNOHdz?oc=5",
+   "source": "Le Figaro",
+   "domain": "lefigaro.fr",
+   "date": "2026-12-30T11:16:31Z",
+   "first_seen": "2026-12-30T11:53:21Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Exhibition financee par l'Arabie saoudite illustrant le poids du sport power saoudien ; effet indirect sur l'image du tennis que Tie Break vend.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "dee81a5eae06",
+   "title": "Lorenzo Musetti vs Novak Djokovic · Final · Six Kings Slam",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSEdaVFE5Ymt0di1pOUhyZENoNVRNekMzWkhVVVdReXYydzQyUndDS2M2VnFwZ2dLal9fYmp5MnVOU3hfVG5vZmRxV3ctSDV3Nm5RUWlZbHVfSWJNcVlaZS1vOXo5bEVPbXFrUDVLNHpuZDdvak56cmJDTlVvUENDVjB3WlNDcUlfQWlUdW1sY1VIc1V4OWJBbTNR?oc=5",
+   "source": "Tennis.com",
+   "domain": "tennis.com",
+   "date": "2026-12-30T09:16:12Z",
+   "first_seen": "2026-12-30T11:53:21Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Compte rendu de match sans lien visible avec Nike ; contexte du circuit d'exhibition saoudien, sans consequence directe pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "7032968110fc",
+   "title": "Vidéo – Alcaraz hué à sa sortie du court après sa défaite contre Musetti",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0VaNC1iejJDU0xoUnZxVHVPUkY2dC1TaElkbWF5RXJjUUVQREhPd1lpNjdvUmctRkpISTdNQ3BEdjJLZ3lZQlg1aEsyYUxKX2h3NUVRSGk0Tm9PdFVjX3VLaFUyc2VZMzdNazVhRlpjUFlVbEJCRFhyQW1td0d1QW1ON1AtWmVHdnFObUpTMA?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-30T09:05:08Z",
+   "first_seen": "2026-12-30T11:53:21Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Alcaraz, athlete Nike, hue apres une defaite : polemique d'image pouvant peser sur l'attractivite de la marque auprès des joueurs du magasin.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "63f270e1d6c7",
+   "title": "Carlos Alcaraz vs Alexander Zverev · Six Kings Slam",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQUdJRWF3TmdUS2RMYmp2Zk51SmNNRHluaGQzUGM0bWhvRHIyMjRfS0ZORWFzOEdiMTQzQUpTMTJzOUJpUUVVbDV5NGZtTjBvNnlKMm10LTZwc1kxOUNKaXVRVlZ6MXczcHU4RHE4TzVuUUZHTFMySE9rRmhITm16b0hKOTVCQkY1MVNKekN4YmZKeDJkUDhr?oc=5",
+   "source": "Tennis.com",
+   "domain": "tennis.com",
+   "date": "2026-12-30T06:07:36Z",
+   "first_seen": "2026-12-30T11:53:21Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Exhibition saoudienne opposant Alcaraz a Zverev ; visibilite de l'athlete Nike mais sans effet direct identifiable sur les ventes de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "b73ae6ea5342",
+   "title": "Faut-il s'inquiéter après la déclaration de Carlos Alcaraz, qui veut faire moins de tournoi en 2027 ?",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZC1aZGFwRk0yb0VZUGduMFl3elVLRFBiMGdzX2pqRjhBQXQ2bmNfQTI4ME1hSmZHNTA5VEtZd3Y2amxUMGJ2czFaVUpiNkZvQlQyZTdXQzNMZW9Ra2Z0c1BtazZuTnJBcmc2YTk1clNULXI3R3o2c0RTenRCckdzdmhidk12R3V3bnBnSGpYc3JvbEtMTlRRZUFzQ3RPbksycHp5MEE5QVFpazlwd0lMVDJYRGp2R2k2cG5aX29HclFMRUFBRFZnQ1FfU1pGVEk5VnFGZXFUQlRWYmR4UEE?oc=5",
+   "source": "L'Équipe",
+   "domain": "lequipe.fr",
+   "date": "2026-12-29T21:50:19Z",
+   "first_seen": "2026-12-30T11:53:21Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Alcaraz veut reduire son calendrier en 2027 : moins d'exposition pour les produits Nike, point d'attention pour les opérations de Tie Break sur la saison suivante.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "27b829d005b4",
    "title": "Alcaraz a changé sa vision du tennis après sa blessure : « Le plaisir est plus puissant que la victoire »",
@@ -148,6 +258,28 @@
     "r": 0,
     "impact": "",
     "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "07aedc79db27",
+   "title": "Alexander Zverev juge le retour de Jannik Sinner essentiel pour le tennis",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTXkxaHNmSDBIMmZIcXVRcmMxZ0dxSGpzTkRfcjU3MkdGX3BvLWtLRDQzeThyQWhKU3FNNG5RNE5EMU9RRTBCYUlpTnM4TnBtSTFaaGpLUjVCUW1CVUI4VHBWSGNGZDVwVU5GaEVFeHg1NGZiaXVuMWhScGppV2xHaDBJci1IZnlWR0YxMXNqSVo?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-29T15:44:23Z",
+   "first_seen": "2026-12-30T11:53:21Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Retour de Sinner jugé essentiel par Zverev ; un retour au premier plan renforcerait la visibilite de la marque Nike, mais l'effet reste à confirmer.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -2638,6 +2770,32 @@
    }
   },
   {
+   "id": "15e82c4aa86f",
+   "title": "Tennis : sept ans de suspension pour dopage, la sanction record infligée à Akira Santillan",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLVVTekFpUTZkZ0IwMUVJZDNtVk1oV3FWd1RFQ253MmE4VU1mOTFYdUd6aDJDeU03Tk5EQ3B4UUlQX0w5U0pCR3EyV0l1cEJnOXlpLXlKMzhlZGV2X2JycEdFOFRWdlBlYWNCOUNOWm5HSFREZ1FzMzNMYnFNUHhPZThBVTZGdkJ1Qm90SFR5dWxGMEMtcUVOa3FibnZ0ang0Y1djQUtsNlFOZ1VHMEowaktLQmZJYk04QWVKbXJlcEZTTkFkUG1LTWtBSFE3cDg?oc=5",
+   "source": "Le Figaro",
+   "domain": "lefigaro.fr",
+   "date": "2026-12-23T14:49:32Z",
+   "first_seen": "2026-12-30T11:53:21Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 8,
+   "signals": [
+    "sanction",
+    "suspension",
+    "dopage"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Sanction record pour dopage illustrant la fermete de l'ITIA ; impact commercial direct limité pour Tie Break, sauf lien avec un athlete sponsorise.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "479cd510f4bc",
    "title": "Nike envisage de rompre avec LeBron James sur fond de rivalité entre ligues de basketball",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbXp3SUdieWFOZTM5UW5wdlNPVllMZkRzWHc5ZEZQV1cwd19JSm1QbmhrTjNWTTI5aFc0cURTTnNISF9CMjRZcGdLX0RnTlZKMlZ2RDNlZjhvdkZOWmZLN0hUSVN1aHJ4dUVDajdDOUxNRnJHb2tpQ1Znd3dDOXF6YzdQdnlMV3N5azhLWTRDTnFjRGduSXdGUmZZWW9DR245YTQ5QkMtWFNsWDFhOXhENjJwLWpEeVg0X2ZfVm5kZjF5UDkySVlLQkp1bXVfajlsZTBR?oc=5",
@@ -2705,6 +2863,31 @@
    "ai": {
     "r": 1,
     "impact": "Affaire de dopage liée à l'ITIA, sans lien direct avec Nike ni avec la distribution ; contexte de gouvernance des instances du tennis.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "94bf391b2f94",
+   "title": "Dopage: Un joueur suspendu quatre ans a aidé l'ITIA pour une autre enquête",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOVpPQXYtY1hqYzJfYjBkd2dna0ZaeF80dGsxVmt0NmFzUHc0QUd0SC1MODdlZVVnQjkyV2pZTUFscDBjQjFjLUZUZlpUTXI0Q3NrRE5ScldiR2Y1S2hnZUdSYnlSa05oWXFISlhLblJUMHktVVVMazRXSnZLeWJaME1HUTZOUU5DeWJMeHNxQnNPby1HMkg0amFFUWxMZVljSWZmWXZGT0lrcmFmZTZkUjdXWU1FUmJI0gG4AUFVX3lxTE5IdFExaVQ2c3pWSS1nX3ltZmhNUEhXTHBnNmVhclhDOUoxZGsyMFRBQ3ZxWXFxQ2VYQzhsUmpFcTR3c2pCMXYwVGVQSHUyTmJyODMtSUNUNkhTTVQ0RjgyYmdXb01uN3FzMkdSSU1ocW0tcXlTV1RIQ2YwMTVJaVhBSVVKM2xuVlNlU24tVk5pcUxMcWtobDZOaFFTbHpoZ3NoZkVYcldzUVE0eGtPblZXalJlMXVLNlk?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-23T13:36:00Z",
+   "first_seen": "2026-12-30T11:53:21Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "suspendu",
+    "dopage"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Joueur suspendu ayant aide l'ITIA dans une autre enquete : signal sur la gouvernance antidopage, sans effet commercial direct pour Tie Break.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -33953,182 +34136,7 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "58bf1827fee5",
-   "title": "La grosse colère de Carlos Alcaraz lors de son troi­sième tour : « Je ne peux pas jouer comme ça ! Je ne peux pas ! »",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUWxTX1ZuTnVkMnlOWVBUSUhmdTZaaVRFZGhhRHpSSDJzNGQxRXNQZzdnY3pxVGlFY1VMWVA1NFJoeEViWVJPWlE0SWRVSnhjUW9VcTIxVXJ5bWM4eHBjTjU4cjlVQnF4dldUekIwMUMxTW9QNDhwWjljUW9lWGN0SlZiMmlJUDdSTXJfQlFWVkt1NFNHcGNqNHFNSXQybGVlM2JhQWVLTmpRcGFqRkhPWko1X0kzZFZ0c0ZUUndtM3ptbmk3X0JwbGw2QjdhU2Q3QTUybjhrOW54Z3ZDYUx1UG5VRGp1UQ?oc=5",
-   "source": "We Love Tennis",
-   "domain": "welovetennis.fr",
-   "date": "2026-10-12T07:00:00Z",
-   "first_seen": "2026-10-24T04:37:08Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Alcaraz blessure",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Une réaction publique forte d'Alcaraz, athlète Nike, peut nourrir l'attention médiatique autour de la marque, sans effet direct avéré sur les ventes.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "041df3bcefed",
-   "title": "The five key questions facing Newcastle five years on from the takeover",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSkI5NC0xb3M3VV80SXZNMThQdWxtN1RYd0xwOVg3SVJHUE5RemdKY2RoSnRxQURSRGZKak1BTGJNSk53TzFDX3QzNFpTbTB1dmEyT1FCR0hQWC1HZ3FmSWhvckllZXRpUmZsRnA3cVFIeHBoUzdKeHIybmUzbGJFa1czLXVza2VfX1U4?oc=5",
-   "source": "The New York Times",
-   "domain": "nytimes.com",
-   "date": "2026-10-12T07:00:00Z",
-   "first_seen": "2026-10-24T11:01:15Z",
-   "axis": "E3",
-   "lang": "en",
-   "query": "Saudi Arabia tennis PIF",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Bilan du rachat saoudien de Newcastle, utile comme cas d'école du modèle PIF, sans impact direct sur les ventes de Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "857bd5e01ea4",
-   "title": "Sinner blessé au genou : Ljubicic fait un parallèle avec Federer et livre son analyse",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcWRHaTM4NmFaWHR6aWtmWGRrbjJCekx3eHMzdTFOWHdwalpkTkRVeUNYV00wZVdUOFhoQ2I3NjdBaWdLd3hxNWIwWG5ONmtVU204a3Y2cEQtTFg1NUNzbWxET2Yxd0VKeS1IbExJaGNjTm04QTVoN2ZwTEthY1ZBb1gxT25QNTg0Yy1mSDByZWk?oc=5",
-   "source": "Tennis Temple",
-   "domain": "fr.tennistemple.com",
-   "date": "2026-10-12T07:00:00Z",
-   "first_seen": "2026-11-05T09:29:54Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Sinner blessure",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Blessure au genou de Sinner, principal athlète Nike : impact potentiel sur les ventes de textile et chaussures et sur la demande pour la saison.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "c9e4ccee21aa",
-   "title": "Paris sportifs en ligne : le PSG, les Bleus, le tennis et la NBA… comment misent les Français",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVlNJamF2UUhkc2lBRFk4Z0RpS3BjRG9GWWdPQWlOQWpNdERueEQ2UEhNYzdyMzJSR25rLWVPVEhNOV8talBTS1o4R0s3ekppVVhEWWlMSTA4aUJOc1JmdGJBMURUMVdyazVKOUthZUhhSHdxcTJFQnNwR2UwX0F0M3ltMXhscmIyRmdDMElsZnNfRW1KQTdBc1FQQ2Z3Z3haR1FSdWFGR1g4UGlKdXRfRlRpU0o3SjFsUGVabWt6Y1FwVGx4T0NmTHpRSUlBLXlZSWtPbUpwUDhCcGJEN3h2Yk1uWGQ4emJRTHN0NHhyRE5mOEN0bFE?oc=5",
-   "source": "Le Parisien",
-   "date": "2026-10-12T06:05:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "marché du tennis France",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 0,
-    "impact": "",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "7e025fd675c2",
-   "title": "Nike fracasse les prix : les baskets Air Force 1 passent à -30% sur le site officiel",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUGMxRGs0eFk0b2VQbjR6TV9IdmJ0S1RjdzRzX2RhNUJxWG9tYjBUbmJyZGlJd3o4SS1tdnpndkU4RW83X0NRQ0ptb09OVll1S3VzNFdsRkZyR19tU3FmOGNaa29BcWp1QlV4b1A2YzJXcEdMVnpZR0VxdFpqclNPMlhha2pYX1VmRUNseGE2RXFJZ010dVlxaTZYX2NqbVhuTDBUR1NqcHNRTENkMG84ajNYVkZJcURnQVlKdllYTURUdl9Xb1JQRA?oc=5",
-   "source": "Le Figaro",
-   "domain": "lefigaro.fr",
-   "date": "2026-10-11T17:32:00Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike travail forcé",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Baisse de 30 % de l'Air Force 1 sur le site officiel Nike : risque de pression sur les prix et les marges des revendeurs comme Tie Break.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E2"
-  },
-  {
-   "id": "83f3ebbd9eb4",
-   "title": "Tennis - Masters 1000 Shanghai : Arthur Gea accroche Ben Shelton et un premier Top 10 à son tableau de chasse",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcVhRQk5CX1hVQ2dxdVJVaklTN0czS0FMN2pmRUlVRURBdHZtWmNYSE5EakFpaDdRWTlkTWxsRV9wdHhvY2dwV3JFMXB5Q2hkT3dpWTdwWUw2ZHUwa1B2TVltakk0X0lMQUdBeGVYY29XNThFb3E1TFY2M0k5SnZxWmNkQnNjWHhMZzcyMmRFLWJqYy1KeEh0UmgzcXBHbmltdFI4RlUxSGJDTGItZGNMeEYyZkxRVWpaRlpHY3ZaNDRDcjVEQzdqMVhHVG5La2h3QWpuZk9PY04zOXgxUHNudWlvQ3VFak9QaEhmUQ?oc=5",
-   "source": "Eurosport",
-   "date": "2026-10-11T09:22:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Masters 1000 Arabie saoudite",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Performance d'un joueur français à Shanghai ; lien avec les athlètes Nike non établi par le titre.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E3"
-  },
-  {
-   "id": "376ce7560c47",
-   "title": "Six Kings Slam 2026 : dates, joueurs, format, prize money et diffusion TV",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSWE5cEE3SXJmWlJFUVBGNjgxZ202VjIyN3pTWHZFSkFoRHBxcmFpS05BNXJJZ1Z2UGZfUS1GZGdkWTQ5d3F4NjlmbVFIbk1yMHlwYkd3Snd2U1ZwUDJCbUlBNFgwQmxOWmhSN3hxWVN3Sm1ma3dsTlZOZC1vSTBaU0lFTXZBd2VEZkVFV051VjZvc3ltOHNUa2ZGQVc3QW51Zk4xaS1NdlMycUxvT2s5c1ZWZmUzX2xiak14MlV1NA?oc=5",
-   "source": "Univers Tennis",
-   "date": "2026-10-11T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Arabie saoudite tennis",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Le Six Kings Slam, tournoi saoudien, s'ajoute au calendrier 2026 : il peut attirer des athlètes Nike et modifier l'attention médiatique du tennis.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "9a7b1f992bd1",
-   "title": "Jannik Sinner : pourquoi est-il absent et quand reviendra-t-il ?",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQempyMmNvOEFZeFdsRUdIZkRoQm1McDV1bTJrR01lNzQ1aXpfOEFnaUI0WkdlM1prV0JRZG5abHY2a2ZvZ0F6aVR2aGw2Ry1oM1FzUHlsaVFMTjRfTXZVMUZIRlBNT0RCUmkybUNQZnBDWE9NcGU3Y1EzNEFHZFFxMS1fOXNxbHRhOGxJc1BWS2RNek0ydk14TVY4dWF5VWxmcUV2T01hTkZ4bkx4TWpTajQ3TjZmZVBXc2Jfc293b08xZkpOUG9yUDlFY0d2SXc?oc=5",
-   "source": "Univers Tennis",
-   "domain": "universtennis.com",
-   "date": "2026-10-11T07:00:00Z",
-   "first_seen": "2026-10-20T11:37:27Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "Sinner blessure",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "L'absence de Sinner, athlète Nike, peut peser sur la visibilité et la demande en textile et chaussures Nike. Le délai de retour conditionne la saison et les commandes.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-30T02:48:57Z"
+ "ai_updated": "2026-12-30T11:57:46Z"
 }
