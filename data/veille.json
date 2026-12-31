@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:02:57Z",
+ "updated": "2026-12-31T09:26:17Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,55 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 12,
-  "feed_errors_last_run": 2,
-  "rejected_last_run": 455
+  "added_last_run": 6,
+  "feed_errors_last_run": 1,
+  "rejected_last_run": 521
  },
  "items": [
+  {
+   "id": "da27b8875276",
+   "title": "Sinner fait le bilan de son année 2026 : « Je me sens incroyablement chanceux et reconnaissant »",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNczJtN1d5Uk1oZDlVbERiU0Y2WTFWTU11eFM0UXJmSDhNM0RCNmlNSkFnSTVQSlZITkh6Yno5R2RyU0RDV1BRQmZtUEVTdm9FeWlJU2k5YmdvSkpOeF92eHFhQi1pWk5EbVlYYU1KR0c0ZzZUdm1vUzNkZHgyQ1YxVU1QQzI0MnFPYWF2SElpQ1JUQQ?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2026-12-31T08:47:32Z",
+   "first_seen": "2026-12-31T09:26:17Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Bilan de saison de Sinner, athlète Nike de premier plan : peut alimenter la visibilité de la marque en magasin, sans effet commercial direct mesurable à ce stade.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "ad4b876f6b84",
+   "title": "Sinner reflects on 2026 season: 'I feel incredibly lucky and grateful'",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMzlrZ29qLV9MaENkQjdHbm84OERjb1NnRHZVcUZ6ZWt2cFNxOF9GNmtpcHJ3SHZHMUlDYTJiTHBUcDE4TTMwZXpMQnZpWERFZkRUY1JfZXBzd0dYcG9CMEpqT0lLSmI1SFFrbkNRekJ4U2FPYjJlN04tVWdkZWJMVk1TdW02SkRKcFJMV1VVeHk?oc=5",
+   "source": "TennisTemple",
+   "domain": "en.tennistemple.com",
+   "date": "2026-12-31T08:47:32Z",
+   "first_seen": "2026-12-31T09:26:17Z",
+   "axis": "T4",
+   "lang": "en",
+   "query": "Sinner Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Doublon en anglais de l'article sur le bilan 2026 de Sinner ; aucun élément nouveau pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "d9424e80a044",
    "title": "Will Outdoor Consolidation Continue in 2027 ?",
@@ -35,6 +79,50 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E1"
+  },
+  {
+   "id": "8cac9e9a578f",
+   "title": "NYダウ続落 、 493ドル安 半導体 ・ 大型ハイテクの一角に売り",
+   "url": "https://www.nikkei.com/article/DGXZQOFL3101S0R31C26A2000000/",
+   "source": "nikkei.com",
+   "domain": "nikkei.com",
+   "date": "2026-12-30T22:15:00Z",
+   "first_seen": "2026-12-31T09:26:17Z",
+   "axis": "T5",
+   "lang": "en",
+   "query": "Nike (shares OR stock OR wholesale OR earnings)",
+   "origin": "GDELT",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "832c545a20b2",
+   "title": "“I left home saying: I’m gonna get the six million”: Musetti, the underdog who gave up Christmas to win the Six Kings Slam",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTnRmWkg3cUtiYUttVUlYOW1iekYzMkpBRnVpazY3X3d2VGppenBiRFhjcEp6ZHZ4SDdGaEIxQndteFNNc0ZYVkhQS081VGFyYndNOTZWc1FNeUdIVUJpQjRhQWZDOXdYV3dMYURxbGZ1U0JkaHlqYmQtYUFWVzdPc2ZSdFUxUTNrSWdaU0hwZmdqUU0yTEM0YjZOS0MwODVLMUtsd0ZHZ090LV9aYTBINmJYV09janZzQ1RhUnE3MndJeldVak4tc3EyT3lXaE5XUmcwNUhJRFByWElEeWJqc0V1YXdtSlFDQmQ3amxsS3dHbzQ?oc=5",
+   "source": "Tennis Majors",
+   "domain": "tennismajors.com",
+   "date": "2026-12-30T22:05:29Z",
+   "first_seen": "2026-12-31T09:26:17Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Victoire de Musetti dans un tournoi d'exhibition baptisé Six Kings Slam ; lien avec le tennis financé par l'Arabie saoudite à vérifier, effet direct limité pour Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "aff69255ba4c",
@@ -304,6 +392,31 @@
     "r": 1,
     "impact": "Règles antidopage 2027 : effet direct faible sur les ventes de Tie Break, mais hausse des exigences de conformité côté circuit.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "6db8a95f6986",
+   "title": "Drop in India’s Effective Tariff Rate Could Provide a Boost to Textiles and Apparel",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVVVRktfc3dKNzhXZ1d2aDhpWUxHbF94dFc3SzRqYWhNQUVTSTIydmJnN2RMYzhZZjBwTjRONjcyaHZHT0FqY2JjWTdtekwyVS1rN2ZwaGtSNFRXOFBsSk55U1VCaGIzMjNNczBHU3RoWkxrSGdoRm81NzdWYUNlbllzQm9GbnU3Y1FPeFZwbG9xQlQ2ejEyVHRNYWk0X1JqdXE5NkkxR0Z4Tmw2blgtODllTFpYT3RHLWI4?oc=5",
+   "source": "WWD",
+   "domain": "wwd.com",
+   "date": "2026-12-30T13:05:41Z",
+   "first_seen": "2026-12-31T09:26:17Z",
+   "axis": "E1",
+   "lang": "en",
+   "query": "EU US trade war tariffs apparel",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 5,
+   "signals": [
+    "tarif",
+    "tariff"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Baisse du taux de droits de douane effectif sur l'Inde pourrait réduire les coûts de l'habillement ; effet indirect sur les prix et l'approvisionnement textile Nike, à confirmer.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -8032,6 +8145,28 @@
    "ai": {
     "r": 1,
     "impact": "Litige de LIV Golf, circuit financé par l'Arabie saoudite : indice du coût réputationnel du sport power saoudien, sans effet direct sur le tennis.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "f23e8f188976",
+   "title": "ATP > Patrick Mouratoglou sur le moment où tout a basculé pour Jannik Sinner : \"C'est à cause de cette chute qu'il s'est blessé, même s'il a ensuite remporté le tournoi\"",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNY2oxQ0hMYkw5ejdCVFFzTUVBM3g5YXl5ejYzMW41eHgwN1JsMjJsbzdyUXotMVpqR3V2ZVUxT0xzMld5ODMwNFg1TlpObll3VEYyd0RVMmpaTUwtRlRuS1dobDVxRjJNaV9ubW9kUmVzU2pNWGUzOGFybUMza0xsamZZaDlrb19GZ0RfRnZya1c5bkhIOE0zUE9kbUp5SlF2RHNDNmYtNHpqYjd0NTNvWXNPbER1eWpJZExKQ2JMU3BTOHFkeVpHTGFpUXZxQ18wQ0FzRTEwRWlMUjl2UnJJTmVOUjFzam14MTdkMF9mSUpXdUZsTk5Rb1VsaTN5U2NDNWtGcWxmdE5SSEpjVVRLN3ZwNjc?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-15T08:00:00Z",
+   "first_seen": "2026-12-31T09:26:17Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Analyse d'une blessure de Sinner, athlète Nike phare ; une indisponibilité prolongée pourrait peser sur la visibilité de la marque et la demande en magasin.",
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
@@ -34013,150 +34148,7 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
-  },
-  {
-   "id": "66bf46478255",
-   "title": "L'ITIA confirme que Gaël Monfils est aujourd'hui officiellement à la retraite | Tennis - ATP",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUzlmbjdQZG5ERGp4RTdnVk90MmpYY044ampPQnNZcko4bGFubzM2TWR1Nmlva3k2VW5yNGc4MUY5Q3liZVIzT3ZIY25sQ3FuRFViNC1hRFFRcGJnN1RlU1RlNURNcGcxX2M4MjgtYXI5dFZaY2dTX1IxMWJNWE1RdHllaF94MmlxWWlhWVNqYnNDYm9jc0xSc3pWWkNydmRMOVYxRFE3QUxaLXBUeDVxZjFwZFgyOEFLRWh2UXFJVktOTDJ3?oc=5",
-   "source": "L'Équipe",
-   "domain": "lequipe.fr",
-   "date": "2026-10-14T07:48:12Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "ITIA dopage tennis",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 4,
-   "signals": [
-    "retrait"
-   ],
-   "ai": {
-    "r": 1,
-    "impact": "Retraite officielle de Monfils confirmée par l'ITIA, sans lien établi avec Nike ni avec les ventes de Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E3"
-  },
-  {
-   "id": "c7386b38bf5d",
-   "title": "Gaël Monfils officiellement à la retraite, l’ITIA confirme",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlg5QTNFbzNJRGFqUXRKWG9MZW9qekJ2MFJyM3Rqd2VyNlEyU1J2QW90VWNzdHh6ZFJibmc1b2JfSEJHNmZXa3VLbHMwakowOTB4Q19zcThRaWk5NzRCTE04Rm45NmYtV05DWWpuRnpOSWg1Y3hnZ3dJZERDTXp6ZDlwX3ZZUmpLdzRCdGxR?oc=5",
-   "source": "Tennis Temple",
-   "domain": "fr.tennistemple.com",
-   "date": "2026-10-14T07:46:34Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "ITIA dopage tennis",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 3,
-   "signals": [
-    "retrait"
-   ],
-   "ai": {
-    "r": 1,
-    "impact": "Retraite officielle de Monfils confirmée par l'ITIA, sans lien établi avec Nike ni avec les ventes de Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E3"
-  },
-  {
-   "id": "340e2b2e848f",
-   "title": "L'ITIA confirme que Gaël Monfils est aujourd'hui officiellement à la retraite",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY1lrVFlaN2FTa016Z3poS0dUbl9mdUdwLXJxSXN1eTVPR2l0VWZEc0tudUdaZWQ5cUM4OVBUUGI2OXFnVUJiZ0xTa000b2dYa3dtU3hlU05oeXZhQjlYOUhmWHJKajFCOG1XMlZQVndoT2UzNU9kWlM2ZFBHVXQydkk2N20teklobUgwUGVnWFp6bDJjZUs4NnNDSDkxZEpRclNDTkFSRWZiZUIzS0sxdEF0dTJwVDByX3RQbnB6bHZTY2xT?oc=5",
-   "source": "L'Équipe",
-   "domain": "lequipe.fr",
-   "date": "2026-10-14T07:18:57Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "ITIA dopage tennis",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 4,
-   "signals": [
-    "retrait"
-   ],
-   "ai": {
-    "r": 1,
-    "impact": "Retraite officielle de Monfils confirmée par l'ITIA, sans lien établi avec Nike ni avec les ventes de Tie Break.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E3"
-  },
-  {
-   "id": "8f4aa269f730",
-   "title": "Six Kings Slam 2026 : nouvelles dates, joueurs, tableau, prize money et diffusion",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc2YzU0ppeXp2SlFsZWNqQ3IxNWxNdDNqMndsanZXeVNkaVAyYVFJbzdRYkR2NkxPYmZ5V0JabjBjRmtFemRreTBLY2ZZZlhkUXViaHJjbC1feXVCa2JDTV9NUjVxbDA4SG9yeXZvNjRlLUZqQktxQ21IVGFKMFlUclAwVVhzem85UWRfNi1hOFRBWEpaSjc0STJDODFNa3lLcDFQU2RoLVF0N20ycHRVellWMU9GNnpEOWpsYTYzSQ?oc=5",
-   "source": "Univers Tennis",
-   "date": "2026-10-14T07:00:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Arabie saoudite tennis",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Nouvelles dates et diffusion du Six Kings Slam en Arabie saoudite : exposition médiatique supplémentaire des joueurs, dont certains peuvent porter Nike.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "29dff7e6a6b6",
-   "title": "Le soft power saoudien écorné par les attaques houties à répétition",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNGp3anpzX0hiYi1VQ0ZyMEpZSkg1aEJNRDhnNnlJaXprZ3JkVEVzUE5UU1ZuTHdZV0ItaVhtWHBhRk43T3FWVDVITDFLamg4RzltRy1DdENXX3p3emZWcVNZYXpYb2VNRS12LVUtdlphRklhUHI4ektUcUo2MGNKalI3U2c0bG45SnhfOGFFM1p1Qnd1LUtGdmF1R0tMYlBLT3gtaVJ4amR5c2FrSjB5cEVnbU5CVlg4SHRwLW1GSnRYd3MwRS1DNGhqbWlZODhZZkEyZ3Jtdy13UQ?oc=5",
-   "source": "France 24",
-   "domain": "france24.com",
-   "date": "2026-10-14T07:00:00Z",
-   "first_seen": "2026-10-25T16:20:01Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Arabie saoudite tennis",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Titre centré sur le soft power saoudien, sans lien direct avec le tennis ni Nike ; contexte géopolitique régional à suivre pour le sport-business.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "a33a78e85865",
-   "title": "Tennis. Gaël Monfils est à la retraite : le Français plus autorisé sur les tournois ATP selon l’agence antidopage",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPN1NDcXd6OFpCTDMxNGpHWktfRUVWVzJsYTZ1emJBZFdCNTZHSTFqMVhMVjZhWERCdXlJdUNMWXE1OUtnZG1lZkpNODBHTFJJRzlxa3BJRXFkRHJJRGhlMDlVNjh6UkFmOU1tOWlrcTNfTHgwVDFIZWpOYkxHTEdtcEFFM3dPMndQcnVsVTJfei0wSkROcEpQM2JHc0VHbDZkQVdmTHFHVlkweE12UWc4ekw0NXRaS1pXakN0MVZtUDBSVHAwRmdmbkFuYnRDUVlYcjQxZUIydHNHb0NBOFJ0MGt4X3FCNU83LWdwY3B4Q0dmUVUzRDhsT1FEbmo0NnlaSm9VWjkzODRwSWpvVFZaSmI4LW9CajlsakRGWkJVZTZVX292cDNv?oc=5",
-   "source": "Ouest-France",
-   "domain": "ouest-france.fr",
-   "date": "2026-10-14T07:00:00Z",
-   "first_seen": "2026-10-27T07:52:34Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "ITIA dopage tennis",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 6,
-   "signals": [
-    "dopage",
-    "retrait"
-   ],
-   "ai": {
-    "r": 1,
-    "impact": "Décision antidopage sur la retraite de Monfils : impact indirect pour Tie Break, qui n'en tire pas d'effet commercial direct.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2026-12-31T01:07:57Z"
+ "ai_updated": "2026-12-31T09:29:59Z"
 }
