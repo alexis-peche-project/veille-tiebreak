@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:55:07Z",
+ "updated": "2027-01-01T16:42:07Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,166 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 5,
-  "feed_errors_last_run": 3,
-  "rejected_last_run": 454
+  "added_last_run": 9,
+  "feed_errors_last_run": 5,
+  "rejected_last_run": 439
  },
  "items": [
+  {
+   "id": "9d34e2bf565f",
+   "title": "ATP, Economie > Holger Rune quitte Nike pour une autre marque avec un contrat colossal à la clé",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTGtxdWN1djVqUWdwZkI3eUpoRHVkMnl3cUszQlA1TEtlb3NFbmdMalJDR3dnWDRkTWVyc1Y0Mjh4aWtscnVvVkNrX0xveWZjelpnY0FXZTZYTEJuQUVzbGRFNFhOWG9ySkladDhrSzlkYWtlU1k5YWYwdEdaT2ZFS1ZWNzFBWlYxR21QcVVfVEwxOVEzZm5La1Rka0hpT04wOERMUFFaWHZmRjZmQl9zUg?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2027-01-01T15:46:00Z",
+   "first_seen": "2027-01-01T16:42:07Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Nike perd Holger Rune au profit de FILA : moins de visibilité Nike sur le circuit et possible recul de la demande en textile Nike chez Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "89ecb6da44ec",
+   "title": "Holger Rune quitte Nike et signe un contrat XXL avec Fila",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaDlPekNKWmJhRmtEX2xjc1FKMGU0WXZTT0k0ZEpwVmpXRTQtdXd2WHlrNEF6MkJaRXdiOWYtcjBjemxvdExNcGNqR1p0dWFoVkZRLWJqSHhjWTJhMndrb2ZVUWhLcWJYZHZONl8xYzRUbTBOcHpjeFZZZTFQSGJpem5pTWVpWUFnWkFGZzNBSQ?oc=5",
+   "source": "Tennis Temple",
+   "domain": "fr.tennistemple.com",
+   "date": "2027-01-01T15:40:18Z",
+   "first_seen": "2027-01-01T16:42:07Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Nike polémique",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Même départ de Holger Rune vers FILA, rapporté sous l'angle d'un contrat XXL : confirme la perte d'un joueur Nike pour la communication en magasin.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E1"
+  },
+  {
+   "id": "e816cec9c132",
+   "title": "Holger Rune quitte Nike pour FILA : les dessous d’un contrat à 35 millions de dollars",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVklNY1BuOEg1NE1HYWdtTzdaWmNRdmJlakNkLTVPMmU0eVNpbjNzd0hmOGRENEJodFhKdTYxY253M05zM09YUzRBbFVFSnZrOGNuUVdOSXp4YUFEbnRIbW5BaUpBMWwwRHhZNDQ2OWpKMHhITG5od0wwQ0tWdlV1T0RBS200dzdBTXpURVdyZ2gzZloxdGc?oc=5",
+   "source": "Univers Tennis",
+   "domain": "universtennis.com",
+   "date": "2027-01-01T15:36:33Z",
+   "first_seen": "2027-01-01T16:42:07Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Contrat évalué à 35 millions de dollars avec FILA : indique le niveau d'investissement concurrent qui peut faire basculer des joueurs hors de Nike.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "a2983a22521f",
+   "title": "Open d'Australie: Carlos Alcaraz : «Je ne peux pas laisser Sinner dominer...»",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdlVrRXg3M3VZcUxlaU9HS0NzdWh2cDFmaXJzZVNEbDB6eng3LTQzWFI5aENmX3ZxZnF4U0RtN2JYWVlYajN5dmc0TWRWZVRCYXRwRUZFdlN0WWo2VlhHUV83MkFoODlYNFZZYnZzdjdyZ1BIY3BUdEFVX0dySXlyVjY2ZVBzZG80TmVudU05a0JlSk5mRzQyc3dBa3JoRzF1S3pNVm4yYjdVOUJqYU9sTk03Y9IBswFBVV95cUxOaDU0NDZneWk3amVWN0F3TTAzU01hRFhxWmRBY2JGQm5WMHpxbW1KRE1oWmpIclhpb3RUVEp1N05KelNqbmtSb1VuM1hpN0duWXpFQ0RzeGUyWlhCb2VDa3BrWUJTcTI5OUU5dDd0SzR1TVdMZHZjU0ZQLXgzTjhvbVoxRGdvbWJxdmtMVFdpYk5HMGs2aHVKcVI5TW1zbjlDQWF0SEM0MHJhdUFOZ1ZwS2VzMA?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2027-01-01T13:04:00Z",
+   "first_seen": "2027-01-01T16:42:07Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Alcaraz blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Rivalité Alcaraz-Sinner à l'Open d'Australie : levier d'intérêt pour les joueurs Nike en magasin, sans effet mesurable direct sur les ventes.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "50326029cd37",
+   "title": "Une raquette en or massif et plus de six millions d'euros de gains pour trois petits matchs : le jackpot de Lorenzo Musetti lors d'un tournoi en Arabie Saoudite",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNNk1Kd3hyUWF0ZmVXcU1rekd4emowNTZYekh1VkZOMkcwRjNCTFp3Zmp1Mzl2NEUzM2tSOTZsMk81SUMyRG5tYzdMTUQ4ZFFEM1dCMjY5amxkZ082TDdQZl8ybUFOWkVLa2xqT2FoRzNiU01XWjZzcFRqcVlqN3ZBaEVpYkVhQnRWVGRIeDNxSE1fSHhhTTUzLThEeEg4VWRjWldualA1S2xONzU3bWc4NUhQZGNhY0UzaVpSbWRtN2dsRTIyWHlObjdFQzV5LXd3cXRGMnZWeURraE1CbGhsaEtHMVU3MUJaUU9WQmhSOUJUU2NhNDZJNlE4MGdQVVhHcEx6OU1uUmJyNjc4MmdYalJ4V1hCX0M4OGVoZGk2Y0QzUQ?oc=5",
+   "source": "ladepeche.fr",
+   "domain": "ladepeche.fr",
+   "date": "2027-01-01T11:01:00Z",
+   "first_seen": "2027-01-01T16:42:07Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Arabie saoudite tennis",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Gains exceptionnels de Musetti lors d'un tournoi saoudien : illustre l'attractivité financière du sport power saoudien, à suivre pour l'image du tennis.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "36c2f05d96e5",
+   "title": "France: Manon Léonard a fini 2026 sur un titre à l'Open d'Argentré",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1ViYVF4T3JxSmZ2Zlg2dnlVXzNfTlBndnhVS21VaUZiby1JVzYwckpPbVBlTnpyRGZuN2M1blVVdTlzdFluRW51MWUzZk9sMXMxd0VyeTFLalQ0ampPWkdOUVhRVmdFSnVTRnM4RFQ5Rm5aMmp2N3ZQZ2YxbVAxdzZxVmJGX0h1UHRlM2pFWktlcVE2RmNQbUNhS0dvLUZTeG80MzhPOVVaQkVTRGfSAa4BQVVfeXFMTTd2YzZHdVROekpvaVVSdWk0Y2VpTGFPUDNQSWRHRktGc216RGZQVVJEdEVhVVVpYnE3TFJpR2x1Nkx6WGFELWUzcjNkR2xtaFZBRktxRGx5SjNib18yUkZnWjdHenhJd1hpcGlnaWZsV3lkOVY3MEx3cHVpNF90NGtiOHJlOEgyVEdHZFhXeDJoQVh3YVgxeU9Ua1o5UnV4Rm55c29MUWx2SHRNSjdB?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2027-01-01T10:34:00Z",
+   "first_seen": "2027-01-01T16:42:07Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Titre d'une joueuse française à un tournoi local, sans lien direct avec Nike ; intérêt limité pour les ventes de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "55163093904d",
+   "title": "France: Nouméa rénove ses installations et envisage un tournoi féminin",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWlU4Y0NYVHlmME9iV21sM2hZdzlPdjh6aU53bWpNTWhCVXNxUEY3dG9XUXVUMzd0aF90bnd5WXhickdPbzdVWnpNaEc1b3Vua2xVeEYxUEs4SkZkWVlWNFg1S21WUzlBQlp5aG9SQ1hiek5ULW9ZSVo5R0JMY19YOGdCbzg3MFpIcVEwa2h1Sm5QUm9pY1dFR0M0dXItM2ptZm83RDh1akpaNzZ1Nkp2SkVuY9IBswFBVV95cUxPN0NmMmdvYUtyVXVLME9KbENFN1haOTJiNk5jSmt1UWFQc3RyeDAyQU5qUURLWjNOTk5zX3JxZW1Db0trRTNUT2F4dVhxeDZ3TFpYOXRudTVvTjBiVGxjamduSnJlckJCbzZqZWNsbWJrNlNPTkZGc3l0ZExIUy00SHZVTFFZZkJHay13a1JsbGVtZjh4bzNvS1FnRlM0Z3c5YkhweDk3aWEyWEVkT1JWbjVMOA?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2027-01-01T10:14:00Z",
+   "first_seen": "2027-01-01T16:42:07Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "marché du tennis France",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 0,
+    "impact": "",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "7709b87d3601",
    "title": "Les difficultés rencontrées par Nike et Lululemon illustrent une année difficile pour les détaillants spéciali",
@@ -75,6 +230,28 @@
    "ai": {
     "r": 2,
     "impact": "Les tensions annoncées sur la main-d'œuvre du secteur en 2027 pourraient, si elles se confirment, allonger les délais de production des collections textiles Nike.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "d50d6a15e8e8",
+   "title": "Une aubaine financière: grâce à sa victoire au Six Kings Slam, Lorenzo Musetti a presque quadruplé ses gains en 2026",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNY0V1SFNXb2dVUUppdVA3VHB2V25NaERzNXVfZDhFTW1oMkY4SUVNUzFrODZBNDEzM1lINTNnQkZsTDFidFZkQ05QZjVjZ1BzMjE5eWdVb09LQW8ySVI1VmhvMjdFNDJuNUYxZDNBLUlEdWJ1bi04Y0wtbUZienZGeXoyM0ppZ1hvZndKOHVnOFZXODVjWm5vV1hFeGJMTGVYbjB0enN4UVMtR29PbjZQNTBnV1dpV0pnZlJUVWVoYXFGbGE5RzlOVXFHbnVUTWdWSmVJT0NBYllNdTJhTkJiSFB3WDdJc1l2bEgxREE4eTBVZmZrdVBCMzhYSDYzQQ?oc=5",
+   "source": "RMC Sport",
+   "domain": "rmcsport.bfmtv.com",
+   "date": "2026-12-31T12:34:31Z",
+   "first_seen": "2027-01-01T16:42:07Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 2,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Gains de Musetti après le Six Kings Slam saoudien : montre le poids financier des exhibitions soutenues par l'Arabie saoudite dans le calendrier des joueurs.",
     "signal": "faible",
     "model": "claude-haiku-5-5"
    }
@@ -5074,6 +5251,30 @@
    "ai": {
     "r": 1,
     "impact": "Forfait de Taylor Fritz pour blessure à l'entraînement, au Six Kings Slam ; effet direct limité pour Tie Break.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "6bc5e69f1f94",
+   "title": "L'Italien Jannik Sinner, no1 mondial absent du circuit depuis son titre à Wimbledon mi-juillet, ne rejouera pas en 2026 en raison de sa blessure au genou droit",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQRE9GUjk2OFlRcjUxQVY5YXFBX1c4cVl5UUtMc2lzdTRUV3MtWDllZWt4bXEzUzhteTNmRkRhZnlnSDdaWkgtd2dCMVprTHJwdXpsUzRKZ3FyUldnTzNPazd2djhBOXUxVWQ5OUVFOW44QkJUUFF2MWdoSS1ZMGlZeWNaV2t6MmJBQWtWZ2hLektWcV92d3JpdERXZGdOTXRTc0dGNUNDaVp3TDFsT0ZiaWJXYU5od3oxellXRkpnNWFfb1BQTVlGSzJFVWNXWDB2Z1JrdnI0RzBnTTNva2RhV05BcDAwQ1hxTzFWQVp3dUtJSFV5UjJWaW5lT1NyZ2NER2lEYUZYRWVaYnItTjIyeEZsMDdMM0NzOGlKelFFZngzdFRJaFpqWm12dXRwSS1JLXExNkxPanRFNk10?oc=5",
+   "source": "rts.ch",
+   "domain": "rts.ch",
+   "date": "2026-12-21T08:00:00Z",
+   "first_seen": "2027-01-01T16:42:07Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "B",
+   "score": 4,
+   "signals": [
+    "blessure"
+   ],
+   "ai": {
+    "r": 2,
+    "impact": "Sinner, n°1 mondial, absent le reste de 2026 pour blessure au genou : moindre exposition médiatique du circuit, à surveiller pour la demande en équipements.",
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
@@ -33931,203 +34132,7 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "9cbffff051b0",
-   "title": "'Six Kings Slam' tennis tournament in Riyadh postponed until December",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdTljSi10RXlzNmx4OWtqclQ0YWV2MWFKNFltTEVicFJOdDNpdWpVUFZFMEVWZGhEVXA4VzZZV2RiMHgwQzFTTE9KMjdmWjlETkRfWWQ2Q0hEZ1pyU2dZUlpsQ3owOW5EbzNTc081cjhzeFJFNnhGMzd0Zk1MVU5HblItaVJuSTMzallEeGNEN3FQS3ZPTm9oV3M1clRhUTUyMFFPODdXNEdJeDQ?oc=5",
-   "source": "Arab News",
-   "domain": "arabnews.com",
-   "date": "2026-10-14T16:02:54Z",
-   "first_seen": "2026-10-17T10:45:01Z",
-   "axis": "E3",
-   "lang": "en",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Six Kings Slam reporté à décembre : calendrier d'exhibitions saoudiennes décalé, sans effet direct attendu sur les ventes en France.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "111d79f9a593",
-   "title": "Moody’s upgrades retail and apparel outlook as tariffs ease",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWGd5aFFBMkduWC13TnlIbXhnQW92TndCZkc1MzN1eS1feGJuMWxsUVVod05wRlBlVW0zTHY1QlBiWWpZbDk1aTM3NGd6elBLSmZXMDNpQl9ER2x6WS1IRExrVDl1clo0RlBlcVhrbTBQRWN3UkJnVFhBT0pqb2FTR01SS2RwZXRGb3BCUnUwUV8yb0FJSXpj?oc=5",
-   "source": "Retail Dive",
-   "date": "2026-10-14T15:50:57Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E2",
-   "lang": "en",
-   "query": "Nike tariffs",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 5,
-   "signals": [
-    "tarif",
-    "tariff"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Moody's relève ses perspectives sur le retail et l'habillement avec la baisse des droits de douane : contexte financier plus favorable pour les achats.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "35b68d660de4",
-   "title": "L'Arabie saoudite reporte le Six Kings Slam après les attaques houthies",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNQ1lOX3JRMDd0N19rNllNQzc5YThiUDdjaUFMc2hkbHByVUN4T21WTHpDYTlQUWRtZ1BzazU0Y21WRjJtTE1lRGg5UmNQVHRkT2tobTh2UnBYSXRmSUlPQ2kyMFRUMkZmUDh2cDRSS2E2S3QxS3otam53ZnZ2UDhPZzdJZWdyNkNZUjFQeUJCa3FjLXVINkZpazJMcnNrRVlTRGpJU3poMGo3c2g5RHduVGVveWZ1VDhxRUZGLV9FdlRlVjg0UkpKakc1bzhUcC1rSjd2YmpWQjZ3V3pHU1lSSFBNYjR5QkJKSVJKY0R6WkpxT2JkQjRhMS1rVnhEd08yOHJtaTdkc0RCeHdaRXB4VmZOUQ?oc=5",
-   "source": "Eurosport",
-   "date": "2026-10-14T15:35:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Arabie saoudite tennis",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 3,
-   "signals": [
-    "houthi"
-   ],
-   "ai": {
-    "r": 3,
-    "impact": "Eurosport confirme le report du Six Kings Slam après les attaques houthies : calendrier d'exhibition modifié pour les joueurs Nike.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "714a0f2991cb",
-   "title": "Prévu la semaine prochaine, le très lucratif Six Kings Slam est reporté à fin décembre",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU0VkeXpBci0zdnlMUV9fYTlqNU9WcWNLeHkzd0RUcmhfbU95T0M1d1dwRzltaTJzX1lob3lnQVp4MnZCMWJ3V29CYi0tMXhmZkFyWUJKQ2RYT3RfQms2YUVidjNFMlJEcHFqRWxOTzBJblNqN1RzeGMwd0x1WndBb181M1pBQlB3Wnd6S0hSMU1lNnV6T1F4WkpYRTlUblk0WFJldXJ0UDFqU3J2Y2RjM3lZb1I1N0ItX1lOb08tSm5sSWpTZllENmpEajZXbmM?oc=5",
-   "source": "L'Équipe",
-   "date": "2026-10-14T15:30:36Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Report du Six Kings Slam à fin décembre : calendrier des joueurs Nike décalé, effet direct limité sur les ventes de Tie Break.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "dc907fc6e442",
-   "title": "Le Six Kings Slam reporté à décembre après les attaques à Riyad",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbGJ4TGtkaUlqQWpGVkFuQkcxbi00MFp3Q1UwRlFIVTF6czcxV0tsNzZiTmhnTGVYSDZsNFRxRTB2dEhXWGNiR1M0Y05IZzVqZktpeVoxbWFXYVJZTDV0M1BXQ2JBcjZoZzdDd3I0cFphZ014RE84Q1lWZGlQMUpuaWJsNkpVZ0lxcjlaQg?oc=5",
-   "source": "Tennis Temple",
-   "domain": "fr.tennistemple.com",
-   "date": "2026-10-14T15:23:03Z",
-   "first_seen": "2026-10-19T23:42:58Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Report à décembre du Six Kings Slam saoudien après des attaques : calendrier et visibilité des ambassadeurs Nike modifiés, risques sécuritaires pour les événements du Golfe.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "687c16278ff8",
-   "title": "Six Kings Slam : le tournoi officiellement reporté à décembre, les raisons de cette décision",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOXlqbmxwTTI3RXVfUWNMV3JkX05TNEE4TzNycGFwb2VBVjEyeDVBdzczUzkwWjdpdDQ2YnBKOHplcUxyTDIwa1NjZ0NFSU1peUY3Y0xfaC1mWHF1aGQ0QjZXdWhoZmhiZmNfMGlKN1RKa1pXNkh2WldGOWxFbXIwMG9xRTlRN2VaREJ3RE9lblJPNHhvVkMwVnVtdmw0dlpKcElKajBoLUduYnNkaF9DMlBBZXhWYjY1T0hCaGdCeF9qbWVTZDltb3pKaw?oc=5",
-   "source": "Univers Tennis",
-   "date": "2026-10-14T15:18:57Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Le tournoi est officiellement reporté à décembre : confirmation d'un changement de calendrier pour les athlètes, à suivre pour la saison 2027.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "e04797d9ff71",
-   "title": "Six Kings Slam in Saudi Arabia postponed, AFC open to Asian Cup switch to 2028",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFVjQ3dvNE5HdXEzWDBGZ0lZUHpwQ3BmVG04eTIteGlKMFA5cXNkR2wyaDJMYUpBTjIyVkRsbC1QalBwTWJBRE10V3lnMnAzT1ptcXRuTkdKanpfTERBam5VTkdNaDZmY2h3ZEk5YXZIRkN6cEtKZmxJZEZ6TmRuejlOYU83SEJDOWYweXV6Tmx6Mk5LZWo5WXVGYm03aFM4U0RMdW5OMVZNaTQ?oc=5",
-   "source": "Reuters",
-   "date": "2026-10-14T15:10:00Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "en",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Report du Six Kings Slam en Arabie saoudite : signal sur le calendrier des événements saoudiens ; la partie AFC/Coupe d'Asie est hors sujet.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "d6d2c29aa023",
-   "title": "ATP > Changement de programme pour Alcaraz, Djokovic et Zverev, le Six Kings Slam reporté",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZUpja3o5WUl0Sjk4Q3JwelNVMnp3WXRqMkZULUF4dm9jaTR3Y2d5Y3hxekZ5V0s5clp6UjYxMVE4a1RpUlJnUGs4N2VYLWFTTTczaF90WDJXdjk0Xzd2dmM3clp2SW82NlJWUVN4bDY3R05jVlFuc1ZmZzNZSjBnUmtneDRBbHVFa1lwZzkxRExtVlFROUFqbXAweGluTHZ5X0VZZXpJNEtHdUxlUTZBS0dONA?oc=5",
-   "source": "We Love Tennis",
-   "date": "2026-10-14T15:09:28Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 3,
-    "impact": "Changement de programme pour Alcaraz, Djokovic et Zverev après le report du Six Kings Slam : calendrier des têtes d'affiche à croiser avec les athlètes Nike.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "8e6a8f4be838",
-   "title": "Why Rwanda's deal for F1 race remains controversial",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3X2NfNHJYOEg1Y1Q5OXZ0TmExX3dXdXg4Y3hRejM2RktaVHAtRkdPSnc4a2dwRTNjN1VRT3Z5dElZTDZBT3E3MklVbmNkdjFvcEs5ZmtYUmZoMjFybDhDbWR0UzlzUURZ?oc=5",
-   "source": "BBC",
-   "date": "2026-10-14T14:47:31Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "en",
-   "query": "tennis sportswashing",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 0,
-    "impact": "",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2027-01-01T06:59:47Z"
+ "ai_updated": "2027-01-01T16:48:00Z"
 }
