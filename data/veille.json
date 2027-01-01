@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:37:32Z",
+ "updated": "2027-01-01T06:55:07Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,9 +8,9 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 0,
-  "feed_errors_last_run": 47,
-  "rejected_last_run": 31
+  "added_last_run": 5,
+  "feed_errors_last_run": 3,
+  "rejected_last_run": 454
  },
  "items": [
   {
@@ -596,6 +596,30 @@
     "r": 1,
     "impact": "Intégration de l'IA dans le règlement antidopage : contexte de gouvernance du tennis, sans effet commercial direct pour Tie Break.",
     "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "f09d4865bc9d",
+   "title": "Dopage: L'intelligence artificielle au cœur du règlement antidopage en 2027",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPanJIYVZPTnlmRkRJVUJQWnVGN0R3VmJCWjVHVlpTVDJtaHFZQlBJOG1YTVo2RUlSRkdCZEZ3bmo5c3YwZVJXaFZtc0o1ZGRuQUh1eFJ5ZHlhM3FRZFRFU29CQW9NMlBzV2dBRkpISElxVUJVTUVYZ2NjTEpmMFRNcDRmWHFySV9tR2JZbk5OSDZPb0t2SG1xenFLMjIzS1FicmxFV2xWY1k2eXJkV2liY2JuRXNWRGhGWkw40gG7AUFVX3lxTE5qWGVqMkZDWDctajJZSkY5cEpMbzlSY2F6RWZvU0luYV9HWXUybHNRMW90cXByQ1lzM2lIMGN3WkN1Z01sRGdveTZFQ2tRUzVkX25wcnNWeVdxTzl4LVMtRnhsNkE3a3ZfN2FmWXQ0aWRSM2M3eGh4ZXoxZEs3dTk2NHZkN1hhZ1BIV0NPSl94Tlk5aVZZbEZCTERZV3BKQ2ZGRVV2SnRURDdlZkVxSk41eVp3NFFvT1VCYkE?oc=5",
+   "source": "Tennis Actu",
+   "domain": "tennisactu.net",
+   "date": "2026-12-30T12:38:00Z",
+   "first_seen": "2027-01-01T06:55:07Z",
+   "axis": "E3",
+   "lang": "fr",
+   "query": "ITIA dopage tennis",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 3,
+   "signals": [
+    "dopage"
+   ],
+   "ai": {
+    "r": 1,
+    "impact": "Évolution annoncée des règles antidopage pour 2027, sans lien direct avec Nike ni avec l'approvisionnement ou les ventes de Tie Break.",
+    "signal": "faible",
     "model": "claude-haiku-5-5"
    }
   },
@@ -7663,6 +7687,50 @@
    }
   },
   {
+   "id": "1b05859feb34",
+   "title": "LIV Golf, players claiming more than 200 million",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbDhzNXlqT0F2RTU4X255TU1tR2RHcktrQUN3eEc2WHF5ODhiUGU3c05WaVo4YWNWVktmNFZpcFRSaVB5T1FQcXVLZDRSeVltbHhOMFF6dXcyRmVITDRTSU85bFlkZUt5Y3hucGFCTDhYWWFXSG9HUFo1c25zT3QwSWtEU1dNY0Z5b3JaQWRNWUJTN0NVNXByMXIwY3FnTkR2WUVQRQ?oc=5",
+   "source": "Tennis World USA",
+   "domain": "tennisworldusa.org",
+   "date": "2026-12-17T08:00:00Z",
+   "first_seen": "2027-01-01T06:55:07Z",
+   "axis": "E3",
+   "lang": "en",
+   "query": "Saudi Arabia tennis PIF",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Sujet golf, hors tennis : contexte lointain sur l'argent du sport saoudien, à surveiller sans impact direct pour Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "b47583c2e02c",
+   "title": "Nike: résultats inférieurs aux attentes mais prévisions annuelles confirmées",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeGhjb1kxa21ReVhqRFR3cE4yRC13TmUzb3hjNW1UazRFM250NmtJbTlpemQ3RnpRRkpmeE50WFM1emJUb2Vod0VKblZUczZSX0MtZFlSWUtUMU5peWQ5OWpWbXpyQlZIYWhLMVNFOXlxcmk1NXE4cTFpUlV2TkQzQ3oyTlBCU1I2d2h3YUN4dDRPN3RDVDlBeUZZbDV4NXhZa1FIdnFtbkVZRndNUDByWjdUZTBuWjBvQzU3bW5iMnlCWW5ZR2pFMjVFd014STdH?oc=5",
+   "source": "Zonebourse Suisse",
+   "domain": "ch.zonebourse.com",
+   "date": "2026-12-17T08:00:00Z",
+   "first_seen": "2027-01-01T06:55:07Z",
+   "axis": "T5",
+   "lang": "fr",
+   "query": "Nike action bourse",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 3,
+    "impact": "Résultats Nike sous les attentes mais prévisions annuelles confirmées : la stabilité ne signale pas de reprise rapide, cohérente avec l'absence de croissance avant 2029.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "ba5cddd4e48f",
    "title": "India-EU trade deal: What the 'mother of all deals' means",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZmMxTkhOb3E5RXZzNDg0VkhsbXh4VEh5dlNNTzNLRFJXUjY3eGpjclpGMndUSVUtaXNZazJkeDNkYzk0WGZxT1daRmFoYlQ4czJJbVpaeXpvUkk?oc=5",
@@ -7957,6 +8025,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "E3"
+  },
+  {
+   "id": "c3fd71302ce6",
+   "title": "ATP > Jannik Sinner : \"Si je pouvais voler un coup à n'importe quel joueur dans l'histoire du tennis, ce serait celui-ci\"",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdS1nY0VRMUJjdy1rcDQxNHlhYlJySElVUk9pOHlHdDlpSWtsUTNWbS1VRWdET29oSVlsRmVWZTNoVEgxd2dYR3NoZm5aOE1jdUFYQ0tTM1pTUm1pYlZ3SzBrWnJlc29GQ3lSWWJydE03QkVKLWFOd3NFZzVGWFZpLWxINUVWZjQtQ3RacEg4UlZtYm1Ha2pCYktOYWxqMDlTT3oydDMwVmxCTUJzQW1RMVhsNjI3cldGN3dXdkhQMGpUZDRaWVZMeFBnMHlSejBKYVE3U2JkSQ?oc=5",
+   "source": "We Love Tennis",
+   "domain": "welovetennis.fr",
+   "date": "2026-12-16T08:26:18Z",
+   "first_seen": "2027-01-01T06:55:07Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner blessure",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Propos de Jannik Sinner sans lien direct avec Nike : il peut nourrir l'image tennis des produits, à exploiter en vitrine sans en faire un argument contractuel.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "5e7aa89f18d8",
@@ -8773,6 +8863,28 @@
     "model": "claude-haiku-5-5"
    },
    "axis_original": "T5"
+  },
+  {
+   "id": "4b6de3a71ec6",
+   "title": "G20: Xi dit que la Chine \"n'est pas la source des problèmes\" de l'UE et prône \"le dialogue\"",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMlNBem5Na21BUmNXalFXSG5TdkVoR0dscVJTbnl2ZGdrWXk1cGFkQWpndEdBdW0zZkw2bXhPMUktemZrUDNiQkw3ZWZ1UFQ1MTZKamJ5OXoxQmVPSV8yeTFKeHhQczR5RzBmN18yZzA0eGJVY3ZZa3d2emZzdWhjNmFfRFhqRGtrYWxqcTljZmFQNUdWMXd4UkNNb2kwOVQyRzdtOTl6NnN2b1BXTEthcGtUYnJlRkZjSmxUdGtRaDhqbFV1YVQ4U2JPNHdXNk12?oc=5",
+   "source": "FashionNetwork France",
+   "domain": "fr.fashionnetwork.com",
+   "date": "2026-12-14T08:00:00Z",
+   "first_seen": "2027-01-01T06:55:07Z",
+   "axis": "E1",
+   "lang": "fr",
+   "query": "guerre commerciale États-Unis Union européenne textile",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Déclaration de Xi sur les relations UE-Chine : ouverture au dialogue, sans effet avéré sur les droits de douane ou les flux d'approvisionnement de Tie Break.",
+    "signal": "faible",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "9fe5e968e479",
@@ -34015,126 +34127,7 @@
     "signal": "aucun",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "73355b832a82",
-   "title": "Tennis : le Six Kings Slam pourra-t-il se tenir malgré les attaques à Riyad ?",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRnozel84SHp4Tk5rLURLcl8xWnhpdHFuSktvYWFlU3V4MTlKWmZtdXpZOXhIQU9NRUtVN3VYZEFiRHM4aUZKX0pwTmRrX0l4ZG1WcldTT19oOUZpUGo3cW15UUNuenNTdEl2QzhsU3doN1JjUFliUjhoenBqM0NYV0hWTXk0eHF1R3N2eThObThaWlJKUjZJLXVTSEFFb2t3OF9xVGZTZWxRVk02OTJDT2FsektfMmdYLWxZRg?oc=5",
-   "source": "Le Figaro",
-   "date": "2026-10-14T14:05:50Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E3",
-   "lang": "fr",
-   "query": "Arabie saoudite tennis",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 2,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Le Figaro s'interroge sur la tenue du Six Kings Slam malgré les attaques à Riyad : incertitude sur le calendrier des athlètes Nike.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "e0c6a990b5d5",
-   "title": "August Import Data Reveals Topsy-Turvy Apparel Trade Environment Driven by Tariff Turmoil",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeHRzdzdDdmZCTDRlTk1UZFJtYVZWVmQtaXc3dVE1UWFKdThfNjJVcW12X0NTYWFFdmZUQ05lR0VvUEk0a2lFNjJyb1BfN2RERjNtOVh3OWlnSmNqOFFpcDBvMFBlRDVTaldSSjRDMEtUd0FXbUNQbHZsSXZVYlZwdy0yNkFsMGdGS0wyY1IxeXhUWTA1YWxjNjRlM2xKdTg?oc=5",
-   "source": "WWD",
-   "date": "2026-10-14T13:00:36Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E1",
-   "lang": "en",
-   "query": "EU US trade war tariffs apparel",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 5,
-   "signals": [
-    "tarif",
-    "tariff"
-   ],
-   "ai": {
-    "r": 1,
-    "impact": "Données d'importations américaines d'habillement très volatiles sous l'effet des tarifs : indicateur lointain, peu d'effet direct sur un magasin niçois.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "cc76c2148ead",
-   "title": "« Un proche de Gaël Monfils m’a dit qu’on n’était pas au bout de nos surprises », annonce Frédéric Verdier qui écarte du dopage ou une blessure",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPYXNKM25JMHpuaWlneGlhYlRIbU95MkJuSURsSWZnVFVXbHl4Wkt1eVNZLThxSXVyVVZyQ3FzY041OTJXQVl3aXVQQ250YU81Q2VGQ2t3a1d6YmFRTzRWY1BwS1ItRjlMWFBac0JlNGlwV1VFYmZXbUxsbVpCaDNoTWFGLU5xY29nX2Q1Y2FQU3lHcWVsZVJ5SU1rODJWaVJ6b2hKQ0UwT1RhZ0hNZ09XbGpQVjM0bjQzSHdaV3g2VWNCOEZxUHlOWVFLalBCT3FJOThNenhKTTBsQ1NQWUxkbXlMUFB2Xzg0dFNNMmlQM1JnMWFhLVdpRUdhUQ?oc=5",
-   "source": "We Love Tennis",
-   "domain": "welovetennis.fr",
-   "date": "2026-10-14T11:31:00Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "ITIA dopage tennis",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 5,
-   "signals": [
-    "dopage",
-    "blessure"
-   ],
-   "ai": {
-    "r": 1,
-    "impact": "Rumeur sur les raisons du retrait de Monfils, sans lien établi avec Nike ni avec Tie Break à ce stade.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E3"
-  },
-  {
-   "id": "bf76e96ef863",
-   "title": "Retrait du programme antidopage et « raisons personnelles » : Monfils, la mystérieuse retraite qui abasourdit le monde du tennis",
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQQzJWUlp2R1UwNzViV0V3UkJpdG9BQlMwb25tdGFhRHNoSmh4b3c1ZFJnUW5SdloweWhpQ2kyU3hNZkhNeG9reGhSdEhQajBoQkwtVWlVWjA4N2NJa3psbXl2dTUyOVpMSldhbTJNbDlLWXA4clppOXA2dlZ5eFRPY1RkR2lSTmFVaWJOMlpBWDVHQ0V3bmg0M2hKRTRIbHBvQVRxemFxVEE2NVV5V1dEOU5pdkFjM29QZ1dteXp3blVtcXhKWHZnZUJ0ZW1PT3FFaFZKNXhmRjJJZmNaanZZT1ZDZ1g5ZGVXZkN4UnpLSGF4ZnRZSjlySXBLMGZTVGNOejhPTEtCV2ZrVV92WGE2ak5PZUlfcnltRWRmMDc2OW12SkE5Y01VcDBoYw?oc=5",
-   "source": "Le Parisien",
-   "domain": "leparisien.fr",
-   "date": "2026-10-14T11:30:06Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "T4",
-   "lang": "fr",
-   "query": "ITIA dopage tennis",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 6,
-   "signals": [
-    "dopage",
-    "retrait"
-   ],
-   "ai": {
-    "r": 1,
-    "impact": "Retrait de Monfils du programme antidopage pour raisons personnelles, sans lien établi avec Nike ni avec Tie Break.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   },
-   "axis_original": "E3"
-  },
-  {
-   "id": "f1b68fa82232",
-   "title": "Nike, Inc. : Berenberg maintient son opinion vendeuse",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSlFqeFBneldZc2Yzd1U0b1RZeHpUbWVjZHlEeENaelJacngta0NBNl9ZamdtOUFIbXhGbXUtUEFKLVN3Tl9BTWZJNFhFRFpiM0psbjV0Y0dhR0lKNjgzREcydjBrNmxHTWlqWHgxaVJTWHNtYncwWnlHekdjVWk5ZTZNMkdmTks2OWtpRm5PLTlwVVQ5U01qbkwyWnZDTHliQXY5ejdwVG5maXc5YUE?oc=5",
-   "source": "Zonebourse Suisse",
-   "domain": "ch.zonebourse.com",
-   "date": "2026-10-14T11:23:21Z",
-   "first_seen": "2026-10-17T04:26:43Z",
-   "axis": "T5",
-   "lang": "fr",
-   "query": "Nike action bourse",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 2,
-    "impact": "Une opinion vendeuse d'analyste sur Nike peut signaler des doutes sur sa trajectoire financière et sa stratégie de distribution, à surveiller pour les délais de collections.",
-    "signal": "faible",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2027-01-01T00:06:28Z"
+ "ai_updated": "2027-01-01T06:59:47Z"
 }
