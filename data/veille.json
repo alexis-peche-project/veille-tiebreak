@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:37:57Z",
+ "updated": "2027-01-02T06:15:42Z",
  "axes": {
   "E1": "Guerre commerciale et image americaine de Nike",
   "E2": "Chaine de valeur, RSE et normes europeennes",
@@ -8,11 +8,55 @@
   "T5": "Nike en bourse, distribution et marche du tennis"
  },
  "stats": {
-  "added_last_run": 15,
-  "feed_errors_last_run": 3,
-  "rejected_last_run": 463
+  "added_last_run": 3,
+  "feed_errors_last_run": 4,
+  "rejected_last_run": 478
  },
  "items": [
+  {
+   "id": "62ed3d154f55",
+   "title": "Bombazo : Rune quitte Nike pour un contrat millionnaire avec FILA",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaUpqTEczQWNFZWtBVXZoTExJbW1sQ284ZWR6RHY3UDdFS1c4WC14NUx5LWdXeFExbFhBZFR0UGlHdF8yWS00V1VVX1QyR2dyWHgxZkt6Q0xzQ2M2enpDRGpsbVhWR2ZRQzRGSmZoOWIxMVNBR203UWpvbEtRaTlveXdSQk8xZFE3ZldKc2FRTGNfNC1QQkladVdKOUZTYWlIU0JOZTNB?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2027-01-01T19:35:48Z",
+   "first_seen": "2027-01-02T06:15:42Z",
+   "axis": "T4",
+   "lang": "fr",
+   "query": "Sinner Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Un joueur sous contrat Nike passe chez FILA, concurrent textile : la visibilité de la gamme Nike tennis en magasin pourrait baisser, et FILA gagner de l'espace.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "4a1655c75f3a",
+   "title": "Big news: Rune leaves Nike for a multimillion-dollar contract with FILA",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNjhYWkRJdWxINkRlWXJxRXNwVGJYUHpsWHU5cVdvd2o5cmVzMWNzNThMcWJETVNJZ1oxZmZlRk1famF0RzNDQ1FFMTlQc0J0c2t6VnNxdlFueDkzV1lvbnh0bV9sOXhacWkxOF9QckNvTWhXRWxJN1V2NXd2bW40RDVSY3I5bFRMaHI5bDZrTDJoOVQ3RG9OSlprUFBpMEpBd2hTckpYRVFadGNtZ18tMg?oc=5",
+   "source": "Punto de Break",
+   "domain": "puntodebreak.com",
+   "date": "2027-01-01T19:35:48Z",
+   "first_seen": "2027-01-02T06:15:42Z",
+   "axis": "T4",
+   "lang": "en",
+   "query": "Sinner Nike",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 2,
+    "impact": "Un joueur sous contrat Nike passe chez FILA, concurrent textile : la visibilité de la gamme Nike tennis en magasin pourrait baisser, et FILA gagner de l'espace.",
+    "signal": "fort",
+    "model": "claude-haiku-5-5"
+   }
+  },
   {
    "id": "95d6596419d8",
    "title": "Business: Holger Rune quitte Nike et devient le nouveau visage de Fila",
@@ -791,6 +835,29 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "4ce84c4ad188",
+   "title": "Four breaks and a stroke of genius: Alcaraz crushes Zverev to take third place at the Six Kings Slam",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQWRBclZRVEdDVk1MREJlSDJyTmU4UTNUWEh1ekY4V2lud2JXbnZRdG84MFRKaElQdy1wN2FWSkxUNUNQS3JLUm5aaUVXdnJSVVJWakt5RmIyb1l2RnlDdUZLQ25HUUxUeU5nNVBTUWZILTJxbnFSVFhFZEhsRjhkWXhkNk1DN2pCSjZlckJ5WnVOeVhJTWdwWWtGdndjQ0lWSGlMdlVIQWxXalRPbDRMVEhUOWhrdDdNaF9JeUp0R25CMngxWldUMXJ2aVZKcjgzWFZtdmhEeFowWDU2?oc=5",
+   "source": "Tennis Majors",
+   "domain": "tennismajors.com",
+   "date": "2026-12-30T18:33:26Z",
+   "first_seen": "2027-01-02T06:15:42Z",
+   "axis": "T4",
+   "lang": "en",
+   "query": "Six Kings Slam",
+   "origin": "Google Actualités",
+   "reliability": "C",
+   "score": 1,
+   "signals": [],
+   "ai": {
+    "r": 1,
+    "impact": "Victoire d'Alcaraz, joueur Nike, dans un tournoi d'exhibition soutenu par l'Arabie saoudite ; effet direct limité sur les ventes de Tie Break.",
+    "signal": "aucun",
+    "model": "claude-haiku-5-5"
+   },
+   "axis_original": "E3"
   },
   {
    "id": "347c822a2ba8",
@@ -34060,77 +34127,7 @@
     "signal": "fort",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "958468f79f25",
-   "title": "How Football Jerseys Are Becoming More Sustainable",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY1lMQmFCbUFGUS1Qa3FLMzdfaHh3Vk1sOFQ3THU3ZlNiU1QtZDc1cjgwRlpvT0FkM21VcmFFeTBQSThsWFNIS3R4aGNZWkZBbm1hWFYtd0pOY1Z6ZGh0dXlvMURFNVBicG8taS14WTdGLTFYT0oweEV1WVBmVDR4U25kNzF6UDJCdnk4dWJlR20zc21pWnRleFhvT3hsb2wxNnByY1k5VdIBpwFBVV95cUxNY1lMQmFCbUFGUS1Qa3FLMzdfaHh3Vk1sOFQ3THU3ZlNiU1QtZDc1cjgwRlpvT0FkM21VcmFFeTBQSThsWFNIS3R4aGNZWkZBbm1hWFYtd0pOY1Z6ZGh0dXlvMURFNVBicG8taS14WTdGLTFYT0oweEV1WVBmVDR4U25kNzF6UDJCdnk4dWJlR20zc21pWnRleFhvT3hsb2wxNnByY1k5VQ?oc=5",
-   "source": "Fibre2Fashion",
-   "domain": "fibre2fashion.com",
-   "date": "2026-10-15T06:53:49Z",
-   "first_seen": "2026-10-28T22:35:43Z",
-   "axis": "E2",
-   "lang": "en",
-   "query": "Nike sustainability",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 1,
-   "signals": [],
-   "ai": {
-    "r": 1,
-    "impact": "Tendance des maillots de football vers des matières plus durables : utile pour argumenter les collections textiles, sans lien direct avec le tennis.",
-    "signal": "aucun",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "5a90c79f87de",
-   "title": "| Tariffs are changing what you pay and what you find in stores",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVEVlZHZJNU4tYUFIOWtiUjNQTlAzNnhIRmNsY2owMUREWDVzVlh0WmhERTNFaWQ5UU5JUTJ0XzJMaFBGMGx6bWdqbDZpcjU2VkNGcHhvVkQ1MERZT2xfTHhvR1NkS1VhdkJxWlU0eVZOY1lTTHJHRGxkbDFfemlMMWZjVERjUFV5Y21nRHZQZW9SZlVFMnliMHhCeWVXaTh0b0d5dHh4Rm5sTjBLTmdvbkxkVXRhWFVSbWtHT0J3N2ZrUEsxcGZLQWEyajRGYUJVUWRoWTdKVzRxM0Z1ZV9Z?oc=5",
-   "source": "Fibre2Fashion",
-   "date": "2026-10-15T06:53:19Z",
-   "first_seen": "2026-10-16T09:07:43Z",
-   "axis": "E2",
-   "lang": "en",
-   "query": "Nike tariffs",
-   "origin": "Google Actualités",
-   "reliability": "C",
-   "score": 5,
-   "signals": [
-    "tarif",
-    "tariff"
-   ],
-   "ai": {
-    "r": 3,
-    "impact": "Droits de douane modifiant les prix et l'offre en magasin : répercussion probable sur les tarifs textile et chaussures Nike à anticiper.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "d7d6d53843e7",
-   "title": "Asian Cup could be switched to 2028, tennis slam delayed over Saudi bomb fears",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdEVwcVpXX3pzQjNsanVYdl85Nm1XbFBFVFhLcElYWTB2eE43YkN5R1NlNFgwMWdEdktQeGJvQjZwVVZFNkFfb2FBb0VPOUdBZHZ0bzM1RjRBVWJxb2NIOHVkbER2SXRYVEpJT1F0eXg5ajVkaFI4S1pnTUhUOGtpMkhsZ1RZSjM2LVRPZjhadWpQZ3I4RUJwbTVldW1WZjl3Vmg3RjZEWmVJZzZQcGU0M0VaWWVtZ0dzbGlGTV9rVTZCOWVvRDhuMkp1QU9Pc1RzYnfSAdIBQVVfeXFMTUJRNUFhQ21RcmVONUhlRUh4RlNKY2JWdm1EemlPTkdNNjNPRE40QTNLQjA1WHN3Qlk0SEpvNDBwamdCSTQtLUtFNGl4MmZNRWFjbmNDY1V0UnJ3MjlsVi1pMTdjb1JIU010TFFxWFdMTVA4ZDdva0p0WWN6WjNnSWFCcm9GUFo5dUtydGs2RFBZZDJRYlE4QURsd0hPNkF0RlBNMjJRaHA4RnlsRGxSYUtCRDFiSENZQXktd1lKT00tMmplQXZraXI3bjd6X1k5MzRR?oc=5",
-   "source": "South China Morning Post",
-   "domain": "scmp.com",
-   "date": "2026-10-15T02:30:05Z",
-   "first_seen": "2026-10-16T13:12:35Z",
-   "axis": "E3",
-   "lang": "en",
-   "query": "Six Kings Slam",
-   "origin": "Google Actualités",
-   "reliability": "B",
-   "score": 4,
-   "signals": [
-    "delay"
-   ],
-   "ai": {
-    "r": 2,
-    "impact": "Report d'un tournoi de tennis en Arabie saoudite pour craintes sécuritaires : risque sur le calendrier des exhibitions saoudiennes, à surveiller pour 2027.",
-    "signal": "fort",
-    "model": "claude-haiku-5-5"
-   }
   }
  ],
- "ai_updated": "2027-01-01T23:43:11Z"
+ "ai_updated": "2027-01-02T06:21:30Z"
 }
